@@ -1,7 +1,7 @@
 Tipo,Hora,Liga,Partido,Pronóstico,Prob.,Cuota justa,Cuota aprox. 22Bet,Favorito gana,Resultado,Acierto
 Modelo BC,14:00,Italy: Serie A,Sassuolo vs Napoli,Napoli ou empate,80%,1.25,1.18,58%,0 - 0,Acertado
 Modelo BC,14:05,England: Premier League,Brighton vs Newcastle United,"Brighton/empate e +1,5 golos",70%,1.43,1.27,62%,0 - 1,Fallado
-Modelo BC,15:15,Spain: La Liga,La Coruna vs Barcelona,"Barcelona vence e +1,5 golos",75%,1.34,1.19,80%,,
-Modelo BC,15:45,Netherlands: Eredivisie,Zwolle vs AZ Alkmaar,"AZ Alkmaar/empate e +1,5 golos",70%,1.42,1.26,62%,,
-Modelo BC,16:30,Germany: Bundesliga,Hoffenheim vs Augsburg,Hoffenheim ou empate,75%,1.33,1.25,55%,,
-Modelo BC,17:00,Italy: Serie A,AS Roma vs Monza,"AS Roma vence e +1,5 golos",74%,1.35,1.20,81%,,
+Modelo BC,15:15,Spain: La Liga,La Coruna vs Barcelona,"Barcelona vence e +1,5 golos",75%,1.34,1.19,80%,1 - 5,Acertado
+Modelo BC,15:45,Netherlands: Eredivisie,Zwolle vs AZ Alkmaar,"AZ Alkmaar/empate e +1,5 golos",70%,1.42,1.26,62%,1 - 1,Acertado
+Modelo BC,16:30,Germany: Bundesliga,Hoffenheim vs Augsburg,Hoffenheim ou empate,75%,1.33,1.25,55%,0 - 4,Fallado
+Modelo BC,17:00,Italy: Serie A,AS Roma vs Monza,"AS Roma vence e +1,5 golos",74%,1.35,1.20,81%,4 - 0,Acertado
