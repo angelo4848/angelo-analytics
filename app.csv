@@ -401,8 +401,8 @@ Fecha,Hora,Liga,Local,Visitante,Pronóstico,Tipo,Cuota,Cuota 1,Cuota X,Cuota 2,P
 2026-11-29,07:30,Chinese-Taipei: Taiwan Football Premier League,AC Taipei,Taipower,AC Taipei o empate,Doble oport. local,1.33,2.15,3.50,2.80,75,"1,20-1,35",,,,,,,,,,,,,,,,,,,,,,,,,,,,
 2026-11-29,07:00,Japan: J1 League,Machida Zelvia,Tokyo Verdy,Gana Machida Zelvia,Gana local,1.57,1.57,3.92,6.41,64,"1,50+",,,,,,,,,,,,,,,,,,,,,,,,,,,,
 2026-11-29,07:00,Hong-Kong: Premier League,Kowloon City,Eastern District,Eastern District o empate,Doble oport. visitante,1.33,2.75,4.00,2.00,75,"1,20-1,35",,,,,,,,,,,,,,,,,,,,,,,,,,,,
-2026-11-29,06:00,Japan: J1 League,Nagoya Grampus,Avispa Fukuoka,Nagoya Grampus o empate,Doble oport. local,1.20,1.83,3.50,4.20,83,"1,20-1,35",,,,,,,,,,,,,,,,,,,,,,,,,,,,
-2026-11-29,06:00,Japan: J1 League,Kawasaki Frontale,Gamba Osaka,Kawasaki Frontale o empate,Doble oport. local,1.29,1.93,3.90,3.35,78,"1,20-1,35",,,,,,,,,,,,,,,,,,,,,,,,,,,,
+2026-11-29,06:00,Japan: J1 League,Nagoya Grampus,Avispa Fukuoka,Nagoya Grampus o empate,Doble oport. local,1.20,1.83,3.50,4.20,83,"1,20-1,35",1 - 0,Acertado,1,2.00,0 - 0,No,0,1,1,No,No,54' L,7,2,9,11,14,4,7,64.4,35.6,1,1,0,0,WWDLL,LLLDL,Toyota Stadium (Japan)
+2026-11-29,06:00,Japan: J1 League,Kawasaki Frontale,Gamba Osaka,Kawasaki Frontale o empate,Doble oport. local,1.29,1.93,3.90,3.35,78,"1,20-1,35",1 - 2,Fallado,0,-10.00,1 - 0,Sí,1,2,3,Sí,Sí,44' L · 55' V · 76' V,6,7,13,11,12,1,4,57.9,42.1,0,0,0,0,LWWLL,WWLLD,Uvance Todoroki Stadium by Fujitsu
 2026-11-29,06:00,Japan: J2 League,Iwaki,Consadole Sapporo,Iwaki o empate,Doble oport. local,1.21,1.87,3.42,3.58,83,"1,20-1,35",,,,,,,,,,,,,,,,,,,,,,,,,,,,
 2026-11-29,06:00,Japan: J3 League,FC Ryukyu,Renofa Yamaguchi,Renofa Yamaguchi o empate,Doble oport. visitante,1.33,3.05,3.50,2.15,75,"1,20-1,35",,,,,,,,,,,,,,,,,,,,,,,,,,,,
 2026-11-29,05:00,South-Korea: K League 2,Yongin City,Paju Citizen,Yongin City o empate,Doble oport. local,1.24,1.99,3.32,3.32,81,"1,20-1,35",,,,,,,,,,,,,,,,,,,,,,,,,,,,
@@ -419,15 +419,15 @@ Fecha,Hora,Liga,Local,Visitante,Pronóstico,Tipo,Cuota,Cuota 1,Cuota X,Cuota 2,P
 2026-11-29,01:00,USA: Major League Soccer,Columbus Crew,Inter Miami,Inter Miami o empate,Doble oport. visitante,1.49,2.50,4.10,2.35,67,"1,35-1,50",,,,,,,,,,,,,,,,,,,,,,,,,,,,
 2026-11-29,00:00,Argentina: Primera Nacional,Tristan Suarez,Gimnasia Y Tiro,Tristan Suarez o empate,Doble oport. local,1.17,1.90,3.05,4.45,85,"1,01-1,20",,,,,,,,,,,,,,,,,,,,,,,,,,,,
 2026-11-29,00:00,Argentina: Primera Nacional,Deportivo Moron,Colon Santa Fe,Deportivo Moron o empate,Doble oport. local,1.26,2.46,2.59,3.19,79,"1,20-1,35",,,,,,,,,,,,,,,,,,,,,,,,,,,,
-2026-11-28,23:30,Bolivia: Primera División,Nacional Potosí,Oriente Petrolero,Gana Nacional Potosí,Gana local,1.18,1.18,6.00,13.50,85,"1,01-1,20",,,,,,,,,,,,,,,,,,,,,,,,,,,,
-2026-11-28,23:30,USA: Major League Soccer,FC Cincinnati,Nashville SC,Nashville SC o empate,Doble oport. visitante,1.35,3.25,3.80,2.10,74,"1,35-1,50",,,,,,,,,,,,,,,,,,,,,,,,,,,,
-2026-11-28,23:30,Chile: Primera División,Colo Colo,D. La Serena,Gana Colo Colo,Gana local,1.60,1.60,4.20,4.50,62,"1,50+",,,,,,,,,,,,,,,,,,,,,,,,,,,,
-2026-11-28,23:00,Argentina: Liga Profesional Argentina,Velez Sarsfield,Independiente,Velez Sarsfield o empate,Doble oport. local,1.25,2.07,3.15,4.00,80,"1,20-1,35",,,,,,,,,,,,,,,,,,,,,,,,,,,,
+2026-11-28,23:30,Bolivia: Primera División,Nacional Potosí,Oriente Petrolero,Gana Nacional Potosí,Gana local,1.18,1.18,6.00,13.50,85,"1,01-1,20",5 - 0,Acertado,1,1.80,1 - 0,Sí,1,4,5,Sí,No,20' L · 55' L · 60' L · 74' L · 80' L,10,3,13,33,7,13,0,72.2,27.8,1,1,0,0,DWLDD,DDWLD,Estadio Víctor Agustín Ugarte
+2026-11-28,23:30,USA: Major League Soccer,FC Cincinnati,Nashville SC,Nashville SC o empate,Doble oport. visitante,1.35,3.25,3.80,2.10,74,"1,35-1,50",1 - 0,Fallado,0,-10.00,0 - 0,No,0,1,1,No,No,88' L,4,9,13,9,13,2,4,42.1,57.9,2,0,0,0,WWWLW,LLWWD,TQL Stadium
+2026-11-28,23:30,Chile: Primera División,Colo Colo,D. La Serena,Gana Colo Colo,Gana local,1.60,1.60,4.20,4.50,62,"1,50+",2 - 2,Fallado,0,-10.00,0 - 1,Sí,1,3,4,Sí,Sí,49' L · 57' L · 15' V · 78' V,11,1,12,23,10,6,7,61.1,38.9,2,2,0,1,DWWWW,DWWDW,Estadio Monumental David Arellano
+2026-11-28,23:00,Argentina: Liga Profesional Argentina,Velez Sarsfield,Independiente,Velez Sarsfield o empate,Doble oport. local,1.25,2.07,3.15,4.00,80,"1,20-1,35",1 - 1,Acertado,1,2.50,0 - 0,No,0,2,2,No,Sí,104' L · 92' V,7,12,19,16,24,5,8,53.3,46.7,1,3,0,0,LWLDW,WWWDL,José Amalfitani
 2026-11-28,23:00,Nicaragua: Primera Division,UNAN Managua,Walter Ferretti,Walter Ferretti o empate,Doble oport. visitante,1.20,4.32,4.00,1.72,83,"1,20-1,35",,,,,,,,,,,,,,,,,,,,,,,,,,,,
-2026-11-28,23:00,Paraguay: Division Profesional - Clausura,Sportivo Trinidense,Deportivo Recoleta,Gana Sportivo Trinidense,Gana local,1.53,1.53,4.10,5.50,65,"1,50+",,,,,,,,,,,,,,,,,,,,,,,,,,,,
+2026-11-28,23:00,Paraguay: Division Profesional - Clausura,Sportivo Trinidense,Deportivo Recoleta,Gana Sportivo Trinidense,Gana local,1.53,1.53,4.10,5.50,65,"1,50+",1 - 2,Fallado,0,-10.00,0 - 0,No,0,3,3,Sí,Sí,90' L · 65' V · 90'+4' V,9,3,12,19,14,7,5,48.5,51.5,2,2,0,0,LLWDL,WDDLW,Estadio Martín Torres
 2026-11-28,23:00,Suriname: Eerste Divisie,PVV,FC Inter Wanica,Gana PVV,Gana local,1.41,1.41,4.40,5.81,71,"1,35-1,50",,,,,,,,,,,,,,,,,,,,,,,,,,,,
-2026-11-28,23:00,Brazil: Serie B,Fortaleza EC,Criciuma,Fortaleza EC o empate,Doble oport. local,1.22,1.95,3.25,4.00,82,"1,20-1,35",,,,,,,,,,,,,,,,,,,,,,,,,,,,
-2026-11-28,23:00,Argentina: Primera Nacional,Deportivo Madryn,Gimnasia Jujuy,Gana Deportivo Madryn,Gana local,1.39,1.39,4.00,7.32,72,"1,35-1,50",,,,,,,,,,,,,,,,,,,,,,,,,,,,
+2026-11-28,23:00,Brazil: Serie B,Fortaleza EC,Criciuma,Fortaleza EC o empate,Doble oport. local,1.22,1.95,3.25,4.00,82,"1,20-1,35",2 - 0,Acertado,1,2.20,2 - 0,Sí,2,0,2,No,No,27' L · 45'+4' L,2,8,10,15,12,5,1,42.7,57.3,1,1,0,0,WLWLD,LWLLW,Arena Castelão
+2026-11-28,23:00,Argentina: Primera Nacional,Deportivo Madryn,Gimnasia Jujuy,Gana Deportivo Madryn,Gana local,1.39,1.39,4.00,7.32,72,"1,35-1,50",2 - 1,Acertado,1,3.90,1 - 0,Sí,1,2,3,Sí,Sí,20' L · 69' L · 90'+1' V,0,0,0,0,0,0,0,0,0,2,4,0,0,WLWWD,LWWLL,Coliseo del Golfo
 2026-11-28,23:00,Mexico: Primera Premier,Deportiva Venados,Chapulineros,Deportiva Venados o empate,Doble oport. local,1.27,2.00,3.50,3.25,79,"1,20-1,35",,,,,,,,,,,,,,,,,,,,,,,,,,,,
 2026-11-28,23:00,New-Zealand: National League - National,Auckland FC 2,Auckland City,Gana Auckland City,Gana visitante,1.23,8.50,5.50,1.23,81,"1,20-1,35",,,,,,,,,,,,,,,,,,,,,,,,,,,,
 2026-11-28,22:00,Chile: Segunda División,Linares Unido,Municipal Salamanca,Linares Unido o empate,Doble oport. local,1.29,2.23,3.08,2.98,78,"1,20-1,35",,,,,,,,,,,,,,,,,,,,,,,,,,,,
