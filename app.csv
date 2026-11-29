@@ -406,7 +406,7 @@ Fecha,Hora,Liga,Local,Visitante,Pronóstico,Tipo,Cuota,Cuota 1,Cuota X,Cuota 2,P
 2026-11-29,06:00,Japan: J2 League,Iwaki,Consadole Sapporo,Iwaki o empate,Doble oport. local,1.21,1.87,3.42,3.58,83,"1,20-1,35",,,,,,,,,,,,,,,,,,,,,,,,,,,,
 2026-11-29,06:00,Japan: J3 League,FC Ryukyu,Renofa Yamaguchi,Renofa Yamaguchi o empate,Doble oport. visitante,1.33,3.05,3.50,2.15,75,"1,20-1,35",,,,,,,,,,,,,,,,,,,,,,,,,,,,
 2026-11-29,05:00,South-Korea: K League 2,Yongin City,Paju Citizen,Yongin City o empate,Doble oport. local,1.24,1.99,3.32,3.32,81,"1,20-1,35",,,,,,,,,,,,,,,,,,,,,,,,,,,,
-2026-11-29,05:00,Japan: J1 League,Shimizu S-pulse,Urawa,Urawa o empate,Doble oport. visitante,1.25,4.00,3.62,1.92,80,"1,20-1,35",,,,,,,,,,,,,,,,,,,,,,,,,,,,
+2026-11-29,05:00,Japan: J1 League,Shimizu S-pulse,Urawa,Urawa o empate,Doble oport. visitante,1.25,4.00,3.62,1.92,80,"1,20-1,35",1 - 0,Fallado,0,-10.00,0 - 0,No,0,1,1,No,No,77' L,3,8,11,10,17,3,7,50.5,49.5,2,1,0,0,WLDLL,LDLDL,IAI Stadium Nihondaira
 2026-11-29,05:00,Japan: J2 League,Omiya Ardija,Imabari,Gana Omiya Ardija,Gana local,1.60,1.60,4.10,4.50,62,"1,50+",,,,,,,,,,,,,,,,,,,,,,,,,,,,
 2026-11-29,05:00,Japan: J3 League,Kochi United,Nara Club,Nara Club o empate,Doble oport. visitante,1.34,2.70,3.40,2.20,75,"1,20-1,35",,,,,,,,,,,,,,,,,,,,,,,,,,,,
 2026-11-29,05:00,South-Korea: K League 2,Gimhae City,Seongnam FC,Seongnam FC o empate,Doble oport. visitante,1.35,3.05,3.35,2.25,74,"1,35-1,50",,,,,,,,,,,,,,,,,,,,,,,,,,,,
@@ -436,34 +436,34 @@ Fecha,Hora,Liga,Local,Visitante,Pronóstico,Tipo,Cuota,Cuota 1,Cuota X,Cuota 2,P
 2026-11-28,21:30,Mexico: Primera Premier,Zacatepec 1948,Los Cabos United,Los Cabos United o empate,Doble oport. visitante,1.33,2.70,3.10,2.33,75,"1,20-1,35",,,,,,,,,,,,,,,,,,,,,,,,,,,,
 2026-11-28,21:30,Mexico: Primera Premier,Racing de Veracruz,Pioneros de Cancún,Gana Racing de Veracruz,Gana local,1.52,1.52,3.90,5.70,66,"1,50+",,,,,,,,,,,,,,,,,,,,,,,,,,,,
 2026-11-28,21:30,Colombia: Primera B,Quindio,Popayan,Gana Quindio,Gana local,1.55,1.55,3.75,5.50,65,"1,50+",,,,,,,,,,,,,,,,,,,,,,,,,,,,
-2026-11-28,21:30,USA: Major League Soccer,Philadelphia Union,New England Revolution,Gana Philadelphia Union,Gana local,1.53,1.53,4.50,5.00,65,"1,50+",,,,,,,,,,,,,,,,,,,,,,,,,,,,
-2026-11-28,21:30,Ecuador: Liga Pro,Barcelona SC,Aucas,Barcelona SC o empate,Doble oport. local,1.29,2.15,3.20,3.25,78,"1,20-1,35",,,,,,,,,,,,,,,,,,,,,,,,,,,,
-2026-11-28,21:15,Bolivia: Primera División,Guabirá,Universitario de Vinto,Guabirá o empate,Doble oport. local,1.16,1.66,3.84,4.13,86,"1,01-1,20",,,,,,,,,,,,,,,,,,,,,,,,,,,,
+2026-11-28,21:30,USA: Major League Soccer,Philadelphia Union,New England Revolution,Gana Philadelphia Union,Gana local,1.53,1.53,4.50,5.00,65,"1,50+",1 - 0,Acertado,1,5.30,0 - 0,No,0,1,1,No,No,86' L,5,0,5,26,7,11,4,41.8,58.2,0,1,0,0,WLWLD,LWLLW,Subaru Park
+2026-11-28,21:30,Ecuador: Liga Pro,Barcelona SC,Aucas,Barcelona SC o empate,Doble oport. local,1.29,2.15,3.20,3.25,78,"1,20-1,35",1 - 3,Fallado,0,-10.00,0 - 0,No,0,4,4,Sí,Sí,75' L · 60' V · 78' V · 90'+11' V,7,3,10,11,9,6,4,67.7,32.3,1,3,2,0,LDWDL,WWLWL,Estadio Banco Pichincha
+2026-11-28,21:15,Bolivia: Primera División,Guabirá,Universitario de Vinto,Guabirá o empate,Doble oport. local,1.16,1.66,3.84,4.13,86,"1,01-1,20",0 - 2,Fallado,0,-10.00,0 - 1,Sí,1,1,2,No,No,12' V · 79' V,13,6,19,21,10,6,6,60.3,39.7,0,3,0,0,LWWLL,WWDLL,Estadio Gilberto Parada
 2026-11-28,21:00,El-Salvador: Primera Division,Águila,Inter,Águila o empate,Doble oport. local,1.19,1.85,3.30,3.75,84,"1,01-1,20",,,,,,,,,,,,,,,,,,,,,,,,,,,,
-2026-11-28,21:00,Guatemala: Liga Nacional,Suchitepéquez,Municipal,Gana Municipal,Gana visitante,1.65,4.75,3.50,1.65,61,"1,50+",,,,,,,,,,,,,,,,,,,,,,,,,,,,
+2026-11-28,21:00,Guatemala: Liga Nacional,Suchitepéquez,Municipal,Gana Municipal,Gana visitante,1.65,4.75,3.50,1.65,61,"1,50+",0 - 2,Acertado,1,6.50,0 - 1,Sí,1,1,2,No,No,8' V · 47' V,,,,,,,,,,0,0,0,0,LLDLW,WWDWL,Estadio Carlos Salazar Hijo
 2026-11-28,21:00,Chile: Segunda División,Provincial Osorno,Colchagua,Provincial Osorno o empate,Doble oport. local,1.29,2.07,3.40,3.15,78,"1,20-1,35",,,,,,,,,,,,,,,,,,,,,,,,,,,,
-2026-11-28,21:00,Guatemala: Liga Nacional,Malacateco,Marquense,Gana Malacateco,Gana local,1.72,1.72,3.35,4.65,58,"1,50+",,,,,,,,,,,,,,,,,,,,,,,,,,,,
+2026-11-28,21:00,Guatemala: Liga Nacional,Malacateco,Marquense,Gana Malacateco,Gana local,1.72,1.72,3.35,4.65,58,"1,50+",0 - 0,Fallado,0,-10.00,0 - 0,No,0,0,0,No,No,,,,,,,,,,,,,,,DLLLL,DWLLL,Estadio Municipal Santa Lucía
 2026-11-28,21:00,Chile: Primera B,Magallanes,San Marcos de Arica,Magallanes o empate,Doble oport. local,1.26,1.99,3.40,3.54,79,"1,20-1,35",,,,,,,,,,,,,,,,,,,,,,,,,,,,
-2026-11-28,21:00,Guatemala: Liga Nacional,Deportivo San Pedro,Guastatoya,Gana Deportivo San Pedro,Gana local,1.48,1.48,3.68,6.17,68,"1,35-1,50",,,,,,,,,,,,,,,,,,,,,,,,,,,,
-2026-11-28,21:00,Chile: Primera División,Coquimbo Unido,Deportes Limache,Coquimbo Unido o empate,Doble oport. local,1.19,1.77,3.65,3.78,84,"1,01-1,20",,,,,,,,,,,,,,,,,,,,,,,,,,,,
-2026-11-28,21:00,Guatemala: Liga Nacional,Comunicaciones,Xelajú,Comunicaciones o empate,Doble oport. local,1.25,2.10,3.10,3.22,80,"1,20-1,35",,,,,,,,,,,,,,,,,,,,,,,,,,,,
-2026-11-28,21:00,Guatemala: Liga Nacional,Aurora,Cobán Imperial,Cobán Imperial o empate,Doble oport. visitante,1.46,2.47,3.35,2.60,68,"1,35-1,50",,,,,,,,,,,,,,,,,,,,,,,,,,,,
-2026-11-28,21:00,Guatemala: Liga Nacional,Antigua GFC,Mixco,Gana Antigua GFC,Gana local,1.53,1.53,3.75,5.00,65,"1,50+",,,,,,,,,,,,,,,,,,,,,,,,,,,,
-2026-11-28,20:30,Portugal: Primeira Liga,Vitória SC,Estrela,Gana Vitória SC,Gana local,1.67,1.67,3.75,5.00,60,"1,50+",,,,,,,,,,,,,,,,,,,,,,,,,,,,
-2026-11-28,20:00,Spain: La Liga,Real Madrid,Alaves,Gana Real Madrid,Gana local,1.14,1.14,8.50,17.50,88,"1,01-1,20",,,,,,,,,,,,,,,,,,,,,,,,,,,,
+2026-11-28,21:00,Guatemala: Liga Nacional,Deportivo San Pedro,Guastatoya,Gana Deportivo San Pedro,Gana local,1.48,1.48,3.68,6.17,68,"1,35-1,50",2 - 0,Acertado,1,4.80,1 - 0,Sí,1,1,2,No,No,9' L · 52' L,,,,,,,,,,0,0,0,0,WLWLW,LWLWL,Estadio Municipal de San Pedro Sacatepéquez
+2026-11-28,21:00,Chile: Primera División,Coquimbo Unido,Deportes Limache,Coquimbo Unido o empate,Doble oport. local,1.19,1.77,3.65,3.78,84,"1,01-1,20",3 - 1,Acertado,1,1.90,1 - 1,Sí,2,2,4,Sí,Sí,14' L · 58' L · 71' L · 45'+1' V,4,6,10,19,13,9,7,53.9,46.1,4,1,0,0,WDWWW,LLLWW,Estadio Francisco Sánchez Rumoroso
+2026-11-28,21:00,Guatemala: Liga Nacional,Comunicaciones,Xelajú,Comunicaciones o empate,Doble oport. local,1.25,2.10,3.10,3.22,80,"1,20-1,35",2 - 0,Acertado,1,2.50,0 - 0,No,0,2,2,No,No,67' L · 74' L,,,,,,,,,,0,0,0,0,WLWWW,LWWWW,Estadio Cementos Progreso
+2026-11-28,21:00,Guatemala: Liga Nacional,Aurora,Cobán Imperial,Cobán Imperial o empate,Doble oport. visitante,1.46,2.47,3.35,2.60,68,"1,35-1,50",1 - 1,Acertado,1,4.60,0 - 0,No,0,2,2,No,Sí,53' L · 69' V,,,,,,,,,,0,0,0,0,DLLLL,DWLLW,Estadio Santo Domingo de Guzmán
+2026-11-28,21:00,Guatemala: Liga Nacional,Antigua GFC,Mixco,Gana Antigua GFC,Gana local,1.53,1.53,3.75,5.00,65,"1,50+",1 - 1,Fallado,0,-10.00,0 - 0,No,0,2,2,No,Sí,90'+3' L · 60' V,,,,,,,,,,0,0,0,0,DDDWW,DWWWL,Estadio Pensativo
+2026-11-28,20:30,Portugal: Primeira Liga,Vitória SC,Estrela,Gana Vitória SC,Gana local,1.67,1.67,3.75,5.00,60,"1,50+",1 - 1,Fallado,0,-10.00,1 - 1,Sí,2,0,2,No,Sí,14' L · 38' V,8,3,11,17,6,6,2,66.9,33.1,6,4,0,1,DLLDW,DWLLL,Estádio D. Afonso Henriques
+2026-11-28,20:00,Spain: La Liga,Real Madrid,Alaves,Gana Real Madrid,Gana local,1.14,1.14,8.50,17.50,88,"1,01-1,20",1 - 2,Fallado,0,-10.00,0 - 1,Sí,1,2,3,Sí,Sí,69' L · 22' V · 61' V,13,1,14,24,8,7,2,74.3,25.7,4,3,1,0,DWWWW,DWWDL,Santiago Bernabéu
 2026-11-28,20:00,CONMEBOL Libertadores,Palmeiras,Estudiantes L.P.,Palmeiras o empate,Doble oport. local,1.20,2.00,3.00,4.33,83,"1,20-1,35",,,,,,,,,,,,,,,,,,,,,,,,,,,,
 2026-11-28,20:00,Spain: Primera División RFEF - Group 1,Extremadura 1924,Cacereño,Extremadura 1924 o empate,Doble oport. local,1.18,1.80,3.40,4.15,85,"1,01-1,20",,,,,,,,,,,,,,,,,,,,,,,,,,,,
-2026-11-28,20:00,Netherlands: Eredivisie,Cambuur,Sparta Rotterdam,Cambuur o empate,Doble oport. local,1.37,2.15,3.75,3.10,73,"1,35-1,50",,,,,,,,,,,,,,,,,,,,,,,,,,,,
-2026-11-28,19:45,France: Ligue 1,Paris Saint Germain,Lorient,Gana Paris Saint Germain,Gana local,1.25,1.25,7.07,13.10,80,"1,20-1,35",,,,,,,,,,,,,,,,,,,,,,,,,,,,
-2026-11-28,19:45,France: Ligue 1,Nice,Estac Troyes,Gana Nice,Gana local,1.67,1.67,4.00,5.00,60,"1,50+",,,,,,,,,,,,,,,,,,,,,,,,,,,,
+2026-11-28,20:00,Netherlands: Eredivisie,Cambuur,Sparta Rotterdam,Cambuur o empate,Doble oport. local,1.37,2.15,3.75,3.10,73,"1,35-1,50",2 - 2,Acertado,1,3.70,1 - 0,Sí,1,3,4,Sí,Sí,16' L · 50' L · 47' V · 64' V,4,2,6,17,14,3,5,54.8,45.2,0,0,0,0,DWLWW,DLLWL,Kooi Stadium
+2026-11-28,19:45,France: Ligue 1,Paris Saint Germain,Lorient,Gana Paris Saint Germain,Gana local,1.25,1.25,7.07,13.10,80,"1,20-1,35",2 - 0,Acertado,1,2.50,1 - 0,Sí,1,1,2,No,No,32' L · 67' L,10,4,14,26,6,12,1,65.4,34.6,1,0,0,0,WDWWW,LDWLD,Parc des Princes
+2026-11-28,19:45,France: Ligue 1,Nice,Estac Troyes,Gana Nice,Gana local,1.67,1.67,4.00,5.00,60,"1,50+",4 - 1,Acertado,1,6.70,2 - 1,Sí,3,2,5,Sí,Sí,8' L · 36' L · 65' L · 69' L · 24' V,7,7,14,17,12,7,2,57.1,42.9,1,0,0,0,WLWWW,LWLWD,Allianz Riviera
 2026-11-28,19:45,Belgium: Jupiler Pro League,Lommel United,Zulte Waregem,Zulte Waregem o empate,Doble oport. visitante,1.44,2.60,3.60,2.40,69,"1,35-1,50",,,,,,,,,,,,,,,,,,,,,,,,,,,,
-2026-11-28,19:45,France: Ligue 1,Le Mans,Lille,Lille o empate,Doble oport. visitante,1.32,3.88,3.65,2.07,76,"1,20-1,35",,,,,,,,,,,,,,,,,,,,,,,,,,,,
-2026-11-28,19:45,France: Ligue 1,Le Havre,Strasbourg,Strasbourg o empate,Doble oport. visitante,1.34,3.25,3.40,2.20,75,"1,20-1,35",,,,,,,,,,,,,,,,,,,,,,,,,,,,
+2026-11-28,19:45,France: Ligue 1,Le Mans,Lille,Lille o empate,Doble oport. visitante,1.32,3.88,3.65,2.07,76,"1,20-1,35",2 - 1,Fallado,0,-10.00,1 - 0,Sí,1,2,3,Sí,Sí,45'+2' L · 88' L · 61' V,6,3,9,15,10,5,3,40.8,59.2,3,6,0,0,WWDLD,LWLWD,Stade Marie-Marvingt
+2026-11-28,19:45,France: Ligue 1,Le Havre,Strasbourg,Strasbourg o empate,Doble oport. visitante,1.34,3.25,3.40,2.20,75,"1,20-1,35",1 - 3,Acertado,1,3.40,0 - 1,Sí,1,3,4,Sí,Sí,90' L · 7' V · 58' V · 88' V,5,3,8,10,26,2,14,34.4,65.6,0,2,1,0,LLLLL,WLLWL,Stade Océane
 2026-11-28,19:45,Italy: Serie A,Inter,Genoa,Gana Inter,Gana local,1.34,1.34,5.40,8.50,75,"1,20-1,35",,,,,,,,,,,,,,,,,,,,,,,,,,,,
 2026-11-28,19:45,Belgium: Jupiler Pro League,Charleroi,SK Beveren,Gana Charleroi,Gana local,1.52,1.52,4.51,5.95,66,"1,50+",,,,,,,,,,,,,,,,,,,,,,,,,,,,
-2026-11-28,19:30,Germany: 2. Bundesliga,VfL Osnabrück,Hannover 96,Hannover 96 o empate,Doble oport. visitante,1.35,3.02,3.64,2.15,74,"1,35-1,50",,,,,,,,,,,,,,,,,,,,,,,,,,,,
+2026-11-28,19:30,Germany: 2. Bundesliga,VfL Osnabrück,Hannover 96,Hannover 96 o empate,Doble oport. visitante,1.35,3.02,3.64,2.15,74,"1,35-1,50",0 - 1,Acertado,1,3.50,0 - 0,No,0,1,1,No,No,72' V,8,2,10,16,11,2,2,52.5,47.5,1,2,0,0,LDLLW,WWDWL,Stadion an der Bremer Brücke'
 2026-11-28,19:30,Switzerland: Super League,Servette FC,Lausanne,Servette FC o empate,Doble oport. local,1.27,1.96,3.58,3.56,79,"1,20-1,35",,,,,,,,,,,,,,,,,,,,,,,,,,,,
-2026-11-28,19:30,USA: Major League Soccer,Houston Dynamo,San Jose Earthquakes,Houston Dynamo o empate,Doble oport. local,1.30,1.98,3.80,3.55,77,"1,20-1,35",,,,,,,,,,,,,,,,,,,,,,,,,,,,
+2026-11-28,19:30,USA: Major League Soccer,Houston Dynamo,San Jose Earthquakes,Houston Dynamo o empate,Doble oport. local,1.30,1.98,3.80,3.55,77,"1,20-1,35",3 - 2,Acertado,1,3.00,2 - 0,Sí,2,3,5,Sí,Sí,6' L · 13' L · 90'+4' L · 58' V · 68' V,6,2,8,15,11,7,4,45.9,54.1,1,1,0,0,WLLLW,LWLWD,Shell Energy Stadium
 2026-11-28,19:30,Andorra: 1a Divisió,Esperança d'Andorra,Ranger's,Ranger's o empate,Doble oport. visitante,1.16,4.00,3.70,1.70,86,"1,01-1,20",,,,,,,,,,,,,,,,,,,,,,,,,,,,
 2026-11-28,19:15,Poland: Ekstraklasa,Wisla Krakow,Motor Lublin,Wisla Krakow o empate,Doble oport. local,1.25,1.88,3.75,3.65,80,"1,20-1,35",,,,,,,,,,,,,,,,,,,,,,,,,,,,
 2026-11-28,19:00,Belgium: First Amateur Division,Thes Sport,Merelbeke,Gana Thes Sport,Gana local,1.58,1.58,3.84,4.66,63,"1,50+",,,,,,,,,,,,,,,,,,,,,,,,,,,,
@@ -481,18 +481,18 @@ Fecha,Hora,Liga,Local,Visitante,Pronóstico,Tipo,Cuota,Cuota 1,Cuota X,Cuota 2,P
 2026-11-28,19:00,Suriname: Eerste Divisie,Broki,Notch,Notch o empate,Doble oport. visitante,1.39,2.57,3.45,2.32,72,"1,35-1,50",,,,,,,,,,,,,,,,,,,,,,,,,,,,
 2026-11-28,19:00,Spain: Segunda División RFEF - Group 3,Alcoyano,Lorca Deportiva,Alcoyano o empate,Doble oport. local,1.30,2.18,3.20,3.15,77,"1,20-1,35",,,,,,,,,,,,,,,,,,,,,,,,,,,,
 2026-11-28,18:45,Israel: Liga Alef,Maccabi Neve Sha'anan,Hapoel Migdal HaEmek,Hapoel Migdal HaEmek o empate,Doble oport. visitante,1.39,2.48,3.44,2.34,72,"1,35-1,50",,,,,,,,,,,,,,,,,,,,,,,,,,,,
-2026-11-28,18:30,Italy: Serie B,Palermo,Benevento,Palermo o empate,Doble oport. local,1.22,1.82,3.68,4.03,82,"1,20-1,35",,,,,,,,,,,,,,,,,,,,,,,,,,,,
+2026-11-28,18:30,Italy: Serie B,Palermo,Benevento,Palermo o empate,Doble oport. local,1.22,1.82,3.68,4.03,82,"1,20-1,35",3 - 0,Acertado,1,2.20,3 - 0,Sí,3,0,3,Sí,No,9' L · 28' L · 40' L,6,5,11,15,11,8,2,36.2,63.8,0,1,0,0,WWLDW,LWLDL,Stadio Renzo Barbera
 2026-11-28,18:30,Argentina: Primera C,Canuelas,Estrella Del Sur,Canuelas o empate,Doble oport. local,1.24,2.18,2.85,3.30,81,"1,20-1,35",,,,,,,,,,,,,,,,,,,,,,,,,,,,
 2026-11-28,18:30,Argentina: Primera C,Berazategui,Sportivo Barracas,Berazategui o empate,Doble oport. local,1.26,2.20,2.94,3.18,79,"1,20-1,35",,,,,,,,,,,,,,,,,,,,,,,,,,,,
-2026-11-28,18:30,Austria: Bundesliga,Austria Lustenau,Rapid Vienna,Gana Rapid Vienna,Gana visitante,1.33,8.50,5.00,1.33,75,"1,20-1,35",,,,,,,,,,,,,,,,,,,,,,,,,,,,
+2026-11-28,18:30,Austria: Bundesliga,Austria Lustenau,Rapid Vienna,Gana Rapid Vienna,Gana visitante,1.33,8.50,5.00,1.33,75,"1,20-1,35",2 - 3,Acertado,1,3.30,1 - 2,Sí,3,2,5,Sí,Sí,33' L · 60' L · 29' V · 45' V · 48' V,0,0,0,0,0,0,0,0,0,4,1,0,0,DWWLL,DWWWW,SUN MINIMEAL Arena
 2026-11-28,18:15,Hungary: NB I,Kisvarda FC,Nyiregyhaza,Nyiregyhaza o empate,Doble oport. visitante,1.33,2.82,3.26,2.25,75,"1,20-1,35",,,,,,,,,,,,,,,,,,,,,,,,,,,,
 2026-11-28,18:15,Israel: Ligat Ha'al,Beitar Jerusalem,Hapoel Katamon,Gana Beitar Jerusalem,Gana local,1.38,1.38,4.50,6.00,72,"1,35-1,50",,,,,,,,,,,,,,,,,,,,,,,,,,,,
 2026-11-28,18:00,Luxembourg: National Division,Wiltz,US Hostert,US Hostert o empate,Doble oport. visitante,1.40,2.55,3.70,2.25,71,"1,35-1,50",,,,,,,,,,,,,,,,,,,,,,,,,,,,
 2026-11-28,18:00,Spain: Segunda División RFEF - Group 4,Sanluqueño,Antoniano,Sanluqueño o empate,Doble oport. local,1.29,2.21,3.08,3.04,78,"1,20-1,35",,,,,,,,,,,,,,,,,,,,,,,,,,,,
-2026-11-28,18:00,France: Coupe de France,Saint Etienne,Villefranche,Gana Saint Etienne,Gana local,1.26,1.26,6.93,12.50,79,"1,20-1,35",,,,,,,,,,,,,,,,,,,,,,,,,,,,
+2026-11-28,18:00,France: Coupe de France,Saint Etienne,Villefranche,Gana Saint Etienne,Gana local,1.26,1.26,6.93,12.50,79,"1,20-1,35",5 - 0,Acertado,1,2.60,,,,,5,Sí,No,,,,,,,,,,,,,,,WWWWL,LWLLL,Stade Geoffroy Guichard
 2026-11-28,18:00,Israel: Ligat Ha'al,Maccabi Netanya,Hapoel Beer Sheva,Hapoel Beer Sheva o empate,Doble oport. visitante,1.34,3.00,3.65,2.12,75,"1,20-1,35",,,,,,,,,,,,,,,,,,,,,,,,,,,,
 2026-11-28,18:00,Portugal: Segunda Liga,Lusitânia Lourosa,Vizela,Lusitânia Lourosa o empate,Doble oport. local,1.30,2.20,3.20,3.22,77,"1,20-1,35",,,,,,,,,,,,,,,,,,,,,,,,,,,,
-2026-11-28,18:00,Greece: Super League 1,Kifisia,Kalamata,Kifisia o empate,Doble oport. local,1.19,1.80,3.50,4.50,84,"1,01-1,20",,,,,,,,,,,,,,,,,,,,,,,,,,,,
+2026-11-28,18:00,Greece: Super League 1,Kifisia,Kalamata,Kifisia o empate,Doble oport. local,1.19,1.80,3.50,4.50,84,"1,01-1,20",2 - 2,Acertado,1,1.90,1 - 1,Sí,2,2,4,Sí,Sí,36' L · 62' L · 20' V · 53' V,4,5,9,18,11,3,5,68.4,31.6,2,3,0,0,DLWLW,DLDDL,Apostolos Nikolaidis
 2026-11-28,18:00,Romania: Liga I,FCSB,Csikszereda,Gana FCSB,Gana local,1.26,1.26,5.50,9.25,79,"1,20-1,35",,,,,,,,,,,,,,,,,,,,,,,,,,,,
 2026-11-28,18:00,Mexico: Liga Premier Serie A,Cañoneros Marina,Halcones Negros,Gana Halcones Negros,Gana visitante,1.04,29.00,13.00,1.04,96,"1,01-1,20",,,,,,,,,,,,,,,,,,,,,,,,,,,,
 2026-11-28,18:00,Northern-Ireland: Premiership,Ballymena United,Cliftonville FC,Cliftonville FC o empate,Doble oport. visitante,1.33,2.75,3.50,2.15,75,"1,20-1,35",,,,,,,,,,,,,,,,,,,,,,,,,,,,
@@ -500,25 +500,25 @@ Fecha,Hora,Liga,Local,Visitante,Pronóstico,Tipo,Cuota,Cuota 1,Cuota X,Cuota 2,P
 2026-11-28,17:45,Spain: Primera División RFEF - Group 1,Zamora,Pontevedra,Zamora o empate,Doble oport. local,1.18,1.85,3.25,3.60,85,"1,01-1,20",,,,,,,,,,,,,,,,,,,,,,,,,,,,
 2026-11-28,17:45,Spain: Tercera División RFEF - Group 5,San Juan Atletico de Montcada,Badalona,Badalona o empate,Doble oport. visitante,1.22,3.50,3.40,1.90,82,"1,20-1,35",,,,,,,,,,,,,,,,,,,,,,,,,,,,
 2026-11-28,17:45,Spain: Primera División RFEF - Group 1,Real Unión,Arenas Getxo,Gana Real Unión,Gana local,1.55,1.55,3.90,4.75,65,"1,50+",,,,,,,,,,,,,,,,,,,,,,,,,,,,
-2026-11-28,17:45,Netherlands: Eredivisie,PSV Eindhoven,GO Ahead Eagles,Gana PSV Eindhoven,Gana local,1.22,1.22,6.50,11.00,82,"1,20-1,35",,,,,,,,,,,,,,,,,,,,,,,,,,,,
+2026-11-28,17:45,Netherlands: Eredivisie,PSV Eindhoven,GO Ahead Eagles,Gana PSV Eindhoven,Gana local,1.22,1.22,6.50,11.00,82,"1,20-1,35",4 - 0,Acertado,1,2.20,2 - 0,Sí,2,2,4,Sí,No,30' L · 36' L · 82' L · 90' L,6,8,14,22,21,7,10,64,36,0,0,0,0,DLWWL,DLWLW,Philips Stadion
 2026-11-28,17:45,Spain: Primera División RFEF - Group 1,Lugo,UD Ourense,Gana Lugo,Gana local,1.45,1.45,3.80,6.00,69,"1,35-1,50",,,,,,,,,,,,,,,,,,,,,,,,,,,,
 2026-11-28,17:45,Spain: Primera División RFEF - Group 2,Juventud Torremolinos,FC Cartagena,FC Cartagena o empate,Doble oport. visitante,1.26,3.20,3.22,2.07,79,"1,20-1,35",,,,,,,,,,,,,,,,,,,,,,,,,,,,
 2026-11-28,17:45,Spain: Primera División RFEF - Group 2,Alcorcon,Zaragoza,Alcorcon o empate,Doble oport. local,1.28,2.10,3.30,3.20,78,"1,20-1,35",,,,,,,,,,,,,,,,,,,,,,,,,,,,
 2026-11-28,17:30,Spain: Tercera División RFEF - Group 16,Yagüe,Oyonesa,Oyonesa o empate,Doble oport. visitante,1.21,3.40,3.50,1.85,83,"1,20-1,35",,,,,,,,,,,,,,,,,,,,,,,,,,,,
-2026-11-28,17:30,Germany: Bundesliga,VfB Stuttgart,Eintracht Frankfurt,VfB Stuttgart o empate,Doble oport. local,1.26,1.75,4.55,3.80,79,"1,20-1,35",,,,,,,,,,,,,,,,,,,,,,,,,,,,
+2026-11-28,17:30,Germany: Bundesliga,VfB Stuttgart,Eintracht Frankfurt,VfB Stuttgart o empate,Doble oport. local,1.26,1.75,4.55,3.80,79,"1,20-1,35",2 - 2,Acertado,1,2.60,1 - 1,Sí,2,2,4,Sí,Sí,42' L · 53' L · 45'+2' V · 62' V,6,8,14,19,20,5,7,47.5,52.5,4,1,0,0,DLDWL,DWDWW,MHPArena
 2026-11-28,17:30,Bosnia: Premijer Liga,Siroki Brijeg,Zrinjski,Gana Zrinjski,Gana visitante,1.48,6.30,3.68,1.48,68,"1,35-1,50",,,,,,,,,,,,,,,,,,,,,,,,,,,,
 2026-11-28,17:30,Spain: Tercera División RFEF - Group 15,San Juan,Avance Ezcabarte,San Juan o empate,Doble oport. local,1.10,1.59,3.52,5.13,91,"1,01-1,20",,,,,,,,,,,,,,,,,,,,,,,,,,,,
-2026-11-28,17:30,England: Premier League,Ipswich,Aston Villa,Aston Villa o empate,Doble oport. visitante,1.35,3.62,4.08,2.02,74,"1,35-1,50",,,,,,,,,,,,,,,,,,,,,,,,,,,,
+2026-11-28,17:30,England: Premier League,Ipswich,Aston Villa,Aston Villa o empate,Doble oport. visitante,1.35,3.62,4.08,2.02,74,"1,35-1,50",2 - 2,Acertado,1,3.50,1 - 2,Sí,3,1,4,Sí,Sí,18' L · 56' L · 16' V · 26' V,4,7,11,14,21,5,8,33.9,66.1,2,5,0,0,DLLDD,DLDDL,Portman Road
 2026-11-28,17:30,Serbia: Super Liga,FK Partizan,Radnicki NIS,Gana FK Partizan,Gana local,1.40,1.40,4.60,7.00,71,"1,35-1,50",,,,,,,,,,,,,,,,,,,,,,,,,,,,
-2026-11-28,17:30,Spain: La Liga,Elche,Atletico Madrid,Gana Atletico Madrid,Gana visitante,1.52,6.52,4.88,1.52,66,"1,50+",,,,,,,,,,,,,,,,,,,,,,,,,,,,
-2026-11-28,17:30,Spain: Segunda División,Eibar,Burgos,Eibar o empate,Doble oport. local,1.19,1.83,3.40,4.50,84,"1,01-1,20",,,,,,,,,,,,,,,,,,,,,,,,,,,,
-2026-11-28,17:30,USA: Major League Soccer,Charlotte,Chicago Fire,Chicago Fire o empate,Doble oport. visitante,1.49,2.65,3.90,2.40,67,"1,35-1,50",,,,,,,,,,,,,,,,,,,,,,,,,,,,
-2026-11-28,17:30,France: Coupe de France,Castanet,PAU,Gana PAU,Gana visitante,1.51,7.55,4.54,1.51,66,"1,50+",,,,,,,,,,,,,,,,,,,,,,,,,,,,
+2026-11-28,17:30,Spain: La Liga,Elche,Atletico Madrid,Gana Atletico Madrid,Gana visitante,1.52,6.52,4.88,1.52,66,"1,50+",2 - 3,Acertado,1,5.20,1 - 3,Sí,4,1,5,Sí,Sí,26' L · 48' L · 5' V · 7' V · 41' V,5,1,6,10,14,5,4,52.2,47.8,3,3,0,0,LDLLW,WWWLL,Estadio Martínez Valero
+2026-11-28,17:30,Spain: Segunda División,Eibar,Burgos,Eibar o empate,Doble oport. local,1.19,1.83,3.40,4.50,84,"1,01-1,20",3 - 0,Acertado,1,1.90,2 - 0,Sí,2,1,3,Sí,No,7' L · 38' L · 52' L,6,6,12,18,10,5,4,60.2,39.8,2,2,0,1,WLDWD,LWLWD,Ipurua
+2026-11-28,17:30,USA: Major League Soccer,Charlotte,Chicago Fire,Chicago Fire o empate,Doble oport. visitante,1.49,2.65,3.90,2.40,67,"1,35-1,50",2 - 1,Fallado,0,-10.00,1 - 0,Sí,1,2,3,Sí,Sí,8' L · 90'+5' L · 54' V,4,6,10,13,14,7,4,34.4,65.6,3,1,0,0,WWDWW,LLLWD,Bank of America Stadium
+2026-11-28,17:30,France: Coupe de France,Castanet,PAU,Gana PAU,Gana visitante,1.51,7.55,4.54,1.51,66,"1,50+",0 - 0,Fallado,0,-10.00,0 - 0,No,0,0,0,No,No,,,,,,,,,,,,,,,WW,LLWLW,Complexe sportif de Lautard
 2026-11-28,17:30,Saudi-Arabia: Pro League,Al-Ahli Jeddah,Al Taawon,Gana Al-Ahli Jeddah,Gana local,1.42,1.42,4.75,5.50,70,"1,35-1,50",,,,,,,,,,,,,,,,,,,,,,,,,,,,
 2026-11-28,17:15,Portugal: Liga 3,Pacos Ferreira,AD Marco 09,Pacos Ferreira o empate,Doble oport. local,1.28,2.12,3.25,3.20,78,"1,20-1,35",,,,,,,,,,,,,,,,,,,,,,,,,,,,
 2026-11-28,17:15,Wales: Premier League,Holywell,Llandudno,Gana Llandudno,Gana visitante,1.57,4.20,4.10,1.57,64,"1,50+",,,,,,,,,,,,,,,,,,,,,,,,,,,,
 2026-11-28,17:15,Spain: Tercera División RFEF - Group 5,Cornellà,Montañesa,Gana Cornellà,Gana local,1.51,1.51,3.62,5.88,66,"1,50+",,,,,,,,,,,,,,,,,,,,,,,,,,,,
-2026-11-28,17:15,Belgium: Jupiler Pro League,Cercle Brugge,KV Mechelen,Cercle Brugge o empate,Doble oport. local,1.27,1.91,3.75,3.60,79,"1,20-1,35",,,,,,,,,,,,,,,,,,,,,,,,,,,,
+2026-11-28,17:15,Belgium: Jupiler Pro League,Cercle Brugge,KV Mechelen,Cercle Brugge o empate,Doble oport. local,1.27,1.91,3.75,3.60,79,"1,20-1,35",3 - 1,Acertado,1,2.70,2 - 1,Sí,3,1,4,Sí,Sí,3' L · 34' L · 76' L · 9' V,6,4,10,12,10,4,3,46.8,53.2,2,4,0,1,WWWWL,LLLWW,Jan Breydel Stadium
 2026-11-28,17:00,Spain: Tercera División RFEF - Group 3,Tropezón,Cayón,Tropezón o empate,Doble oport. local,1.20,1.91,3.20,3.60,83,"1,20-1,35",5 - 1,Acertado,1,2.00,,,,,6,Sí,Sí,,,,,,,,,,,,,,,,,
 2026-11-28,17:00,Italy: Serie A,Torino,Lazio,Lazio o empate,Doble oport. visitante,1.30,3.55,3.40,2.10,77,"1,20-1,35",1 - 2,Acertado,1,3.00,0 - 2,Sí,2,1,3,Sí,Sí,62' L · 42' V · 44' V,3,8,11,12,20,7,4,40.1,59.9,1,0,0,0,LLDLL,WWDWW,Stadio Olimpico Grande Torino
 2026-11-28,17:00,France: Coupe de France,St-Pryvé St-Hilaire,Selongey,St-Pryvé St-Hilaire o empate,Doble oport. local,1.15,1.82,3.15,4.45,87,"1,01-1,20",3 - 0,Acertado,1,1.50,,,,,3,Sí,No,,,,,,,,,,,,,,,,,
