@@ -1,24 +1,23 @@
 {
- "fecha": "2026-11-28",
+ "fecha": "2026-11-29",
  "cuota": 1.6,
- "avisado": true,
+ "avisado": false,
  "legs": [
   {
-   "Fecha": "2026-11-28",
-   "Local": "Hamburger SV",
-   "Visitante": "Bayern Munich",
-   "Liga": "Germany: Bundesliga",
-   "Pronóstico": "Victoria Bayern Munich + más de 1,5 goles",
-   "Cuota": "1.25"
+   "Fecha": "2026-11-29",
+   "Local": "Brighton",
+   "Visitante": "Newcastle United",
+   "Liga": "England: Premier League",
+   "Pronóstico": "Brighton o empate + más de 1,5 goles",
+   "Cuota": "1.27"
   },
   {
-   "Fecha": "2026-11-28",
-   "Local": "Leeds United",
-   "Visitante": "Coventry",
-   "Liga": "England: Premier League",
-   "Pronóstico": "Leeds United o empate + más de 1,5 goles",
-   "Cuota": "1.28"
+   "Fecha": "2026-11-29",
+   "Local": "Zwolle",
+   "Visitante": "AZ Alkmaar",
+   "Liga": "Netherlands: Eredivisie",
+   "Pronóstico": "AZ Alkmaar o empate + más de 1,5 goles",
+   "Cuota": "1.26"
   }
- ],
- "estado": "perdida"
+ ]
 }
