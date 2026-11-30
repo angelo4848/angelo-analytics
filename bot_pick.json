@@ -1,24 +1,5 @@
 {
- "fecha": "2026-11-29",
- "cuota": 1.6,
- "avisado": true,
- "legs": [
-  {
-   "Fecha": "2026-11-29",
-   "Local": "Brighton",
-   "Visitante": "Newcastle United",
-   "Liga": "England: Premier League",
-   "Pronóstico": "Brighton o empate + más de 1,5 goles",
-   "Cuota": "1.27"
-  },
-  {
-   "Fecha": "2026-11-29",
-   "Local": "Zwolle",
-   "Visitante": "AZ Alkmaar",
-   "Liga": "Netherlands: Eredivisie",
-   "Pronóstico": "AZ Alkmaar o empate + más de 1,5 goles",
-   "Cuota": "1.26"
-  }
- ],
- "estado": "perdida"
+ "fecha": "2026-11-30",
+ "legs": [],
+ "avisado": true
 }
