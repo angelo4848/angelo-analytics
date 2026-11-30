@@ -1549,27 +1549,29 @@
    "liga": "India: Indian Super League",
    "local": "NorthEast United",
    "visitante": "Minerva Punjab",
-   "tendencia": "★★★ NorthEast United o empate · cuota ~1,20",
+   "tendencia": "★★★ NorthEast United o empate · cuota ~1,20 · ✓ acertado",
    "cuotas": [
     1.87,
     3.35,
     3.66
    ],
    "tipo": "HOME DC",
-   "inicio": "2026-11-30T14:00:00+00:00"
+   "inicio": "2026-11-30T14:00:00+00:00",
+   "resultado": "3 - 0"
   },
   {
    "liga": "Iran: Persian Gulf Pro League",
    "local": "Gol Gohar",
    "visitante": "Fajr Sepasi",
-   "tendencia": "★★★ Gol Gohar o empate · cuota ~1,30",
+   "tendencia": "★★★ Gol Gohar o empate · cuota ~1,30 · ✓ acertado",
    "cuotas": [
     2.33,
     2.92,
     2.96
    ],
    "tipo": "HOME DC",
-   "inicio": "2026-11-30T12:45:00+00:00"
+   "inicio": "2026-11-30T12:45:00+00:00",
+   "resultado": "1 - 1"
   },
   {
    "liga": "Israel: Ligat Ha'al",
@@ -1718,14 +1720,15 @@
    "liga": "Ukraine: Premier League",
    "local": "Kudrivka",
    "visitante": "FC Kharkiv",
-   "tendencia": "★★★ Gana FC Kharkiv · cuota 1,35",
+   "tendencia": "★★★ Gana FC Kharkiv · cuota 1,35 · ✗ fallado",
    "cuotas": [
     7.7,
     4.55,
     1.35
    ],
    "tipo": "AWAY WIN",
-   "inicio": "2026-11-30T11:00:00+00:00"
+   "inicio": "2026-11-30T11:00:00+00:00",
+   "resultado": "2 - 2"
   },
   {
    "liga": "Ukraine: Premier League",
@@ -1770,14 +1773,15 @@
    "liga": "Bulgaria: Second League",
    "local": "Marek",
    "visitante": "Fratria",
-   "tendencia": "★★★ Fratria o empate · cuota ~1,22",
+   "tendencia": "★★★ Fratria o empate · cuota ~1,22 · ✗ fallado",
    "cuotas": [
     3.45,
     3.25,
     1.95
    ],
    "tipo": "AWAY DC",
-   "inicio": "2026-11-30T12:30:00+00:00"
+   "inicio": "2026-11-30T12:30:00+00:00",
+   "resultado": "2 - 1"
   },
   {
    "liga": "Bulgaria: Second League",
@@ -1809,53 +1813,57 @@
    "liga": "Indonesia: Liga 2",
    "local": "Persiku Kudus",
    "visitante": "PSMS Medan",
-   "tendencia": "★★★ Gana PSMS Medan · cuota 1,14",
+   "tendencia": "★★★ Gana PSMS Medan · cuota 1,14 · ✓ acertado",
    "cuotas": [
     13.5,
     5.95,
     1.14
    ],
    "tipo": "AWAY WIN",
-   "inicio": "2026-11-30T08:30:00+00:00"
+   "inicio": "2026-11-30T08:30:00+00:00",
+   "resultado": "0 - 3"
   },
   {
    "liga": "Indonesia: Liga 2",
    "local": "Bekasi City",
    "visitante": "Semen Padang",
-   "tendencia": "★★★ Semen Padang o empate · cuota ~1,31",
+   "tendencia": "★★★ Semen Padang o empate · cuota ~1,31 · ✓ acertado",
    "cuotas": [
     2.87,
     3.25,
     2.2
    ],
    "tipo": "AWAY DC",
-   "inicio": "2026-11-30T12:00:00+00:00"
+   "inicio": "2026-11-30T12:00:00+00:00",
+   "resultado": "2 - 2"
   },
   {
    "liga": "Iran: Azadegan League",
    "local": "Be'sat Kermanshah",
    "visitante": "Shenavarsazi Qeshm",
-   "tendencia": "★★★ Shenavarsazi Qeshm o empate · cuota ~1,21",
+   "tendencia": "★★★ Shenavarsazi Qeshm o empate · cuota ~1,21 · ✗ fallado",
    "cuotas": [
     3.48,
     2.82,
     2.13
    ],
    "tipo": "AWAY DC",
-   "inicio": "2026-11-30T11:30:00+00:00"
+   "inicio": "2026-11-30T11:30:00+00:00",
+   "resultado": "2 - 0"
   },
   {
    "liga": "Iran: Azadegan League",
    "local": "Havadar",
    "visitante": "Shahin Bandar Ameri",
-   "tendencia": "★★★ Gana Shahin Bandar Ameri · cuota 1,55",
+   "tendencia": "★★★ Gana Shahin Bandar Ameri · cuota 1,55 · ✗ fallado",
    "cuotas": [
     6.48,
     3.21,
     1.55
    ],
    "tipo": "AWAY WIN",
-   "inicio": "2026-11-30T11:30:00+00:00"
+   "inicio": "2026-11-30T11:30:00+00:00",
+   "resultado": "2 - 1"
   },
   {
    "liga": "Iran: Azadegan League",
@@ -1900,14 +1908,15 @@
    "liga": "Kenya: Super League",
    "local": "Naivas",
    "visitante": "BB FC",
-   "tendencia": "★★★ Naivas o empate · cuota ~1,14",
+   "tendencia": "★★★ Naivas o empate · cuota ~1,14 · ✓ acertado",
    "cuotas": [
     1.79,
     3.14,
     4.32
    ],
    "tipo": "HOME DC",
-   "inicio": "2026-11-30T12:00:00+00:00"
+   "inicio": "2026-11-30T12:00:00+00:00",
+   "resultado": "0 - 0"
   },
   {
    "liga": "Poland: I Liga",
@@ -1939,14 +1948,15 @@
    "liga": "Russia: First League",
    "local": "Ural",
    "visitante": "Shinnik Yaroslavl",
-   "tendencia": "★★★ Gana Ural · cuota 1,46",
+   "tendencia": "★★★ Gana Ural · cuota 1,46 · ✓ acertado",
    "cuotas": [
     1.46,
     4.51,
     7.05
    ],
    "tipo": "HOME WIN",
-   "inicio": "2026-11-30T14:00:00+00:00"
+   "inicio": "2026-11-30T14:00:00+00:00",
+   "resultado": "2 - 0"
   },
   {
    "liga": "Russia: First League",
@@ -1965,27 +1975,29 @@
    "liga": "Thailand: Thai League 2",
    "local": "Songkhla",
    "visitante": "Muangthong United",
-   "tendencia": "★★★ Muangthong United o empate · cuota ~1,17",
+   "tendencia": "★★★ Muangthong United o empate · cuota ~1,17 · ✓ acertado",
    "cuotas": [
     3.9,
     3.75,
     1.7
    ],
    "tipo": "AWAY DC",
-   "inicio": "2026-11-30T12:00:00+00:00"
+   "inicio": "2026-11-30T12:00:00+00:00",
+   "resultado": "1 - 1"
   },
   {
    "liga": "Ukraine: Persha Liga",
    "local": "Chernihiv",
    "visitante": "Probiy Horodenka",
-   "tendencia": "★★★ Chernihiv o empate · cuota ~1,31",
+   "tendencia": "★★★ Chernihiv o empate · cuota ~1,31 · ✗ fallado",
    "cuotas": [
     2.11,
     3.49,
     2.94
    ],
    "tipo": "HOME DC",
-   "inicio": "2026-11-30T10:00:00+00:00"
+   "inicio": "2026-11-30T10:00:00+00:00",
+   "resultado": "1 - 3"
   },
   {
    "liga": "Uruguay: Copa Uruguay",
@@ -2004,14 +2016,15 @@
    "liga": "Armenia: Premier League",
    "local": "Sardarapat",
    "visitante": "Ararat-Armenia",
-   "tendencia": "★★★ Gana Ararat-Armenia · cuota 1,34",
+   "tendencia": "★★★ Gana Ararat-Armenia · cuota 1,34 · ✓ acertado",
    "cuotas": [
     7.7,
     4.3,
     1.34
    ],
    "tipo": "AWAY WIN",
-   "inicio": "2026-11-30T11:00:00+00:00"
+   "inicio": "2026-11-30T11:00:00+00:00",
+   "resultado": "0 - 4"
   },
   {
    "liga": "Armenia: Premier League",
@@ -2056,53 +2069,57 @@
    "liga": "Kenya: FKF Premier League",
    "local": "Kenya Police",
    "visitante": "Murang'a SEAL",
-   "tendencia": "★★★ Kenya Police o empate · cuota ~1,14",
+   "tendencia": "★★★ Kenya Police o empate · cuota ~1,14 · ✓ acertado",
    "cuotas": [
     1.78,
     3.2,
     4.3
    ],
    "tipo": "HOME DC",
-   "inicio": "2026-11-30T10:30:00+00:00"
+   "inicio": "2026-11-30T10:30:00+00:00",
+   "resultado": "2 - 0"
   },
   {
    "liga": "Kenya: FKF Premier League",
    "local": "Mombasa Elite",
    "visitante": "APS Bomet",
-   "tendencia": "★★★ APS Bomet o empate · cuota ~1,30",
+   "tendencia": "★★★ APS Bomet o empate · cuota ~1,30 · ✓ acertado",
    "cuotas": [
     2.95,
     3.04,
     2.27
    ],
    "tipo": "AWAY DC",
-   "inicio": "2026-11-30T12:00:00+00:00"
+   "inicio": "2026-11-30T12:00:00+00:00",
+   "resultado": "0 - 0"
   },
   {
    "liga": "Kenya: FKF Premier League",
    "local": "Mathare United",
    "visitante": "GOR Mahia",
-   "tendencia": "★★★ Gana GOR Mahia · cuota 1,57",
+   "tendencia": "★★★ Gana GOR Mahia · cuota 1,57 · ✓ acertado",
    "cuotas": [
     5.6,
     3.35,
     1.57
    ],
    "tipo": "AWAY WIN",
-   "inicio": "2026-11-30T12:30:00+00:00"
+   "inicio": "2026-11-30T12:30:00+00:00",
+   "resultado": "1 - 3"
   },
   {
    "liga": "Montenegro: First League",
    "local": "Bokelj",
    "visitante": "Jezero",
-   "tendencia": "★★★ Bokelj o empate · cuota ~1,24",
+   "tendencia": "★★★ Bokelj o empate · cuota ~1,24 · ✓ acertado",
    "cuotas": [
     2.1,
     3.0,
     3.25
    ],
    "tipo": "HOME DC",
-   "inicio": "2026-11-30T12:00:00+00:00"
+   "inicio": "2026-11-30T12:00:00+00:00",
+   "resultado": "1 - 1"
   },
   {
    "liga": "Morocco: Botola Pro",
@@ -2121,53 +2138,57 @@
    "liga": "Serbia: Super Liga",
    "local": "Zemun",
    "visitante": "Radnicki 1923",
-   "tendencia": "★★★ Radnicki 1923 o empate · cuota ~1,14",
+   "tendencia": "★★★ Radnicki 1923 o empate · cuota ~1,14 · ✓ acertado",
    "cuotas": [
     4.2,
     3.3,
     1.75
    ],
    "tipo": "AWAY DC",
-   "inicio": "2026-11-30T13:00:00+00:00"
+   "inicio": "2026-11-30T13:00:00+00:00",
+   "resultado": "1 - 4"
   },
   {
    "liga": "Algeria: Ligue 1",
    "local": "JS El Biar",
    "visitante": "ASO Chlef",
-   "tendencia": "★★★ JS El Biar o empate · cuota ~1,17",
+   "tendencia": "★★★ JS El Biar o empate · cuota ~1,17 · ✓ acertado",
    "cuotas": [
     1.91,
     3.0,
     4.35
    ],
    "tipo": "HOME DC",
-   "inicio": "2026-11-30T13:00:00+00:00"
+   "inicio": "2026-11-30T13:00:00+00:00",
+   "resultado": "2 - 0"
   },
   {
    "liga": "Algeria: Ligue 1",
    "local": "Khenchela",
    "visitante": "ES Setif",
-   "tendencia": "★★★ Khenchela o empate · cuota ~1,25",
+   "tendencia": "★★★ Khenchela o empate · cuota ~1,25 · ✓ acertado",
    "cuotas": [
     2.25,
     2.8,
     3.1
    ],
    "tipo": "HOME DC",
-   "inicio": "2026-11-30T13:00:00+00:00"
+   "inicio": "2026-11-30T13:00:00+00:00",
+   "resultado": "1 - 1"
   },
   {
    "liga": "Algeria: Ligue 1",
    "local": "US Biskra",
    "visitante": "MB Rouisset",
-   "tendencia": "★★★ US Biskra o empate · cuota ~1,20",
+   "tendencia": "★★★ US Biskra o empate · cuota ~1,20 · ✓ acertado",
    "cuotas": [
     2.15,
     2.7,
     3.7
    ],
    "tipo": "HOME DC",
-   "inicio": "2026-11-30T13:00:00+00:00"
+   "inicio": "2026-11-30T13:00:00+00:00",
+   "resultado": "0 - 0"
   },
   {
    "liga": "Brazil: Copa Fares Lopes",
@@ -2225,79 +2246,85 @@
    "liga": "Georgia: Erovnuli Liga 2",
    "local": "Gori",
    "visitante": "Gareji",
-   "tendencia": "★★★ Gori o empate · cuota ~1,33",
+   "tendencia": "★★★ Gori o empate · cuota ~1,33 · ✗ fallado",
    "cuotas": [
     2.18,
     3.4,
     2.94
    ],
    "tipo": "HOME DC",
-   "inicio": "2026-11-30T14:00:00+00:00"
+   "inicio": "2026-11-30T14:00:00+00:00",
+   "resultado": "1 - 2"
   },
   {
    "liga": "Georgia: Erovnuli Liga 2",
    "local": "Samtredia",
    "visitante": "Kolkheti Poti",
-   "tendencia": "★★★ Samtredia o empate · cuota ~1,24",
+   "tendencia": "★★★ Samtredia o empate · cuota ~1,24 · ✓ acertado",
    "cuotas": [
     1.91,
     3.5,
     3.3
    ],
    "tipo": "HOME DC",
-   "inicio": "2026-11-30T14:00:00+00:00"
+   "inicio": "2026-11-30T14:00:00+00:00",
+   "resultado": "2 - 2"
   },
   {
    "liga": "Georgia: Erovnuli Liga 2",
    "local": "Shturmi",
    "visitante": "Telavi",
-   "tendencia": "★★★ Shturmi o empate · cuota ~1,20",
+   "tendencia": "★★★ Shturmi o empate · cuota ~1,20 · ✓ acertado",
    "cuotas": [
     1.82,
     3.5,
     3.94
    ],
    "tipo": "HOME DC",
-   "inicio": "2026-11-30T14:00:00+00:00"
+   "inicio": "2026-11-30T14:00:00+00:00",
+   "resultado": "1 - 0"
   },
   {
    "liga": "Greece: Super League 2",
    "local": "Kallithea",
    "visitante": "Zakynthos",
-   "tendencia": "★★★ Gana Kallithea · cuota 1,05",
+   "tendencia": "★★★ Gana Kallithea · cuota 1,05 · ✓ acertado",
    "cuotas": [
     1.05,
     9.25,
     32.0
    ],
    "tipo": "HOME WIN",
-   "inicio": "2026-11-30T13:00:00+00:00"
+   "inicio": "2026-11-30T13:00:00+00:00",
+   "resultado": "2 - 1"
   },
   {
    "liga": "Indonesia: Liga Nusantara",
    "local": "Persegres Gresik United",
    "visitante": "Persipa Pati",
-   "tendencia": "★★★ Gana Persegres Gresik United · cuota 1,49",
+   "tendencia": "★★★ Gana Persegres Gresik United · cuota 1,49 · ✓ acertado",
    "cuotas": [
     1.49,
     3.82,
     5.67
    ],
    "tipo": "HOME WIN",
-   "inicio": "2026-11-30T12:00:00+00:00"
+   "inicio": "2026-11-30T12:00:00+00:00",
+   "resultado": "3 - 2"
   },
   {
    "liga": "Indonesia: Liga Nusantara",
    "local": "Persika Karanganyar",
    "visitante": "Putra Sang Fajar",
-   "tendencia": "★★★ Persika Karanganyar o empate · cuota ~1,19",
+   "tendencia": "★★★ Persika Karanganyar o empate · cuota ~1,19 · ✓ acertado",
    "cuotas": [
     1.82,
     3.45,
     3.72
    ],
    "tipo": "HOME DC",
-   "inicio": "2026-11-30T12:00:00+00:00"
+   "inicio": "2026-11-30T12:00:00+00:00",
+   "resultado": "0 - 0"
   },
   {
    "liga": "Israel: Liga Leumit",
@@ -2355,27 +2382,29 @@
    "liga": "Kosovo: Superliga",
    "local": "Dukagjini",
    "visitante": "Ballkani",
-   "tendencia": "★★★ Dukagjini o empate · cuota ~1,35",
+   "tendencia": "★★★ Dukagjini o empate · cuota ~1,35 · ✓ acertado",
    "cuotas": [
     2.35,
     3.15,
     2.75
    ],
    "tipo": "HOME DC",
-   "inicio": "2026-11-30T12:00:00+00:00"
+   "inicio": "2026-11-30T12:00:00+00:00",
+   "resultado": "3 - 0"
   },
   {
    "liga": "Kosovo: Superliga",
    "local": "Drenica Skënderaj",
    "visitante": "Vushtrria",
-   "tendencia": "★★★ Gana Drenica Skënderaj · cuota 1,61",
+   "tendencia": "★★★ Gana Drenica Skënderaj · cuota 1,61 · ✓ acertado",
    "cuotas": [
     1.61,
     3.7,
     4.61
    ],
    "tipo": "HOME WIN",
-   "inicio": "2026-11-30T12:00:00+00:00"
+   "inicio": "2026-11-30T12:00:00+00:00",
+   "resultado": "3 - 1"
   },
   {
    "liga": "Kuwait: Premier League",
@@ -2433,40 +2462,43 @@
    "liga": "Romania: Liga II",
    "local": "Metaloglobus",
    "visitante": "Cetatea Suceava",
-   "tendencia": "★★★ Cetatea Suceava o empate · cuota ~1,31",
+   "tendencia": "★★★ Cetatea Suceava o empate · cuota ~1,31 · ✓ acertado",
    "cuotas": [
     2.87,
     3.24,
     2.21
    ],
    "tipo": "AWAY DC",
-   "inicio": "2026-11-30T12:30:00+00:00"
+   "inicio": "2026-11-30T12:30:00+00:00",
+   "resultado": "1 - 2"
   },
   {
    "liga": "Saudi-Arabia: Division 1",
    "local": "Al Anwar",
    "visitante": "Al Zulfi",
-   "tendencia": "★★★ Al Zulfi o empate · cuota ~1,38",
+   "tendencia": "★★★ Al Zulfi o empate · cuota ~1,38 · ✓ acertado",
    "cuotas": [
     2.55,
     3.25,
     2.4
    ],
    "tipo": "AWAY DC",
-   "inicio": "2026-11-30T12:05:00+00:00"
+   "inicio": "2026-11-30T12:05:00+00:00",
+   "resultado": "0 - 1"
   },
   {
    "liga": "Saudi-Arabia: Division 1",
    "local": "Al Okhdood",
    "visitante": "Hajer",
-   "tendencia": "★★★ Al Okhdood o empate · cuota ~1,34",
+   "tendencia": "★★★ Al Okhdood o empate · cuota ~1,34 · ✓ acertado",
    "cuotas": [
     2.25,
     3.3,
     2.95
    ],
    "tipo": "HOME DC",
-   "inicio": "2026-11-30T12:35:00+00:00"
+   "inicio": "2026-11-30T12:35:00+00:00",
+   "resultado": "3 - 2"
   },
   {
    "liga": "Saudi-Arabia: Division 1",
@@ -2485,27 +2517,29 @@
    "liga": "Syria: Premier League",
    "local": "Al Nawaeir",
    "visitante": "Al Ittihad",
-   "tendencia": "★★★ Gana Al Ittihad · cuota 1,33",
+   "tendencia": "★★★ Gana Al Ittihad · cuota 1,33 · ✓ acertado",
    "cuotas": [
     7.45,
     4.48,
     1.33
    ],
    "tipo": "AWAY WIN",
-   "inicio": "2026-11-30T13:00:00+00:00"
+   "inicio": "2026-11-30T13:00:00+00:00",
+   "resultado": "0 - 2"
   },
   {
    "liga": "Tunisia: Ligue 2",
    "local": "Sfax Railways",
    "visitante": "US Tataouine",
-   "tendencia": "★★★ Sfax Railways o empate · cuota ~1,17",
+   "tendencia": "★★★ Sfax Railways o empate · cuota ~1,17 · ✓ acertado",
    "cuotas": [
     1.88,
     3.1,
     3.95
    ],
    "tipo": "HOME DC",
-   "inicio": "2026-11-30T13:00:00+00:00"
+   "inicio": "2026-11-30T13:00:00+00:00",
+   "resultado": "1 - 0"
   },
   {
    "liga": "England: Premier League",
