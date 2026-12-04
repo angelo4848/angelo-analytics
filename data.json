@@ -2407,53 +2407,57 @@
    "liga": "France: Ligue 1",
    "local": "Toulouse",
    "visitante": "Paris Saint Germain",
-   "tendencia": "★★★ Gana Paris Saint Germain · cuota 1,49",
+   "tendencia": "★★★ Gana Paris Saint Germain · cuota 1,49 · ✓ acertado",
    "cuotas": [
     6.45,
     5.23,
     1.49
    ],
    "tipo": "AWAY WIN",
-   "inicio": "2026-12-04T19:45:00+00:00"
+   "inicio": "2026-12-04T19:45:00+00:00",
+   "resultado": "0 - 2"
   },
   {
    "liga": "Germany: Bundesliga",
    "local": "Bayern München",
    "visitante": "SC Paderborn 07",
-   "tendencia": "★★★ Gana Bayern München · cuota 1,17",
+   "tendencia": "★★★ Gana Bayern München · cuota 1,17 · ✓ acertado",
    "cuotas": [
     1.17,
     10.5,
     15.0
    ],
    "tipo": "HOME WIN",
-   "inicio": "2026-12-04T19:30:00+00:00"
+   "inicio": "2026-12-04T19:30:00+00:00",
+   "resultado": "1 - 0"
   },
   {
    "liga": "Italy: Serie A",
    "local": "Bologna",
    "visitante": "AS Roma",
-   "tendencia": "★★★ AS Roma o empate · cuota ~1,19",
+   "tendencia": "★★★ AS Roma o empate · cuota ~1,19 · ✗ fallado",
    "cuotas": [
     4.75,
     4.0,
     1.7
    ],
    "tipo": "AWAY DC",
-   "inicio": "2026-12-04T19:45:00+00:00"
+   "inicio": "2026-12-04T19:45:00+00:00",
+   "resultado": "1 - 0"
   },
   {
    "liga": "Spain: La Liga",
    "local": "Alaves",
    "visitante": "Espanyol",
-   "tendencia": "★★★ Alaves o empate · cuota ~1,28",
+   "tendencia": "★★★ Alaves o empate · cuota ~1,28 · ✓ acertado",
    "cuotas": [
     2.0,
     3.55,
     4.15
    ],
    "tipo": "HOME DC",
-   "inicio": "2026-12-04T20:00:00+00:00"
+   "inicio": "2026-12-04T20:00:00+00:00",
+   "resultado": "2 - 2"
   },
   {
    "liga": "Armenia: Premier League",
@@ -2473,66 +2477,71 @@
    "liga": "Armenia: Premier League",
    "local": "BKMA",
    "visitante": "Gandzasar",
-   "tendencia": "★★★ BKMA o empate · cuota ~1,13",
+   "tendencia": "★★★ BKMA o empate · cuota ~1,13 · ✓ acertado",
    "cuotas": [
     1.62,
     3.7,
     4.51
    ],
    "tipo": "HOME DC",
-   "inicio": "2026-12-04T15:00:00+00:00"
+   "inicio": "2026-12-04T15:00:00+00:00",
+   "resultado": "0 - 0"
   },
   {
    "liga": "Austria: Bundesliga",
    "local": "SCR Altach",
    "visitante": "Red Bull Salzburg",
-   "tendencia": "★★★ Red Bull Salzburg o empate · cuota ~1,22",
+   "tendencia": "★★★ Red Bull Salzburg o empate · cuota ~1,22 · ✓ acertado",
    "cuotas": [
     4.1,
     4.0,
     1.75
    ],
    "tipo": "AWAY DC",
-   "inicio": "2026-12-04T18:30:00+00:00"
+   "inicio": "2026-12-04T18:30:00+00:00",
+   "resultado": "1 - 6"
   },
   {
    "liga": "Azerbaijan: Premyer Liqa",
    "local": "Zira",
    "visitante": "Sabah FA",
-   "tendencia": "★★★ Sabah FA o empate · cuota ~1,16",
+   "tendencia": "★★★ Sabah FA o empate · cuota ~1,16 · ✓ acertado",
    "cuotas": [
     3.9,
     3.5,
     1.73
    ],
    "tipo": "AWAY DC",
-   "inicio": "2026-12-04T15:00:00+00:00"
+   "inicio": "2026-12-04T15:00:00+00:00",
+   "resultado": "0 - 1"
   },
   {
    "liga": "Czech-Republic: Czech Liga",
    "local": "Pardubice",
    "visitante": "Slavia Praha",
-   "tendencia": "★★★ Gana Slavia Praha · cuota 1,60",
+   "tendencia": "★★★ Gana Slavia Praha · cuota 1,60 · ✓ acertado",
    "cuotas": [
     4.75,
     4.1,
     1.6
    ],
    "tipo": "AWAY WIN",
-   "inicio": "2026-12-04T16:00:00+00:00"
+   "inicio": "2026-12-04T16:00:00+00:00",
+   "resultado": "0 - 1"
   },
   {
    "liga": "England: Championship",
    "local": "Sheffield Utd",
    "visitante": "West Ham",
-   "tendencia": "★★★ West Ham o empate · cuota ~1,34",
+   "tendencia": "★★★ West Ham o empate · cuota ~1,34 · ✓ acertado",
    "cuotas": [
     3.2,
     3.3,
     2.25
    ],
    "tipo": "AWAY DC",
-   "inicio": "2026-12-04T20:00:00+00:00"
+   "inicio": "2026-12-04T20:00:00+00:00",
+   "resultado": "1 - 1"
   },
   {
    "liga": "Georgia: Erovnuli Liga",
@@ -2678,14 +2687,15 @@
    "liga": "Malta: Premier League",
    "local": "Birzebbuga",
    "visitante": "Balzan FC",
-   "tendencia": "★★★ Balzan FC o empate · cuota ~1,27",
+   "tendencia": "★★★ Balzan FC o empate · cuota ~1,27 · ✓ acertado",
    "cuotas": [
     3.25,
     3.45,
     2.02
    ],
    "tipo": "AWAY DC",
-   "inicio": "2026-12-04T19:00:00+00:00"
+   "inicio": "2026-12-04T19:00:00+00:00",
+   "resultado": "0 - 1"
   },
   {
    "liga": "Montenegro: First League",
@@ -2719,14 +2729,15 @@
    "liga": "Netherlands: Eredivisie",
    "local": "Telstar",
    "visitante": "Groningen",
-   "tendencia": "★★★ Groningen o empate · cuota ~1,41",
+   "tendencia": "★★★ Groningen o empate · cuota ~1,41 · ✓ acertado",
    "cuotas": [
     3.01,
     3.8,
     2.24
    ],
    "tipo": "AWAY DC",
-   "inicio": "2026-12-04T19:00:00+00:00"
+   "inicio": "2026-12-04T19:00:00+00:00",
+   "resultado": "1 - 1"
   },
   {
    "liga": "Nigeria: NPFL",
@@ -2745,105 +2756,113 @@
    "liga": "Northern-Ireland: Premiership",
    "local": "Limavady United",
    "visitante": "Coleraine FC",
-   "tendencia": "★★★ Gana Coleraine FC · cuota 1,22",
+   "tendencia": "★★★ Gana Coleraine FC · cuota 1,22 · ✓ acertado",
    "cuotas": [
     9.0,
     5.5,
     1.22
    ],
    "tipo": "AWAY WIN",
-   "inicio": "2026-12-04T19:45:00+00:00"
+   "inicio": "2026-12-04T19:45:00+00:00",
+   "resultado": "0 - 4"
   },
   {
    "liga": "Norway: Eliteserien",
    "local": "Molde",
    "visitante": "Viking",
-   "tendencia": "★★★ Viking o empate · cuota ~1,33",
+   "tendencia": "★★★ Viking o empate · cuota ~1,33 · ✓ acertado",
    "cuotas": [
     3.38,
     4.57,
     1.88
    ],
    "tipo": "AWAY DC",
-   "inicio": "2026-12-04T18:00:00+00:00"
+   "inicio": "2026-12-04T18:00:00+00:00",
+   "resultado": "3 - 5"
   },
   {
    "liga": "Poland: Ekstraklasa",
    "local": "Zaglebie Lubin",
    "visitante": "Wisla Krakow",
-   "tendencia": "★★★ Wisla Krakow o empate · cuota ~1,31",
+   "tendencia": "★★★ Wisla Krakow o empate · cuota ~1,31 · ✗ fallado",
    "cuotas": [
     3.25,
     3.35,
     2.15
    ],
    "tipo": "AWAY DC",
-   "inicio": "2026-12-04T19:30:00+00:00"
+   "inicio": "2026-12-04T19:30:00+00:00",
+   "resultado": "1 - 0"
   },
   {
    "liga": "Portugal: Primeira Liga",
    "local": "Sporting CP",
    "visitante": "Maritimo",
-   "tendencia": "★★★ Gana Sporting CP · cuota 1,17",
+   "tendencia": "★★★ Gana Sporting CP · cuota 1,17 · ✓ acertado",
    "cuotas": [
     1.17,
     7.0,
     17.0
    ],
    "tipo": "HOME WIN",
-   "inicio": "2026-12-04T20:15:00+00:00"
+   "inicio": "2026-12-04T20:15:00+00:00",
+   "resultado": "3 - 2"
   },
   {
    "liga": "Romania: Liga I",
    "local": "Farul Constanta",
    "visitante": "FCSB",
-   "tendencia": "★★★ FCSB o empate · cuota ~1,31",
+   "tendencia": "★★★ FCSB o empate · cuota ~1,31 · ✓ acertado",
    "cuotas": [
     3.2,
     3.45,
     2.1
    ],
    "tipo": "AWAY DC",
-   "inicio": "2026-12-04T18:00:00+00:00"
+   "inicio": "2026-12-04T18:00:00+00:00",
+   "resultado": "0 - 2"
   },
   {
    "liga": "Scotland: Championship",
    "local": "Livingston",
    "visitante": "Raith Rovers",
-   "tendencia": "★★★ Livingston o empate · cuota ~1,21",
+   "tendencia": "★★★ Livingston o empate · cuota ~1,21 · ✓ acertado",
    "cuotas": [
     1.94,
     3.2,
     3.59
    ],
    "tipo": "HOME DC",
-   "inicio": "2026-12-04T19:30:00+00:00"
+   "inicio": "2026-12-04T19:30:00+00:00",
+   "resultado": "3 - 1"
   },
   {
    "liga": "Slovenia: 1. SNL",
    "local": "Aluminij",
    "visitante": "Mura",
-   "tendencia": "★★★ Aluminij o empate · cuota ~1,36",
+   "tendencia": "★★★ Aluminij o empate · cuota ~1,36 · ✗ fallado",
    "cuotas": [
     2.35,
     3.25,
     2.8
    ],
    "tipo": "HOME DC",
-   "inicio": "2026-12-04T14:00:00+00:00"
+   "inicio": "2026-12-04T14:00:00+00:00",
+   "resultado": "0 - 1"
   },
   {
    "liga": "South-Africa: Premier Soccer League",
    "local": "Marumo Gallants",
    "visitante": "Chippa United",
-   "tendencia": "★★★ Marumo Gallants o empate · cuota ~1,23",
+   "tendencia": "★★★ Marumo Gallants o empate · cuota ~1,23 · ✓ acertado",
    "cuotas": [
     2.22,
     2.77,
     3.4
    ],
    "tipo": "HOME DC",
-   "inicio": "2026-12-04T17:30:00+00:00"
+   "inicio": "2026-12-04T17:30:00+00:00",
+   "resultado": "1 - 0"
   },
   {
    "liga": "Thailand: Thai League 1",
@@ -2863,157 +2882,169 @@
    "liga": "Turkey: Süper Lig",
    "local": "Galatasaray",
    "visitante": "Rizespor",
-   "tendencia": "★★★ Gana Galatasaray · cuota 1,37",
+   "tendencia": "★★★ Gana Galatasaray · cuota 1,37 · ✓ acertado",
    "cuotas": [
     1.37,
     5.86,
     7.5
    ],
    "tipo": "HOME WIN",
-   "inicio": "2026-12-04T17:00:00+00:00"
+   "inicio": "2026-12-04T17:00:00+00:00",
+   "resultado": "3 - 2"
   },
   {
    "liga": "Ukraine: Premier League",
    "local": "Shakhtar Donetsk",
    "visitante": "Kryvbas KR",
-   "tendencia": "★★★ Gana Shakhtar Donetsk · cuota 1,25",
+   "tendencia": "★★★ Gana Shakhtar Donetsk · cuota 1,25 · ✗ fallado",
    "cuotas": [
     1.25,
     5.5,
     8.0
    ],
    "tipo": "HOME WIN",
-   "inicio": "2026-12-04T16:00:00+00:00"
+   "inicio": "2026-12-04T16:00:00+00:00",
+   "resultado": "0 - 0"
   },
   {
    "liga": "Wales: Premier League",
    "local": "GAP Connah S Quay FC",
    "visitante": "Holywell",
-   "tendencia": "★★★ Gana GAP Connah S Quay FC · cuota 1,07",
+   "tendencia": "★★★ Gana GAP Connah S Quay FC · cuota 1,07 · ✓ acertado",
    "cuotas": [
     1.07,
     8.75,
     19.5
    ],
    "tipo": "HOME WIN",
-   "inicio": "2026-12-04T19:45:00+00:00"
+   "inicio": "2026-12-04T19:45:00+00:00",
+   "resultado": "3 - 0"
   },
   {
    "liga": "Wales: Premier League",
    "local": "Trefelin",
    "visitante": "Cardiff MET",
-   "tendencia": "★★★ Gana Cardiff MET · cuota 1,50",
+   "tendencia": "★★★ Gana Cardiff MET · cuota 1,50 · ✓ acertado",
    "cuotas": [
     5.4,
     4.0,
     1.5
    ],
    "tipo": "AWAY WIN",
-   "inicio": "2026-12-04T19:45:00+00:00"
+   "inicio": "2026-12-04T19:45:00+00:00",
+   "resultado": "0 - 1"
   },
   {
    "liga": "CAF Champions League",
    "local": "MC Alger",
    "visitante": "Zamalek SC",
-   "tendencia": "★★★ MC Alger o empate · cuota ~1,13",
+   "tendencia": "★★★ MC Alger o empate · cuota ~1,13 · ✗ fallado",
    "cuotas": [
     1.85,
     2.9,
     4.53
    ],
    "tipo": "HOME DC",
-   "inicio": "2026-12-04T19:00:00+00:00"
+   "inicio": "2026-12-04T19:00:00+00:00",
+   "resultado": "0 - 1"
   },
   {
    "liga": "Algeria: Ligue 1",
    "local": "US Biskra",
    "visitante": "Khenchela",
-   "tendencia": "★★★ US Biskra o empate · cuota ~1,22",
+   "tendencia": "★★★ US Biskra o empate · cuota ~1,22 · ✓ acertado",
    "cuotas": [
     2.18,
     2.77,
     3.75
    ],
    "tipo": "HOME DC",
-   "inicio": "2026-12-04T14:30:00+00:00"
+   "inicio": "2026-12-04T14:30:00+00:00",
+   "resultado": "0 - 0"
   },
   {
    "liga": "Algeria: Ligue 1",
    "local": "ES Setif",
    "visitante": "JS El Biar",
-   "tendencia": "★★★ ES Setif o empate · cuota ~1,14",
+   "tendencia": "★★★ ES Setif o empate · cuota ~1,14 · ✓ acertado",
    "cuotas": [
     1.8,
     3.1,
     4.33
    ],
    "tipo": "HOME DC",
-   "inicio": "2026-12-04T16:45:00+00:00"
+   "inicio": "2026-12-04T16:45:00+00:00",
+   "resultado": "0 - 0"
   },
   {
    "liga": "Algeria: Ligue 1",
    "local": "MB Rouisset",
    "visitante": "CS Constantine",
-   "tendencia": "★★★ MB Rouisset o empate · cuota ~1,23",
+   "tendencia": "★★★ MB Rouisset o empate · cuota ~1,23 · ✗ fallado",
    "cuotas": [
     2.3,
     2.65,
     3.4
    ],
    "tipo": "HOME DC",
-   "inicio": "2026-12-04T16:45:00+00:00"
+   "inicio": "2026-12-04T16:45:00+00:00",
+   "resultado": "0 - 2"
   },
   {
    "liga": "Algeria: Ligue 2",
    "local": "MSP Batna",
    "visitante": "Nrb Beni Oulbene",
-   "tendencia": "★★★ Gana MSP Batna · cuota 1,19",
+   "tendencia": "★★★ Gana MSP Batna · cuota 1,19 · ✗ fallado",
    "cuotas": [
     1.19,
     4.7,
     17.5
    ],
    "tipo": "HOME WIN",
-   "inicio": "2026-12-04T14:00:00+00:00"
+   "inicio": "2026-12-04T14:00:00+00:00",
+   "resultado": "0 - 0"
   },
   {
    "liga": "Algeria: Ligue 2",
    "local": "MO Bejaia",
    "visitante": "NC Magra",
-   "tendencia": "★★★ Gana MO Bejaia · cuota 1,70",
+   "tendencia": "★★★ Gana MO Bejaia · cuota 1,70 · ✓ acertado",
    "cuotas": [
     1.7,
     3.0,
     5.2
    ],
    "tipo": "HOME WIN",
-   "inicio": "2026-12-04T14:00:00+00:00"
+   "inicio": "2026-12-04T14:00:00+00:00",
+   "resultado": "1 - 0"
   },
   {
    "liga": "Algeria: Ligue 2",
    "local": "JSM Skikda",
    "visitante": "USM Annaba",
-   "tendencia": "★★★ JSM Skikda o empate · cuota ~1,18",
+   "tendencia": "★★★ JSM Skikda o empate · cuota ~1,18 · ✓ acertado",
    "cuotas": [
     1.95,
     3.0,
     3.8
    ],
    "tipo": "HOME DC",
-   "inicio": "2026-12-04T14:00:00+00:00"
+   "inicio": "2026-12-04T14:00:00+00:00",
+   "resultado": "1 - 0"
   },
   {
    "liga": "Algeria: Ligue 2",
    "local": "Azazga",
    "visitante": "Teleghma",
-   "tendencia": "★★★ Gana Azazga · cuota 1,53",
+   "tendencia": "★★★ Gana Azazga · cuota 1,53 · ✓ acertado",
    "cuotas": [
     1.53,
     3.5,
     5.5
    ],
    "tipo": "HOME WIN",
-   "inicio": "2026-12-04T14:00:00+00:00"
+   "inicio": "2026-12-04T14:00:00+00:00",
+   "resultado": "0 - 0"
   },
   {
    "liga": "Australia: Australian Championship",
@@ -3033,14 +3064,15 @@
    "liga": "Austria: 2. Liga",
    "local": "FC Liefering",
    "visitante": "SKU Amstetten",
-   "tendencia": "★★★ SKU Amstetten o empate · cuota ~1,33",
+   "tendencia": "★★★ SKU Amstetten o empate · cuota ~1,33 · ✓ acertado",
    "cuotas": [
     3.0,
     4.0,
     2.0
    ],
    "tipo": "AWAY DC",
-   "inicio": "2026-12-04T17:30:00+00:00"
+   "inicio": "2026-12-04T17:30:00+00:00",
+   "resultado": "0 - 1"
   },
   {
    "liga": "Austria: 2. Liga",
@@ -3059,79 +3091,85 @@
    "liga": "Bahrain: Premier League",
    "local": "Khalidiya",
    "visitante": "Malkiya",
-   "tendencia": "★★★ Gana Khalidiya · cuota 1,15",
+   "tendencia": "★★★ Gana Khalidiya · cuota 1,15 · ✓ acertado",
    "cuotas": [
     1.15,
     7.0,
     14.5
    ],
    "tipo": "HOME WIN",
-   "inicio": "2026-12-04T15:00:00+00:00"
+   "inicio": "2026-12-04T15:00:00+00:00",
+   "resultado": "4 - 0"
   },
   {
    "liga": "Bahrain: Premier League",
    "local": "Al Riffa",
    "visitante": "Al-Hidd",
-   "tendencia": "★★★ Gana Al Riffa · cuota 1,30",
+   "tendencia": "★★★ Gana Al Riffa · cuota 1,30 · ✗ fallado",
    "cuotas": [
     1.3,
     4.5,
     8.0
    ],
    "tipo": "HOME WIN",
-   "inicio": "2026-12-04T15:00:00+00:00"
+   "inicio": "2026-12-04T15:00:00+00:00",
+   "resultado": "1 - 1"
   },
   {
    "liga": "Belarus: Coppa",
    "local": "Dinamo Minsk",
    "visitante": "ML Vitebsk",
-   "tendencia": "★★★ ML Vitebsk o empate · cuota ~1,36",
+   "tendencia": "★★★ ML Vitebsk o empate · cuota ~1,36 · ✓ acertado",
    "cuotas": [
     2.99,
     3.24,
     2.34
    ],
    "tipo": "AWAY DC",
-   "inicio": "2026-12-04T15:00:00+00:00"
+   "inicio": "2026-12-04T15:00:00+00:00",
+   "resultado": "1 - 3"
   },
   {
    "liga": "Belgium: Challenger Pro League",
    "local": "Liège",
    "visitante": "Lokeren-Temse",
-   "tendencia": "★★★ Lokeren-Temse o empate · cuota ~1,32",
+   "tendencia": "★★★ Lokeren-Temse o empate · cuota ~1,32 · ✗ fallado",
    "cuotas": [
     3.1,
     3.65,
     2.07
    ],
    "tipo": "AWAY DC",
-   "inicio": "2026-12-04T19:00:00+00:00"
+   "inicio": "2026-12-04T19:00:00+00:00",
+   "resultado": "2 - 1"
   },
   {
    "liga": "Belgium: Cup",
    "local": "Club Brugge KV",
    "visitante": "SK Beveren",
-   "tendencia": "★★★ Gana Club Brugge KV · cuota 1,25",
+   "tendencia": "★★★ Gana Club Brugge KV · cuota 1,25 · ✗ fallado",
    "cuotas": [
     1.25,
     6.4,
     8.5
    ],
    "tipo": "HOME WIN",
-   "inicio": "2026-12-04T19:30:00+00:00"
+   "inicio": "2026-12-04T19:30:00+00:00",
+   "resultado": "1 - 2"
   },
   {
    "liga": "Belgium: Cup",
    "local": "Union St. Gilloise",
    "visitante": "KVC Westerlo",
-   "tendencia": "★★★ Gana Union St. Gilloise · cuota 1,21",
+   "tendencia": "★★★ Gana Union St. Gilloise · cuota 1,21 · ✓ acertado",
    "cuotas": [
     1.21,
     6.65,
     11.0
    ],
    "tipo": "HOME WIN",
-   "inicio": "2026-12-04T20:00:00+00:00"
+   "inicio": "2026-12-04T20:00:00+00:00",
+   "resultado": "3 - 2"
   },
   {
    "liga": "Bulgaria: Second League",
@@ -3218,40 +3256,43 @@
    "liga": "Cyprus: 2. Division",
    "local": "Spartakos Kitiou",
    "visitante": "Doxa",
-   "tendencia": "★★★ Doxa o empate · cuota ~1,25",
+   "tendencia": "★★★ Doxa o empate · cuota ~1,25 · ✓ acertado",
    "cuotas": [
     3.2,
     3.5,
     1.95
    ],
    "tipo": "AWAY DC",
-   "inicio": "2026-12-04T17:00:00+00:00"
+   "inicio": "2026-12-04T17:00:00+00:00",
+   "resultado": "0 - 0"
   },
   {
    "liga": "Denmark: 1. Division",
    "local": "Aarhus Fremad",
    "visitante": "AB Copenhagen",
-   "tendencia": "★★★ AB Copenhagen o empate · cuota ~1,24",
+   "tendencia": "★★★ AB Copenhagen o empate · cuota ~1,24 · ✓ acertado",
    "cuotas": [
     3.65,
     3.64,
     1.89
    ],
    "tipo": "AWAY DC",
-   "inicio": "2026-12-04T18:00:00+00:00"
+   "inicio": "2026-12-04T18:00:00+00:00",
+   "resultado": "1 - 1"
   },
   {
    "liga": "Denmark: 1. Division",
    "local": "Kolding IF",
    "visitante": "Esbjerg",
-   "tendencia": "★★★ Kolding IF o empate · cuota ~1,35",
+   "tendencia": "★★★ Kolding IF o empate · cuota ~1,35 · ✓ acertado",
    "cuotas": [
     2.15,
     3.6,
     2.97
    ],
    "tipo": "HOME DC",
-   "inicio": "2026-12-04T18:00:00+00:00"
+   "inicio": "2026-12-04T18:00:00+00:00",
+   "resultado": "3 - 1"
   },
   {
    "liga": "Egypt: Second League",
@@ -3299,105 +3340,113 @@
    "liga": "England: FA Cup",
    "local": "Wimborne Town",
    "visitante": "Bradford",
-   "tendencia": "★★★ Gana Bradford · cuota 1,27",
+   "tendencia": "★★★ Gana Bradford · cuota 1,27 · ✓ acertado",
    "cuotas": [
     8.0,
     6.5,
     1.27
    ],
    "tipo": "AWAY WIN",
-   "inicio": "2026-12-04T19:30:00+00:00"
+   "inicio": "2026-12-04T19:30:00+00:00",
+   "resultado": "0 - 2"
   },
   {
    "liga": "England: FA Cup",
    "local": "Wycombe",
    "visitante": "Milton Keynes Dons",
-   "tendencia": "★★★ Wycombe o empate · cuota ~1,37",
+   "tendencia": "★★★ Wycombe o empate · cuota ~1,37 · ✗ fallado",
    "cuotas": [
     2.27,
     3.48,
     2.92
    ],
    "tipo": "HOME DC",
-   "inicio": "2026-12-04T19:45:00+00:00"
+   "inicio": "2026-12-04T19:45:00+00:00",
+   "resultado": "0 - 2"
   },
   {
    "liga": "England: National League",
    "local": "Wealdstone",
    "visitante": "Woking",
-   "tendencia": "★★★ Wealdstone o empate · cuota ~1,41",
+   "tendencia": "★★★ Wealdstone o empate · cuota ~1,41 · ✓ acertado",
    "cuotas": [
     2.35,
     3.55,
     2.75
    ],
    "tipo": "HOME DC",
-   "inicio": "2026-12-04T19:45:00+00:00"
+   "inicio": "2026-12-04T19:45:00+00:00",
+   "resultado": "2 - 1"
   },
   {
    "liga": "France: Ligue 2",
    "local": "Clermont Foot",
    "visitante": "Metz",
-   "tendencia": "★★★ Metz o empate · cuota ~1,36",
+   "tendencia": "★★★ Metz o empate · cuota ~1,36 · ✓ acertado",
    "cuotas": [
     3.2,
     3.35,
     2.3
    ],
    "tipo": "AWAY DC",
-   "inicio": "2026-12-04T19:00:00+00:00"
+   "inicio": "2026-12-04T19:00:00+00:00",
+   "resultado": "0 - 3"
   },
   {
    "liga": "France: Ligue 2",
    "local": "Annecy",
    "visitante": "Laval",
-   "tendencia": "★★★ Annecy o empate · cuota ~1,25",
+   "tendencia": "★★★ Annecy o empate · cuota ~1,25 · ✓ acertado",
    "cuotas": [
     2.1,
     3.1,
     3.1
    ],
    "tipo": "HOME DC",
-   "inicio": "2026-12-04T19:00:00+00:00"
+   "inicio": "2026-12-04T19:00:00+00:00",
+   "resultado": "3 - 3"
   },
   {
    "liga": "France: Ligue 2",
    "local": "Dijon",
    "visitante": "Sochaux",
-   "tendencia": "★★★ Dijon o empate · cuota ~1,14",
+   "tendencia": "★★★ Dijon o empate · cuota ~1,14 · ✓ acertado",
    "cuotas": [
     1.75,
     3.3,
     4.0
    ],
    "tipo": "HOME DC",
-   "inicio": "2026-12-04T19:00:00+00:00"
+   "inicio": "2026-12-04T19:00:00+00:00",
+   "resultado": "0 - 0"
   },
   {
    "liga": "France: Ligue 2",
    "local": "Boulogne",
    "visitante": "PAU",
-   "tendencia": "★★★ Boulogne o empate · cuota ~1,34",
+   "tendencia": "★★★ Boulogne o empate · cuota ~1,34 · ✓ acertado",
    "cuotas": [
     2.29,
     3.22,
     3.09
    ],
    "tipo": "HOME DC",
-   "inicio": "2026-12-04T19:00:00+00:00"
+   "inicio": "2026-12-04T19:00:00+00:00",
+   "resultado": "4 - 3"
   },
   {
    "liga": "France: Ligue 2",
    "local": "Grenoble",
    "visitante": "Guingamp",
-   "tendencia": "★★★ Guingamp o empate · cuota ~1,28",
+   "tendencia": "★★★ Guingamp o empate · cuota ~1,28 · ✓ acertado",
    "cuotas": [
     3.2,
     3.25,
     2.1
    ],
    "tipo": "AWAY DC",
-   "inicio": "2026-12-04T19:00:00+00:00"
+   "inicio": "2026-12-04T19:00:00+00:00",
+   "resultado": "1 - 2"
   },
   {
    "liga": "Georgia: Erovnuli Liga 2",
@@ -3431,27 +3480,29 @@
    "liga": "Germany: 2. Bundesliga",
    "local": "Arminia Bielefeld",
    "visitante": "Dynamo Dresden",
-   "tendencia": "★★★ Arminia Bielefeld o empate · cuota ~1,24",
+   "tendencia": "★★★ Arminia Bielefeld o empate · cuota ~1,24 · ✓ acertado",
    "cuotas": [
     1.85,
     3.8,
     4.05
    ],
    "tipo": "HOME DC",
-   "inicio": "2026-12-04T17:30:00+00:00"
+   "inicio": "2026-12-04T17:30:00+00:00",
+   "resultado": "0 - 0"
   },
   {
    "liga": "Germany: 3. Liga",
    "local": "MSV Duisburg",
    "visitante": "Waldhof Mannheim",
-   "tendencia": "★★★ MSV Duisburg o empate · cuota ~1,17",
+   "tendencia": "★★★ MSV Duisburg o empate · cuota ~1,17 · ✓ acertado",
    "cuotas": [
     1.7,
     3.8,
     3.92
    ],
    "tipo": "HOME DC",
-   "inicio": "2026-12-04T18:00:00+00:00"
+   "inicio": "2026-12-04T18:00:00+00:00",
+   "resultado": "3 - 1"
   },
   {
    "liga": "Germany: Oberliga - Hamburg",
@@ -3470,40 +3521,43 @@
    "liga": "Germany: Regionalliga - Bayern",
    "local": "Eltersdorf",
    "visitante": "SpVgg Unterhaching",
-   "tendencia": "★★★ SpVgg Unterhaching o empate · cuota ~1,26",
+   "tendencia": "★★★ SpVgg Unterhaching o empate · cuota ~1,26 · ✓ acertado",
    "cuotas": [
     3.17,
     3.64,
     1.92
    ],
    "tipo": "AWAY DC",
-   "inicio": "2026-12-04T18:00:00+00:00"
+   "inicio": "2026-12-04T18:00:00+00:00",
+   "resultado": "1 - 2"
   },
   {
    "liga": "Germany: Regionalliga - Nord",
    "local": "VfB Lübeck",
    "visitante": "Phönix Lübeck",
-   "tendencia": "★★★ Phönix Lübeck o empate · cuota ~1,33",
+   "tendencia": "★★★ Phönix Lübeck o empate · cuota ~1,33 · ✓ acertado",
    "cuotas": [
     3.0,
     3.55,
     2.12
    ],
    "tipo": "AWAY DC",
-   "inicio": "2026-12-04T18:30:00+00:00"
+   "inicio": "2026-12-04T18:30:00+00:00",
+   "resultado": "1 - 1"
   },
   {
    "liga": "Germany: Regionalliga - Nordost",
    "local": "Luckenwalde",
    "visitante": "RSV Eintracht",
-   "tendencia": "★★★ Luckenwalde o empate · cuota ~1,39",
+   "tendencia": "★★★ Luckenwalde o empate · cuota ~1,39 · ✓ acertado",
    "cuotas": [
     2.22,
     3.72,
     2.48
    ],
    "tipo": "HOME DC",
-   "inicio": "2026-12-04T18:00:00+00:00"
+   "inicio": "2026-12-04T18:00:00+00:00",
+   "resultado": "1 - 0"
   },
   {
    "liga": "Gibraltar: Premier Division",
@@ -3592,27 +3646,29 @@
    "liga": "Iraq: Iraqi League",
    "local": "Al Talaba",
    "visitante": "Gharraf",
-   "tendencia": "★★★ Al Talaba o empate · cuota ~1,15",
+   "tendencia": "★★★ Al Talaba o empate · cuota ~1,15 · ✓ acertado",
    "cuotas": [
     1.83,
     3.1,
     4.0
    ],
    "tipo": "HOME DC",
-   "inicio": "2026-12-04T15:00:00+00:00"
+   "inicio": "2026-12-04T15:00:00+00:00",
+   "resultado": "1 - 1"
   },
   {
    "liga": "Iraq: Iraqi League",
    "local": "Al-Karma",
    "visitante": "Al-Jolan SC",
-   "tendencia": "★★★ Gana Al-Karma · cuota 1,45",
+   "tendencia": "★★★ Gana Al-Karma · cuota 1,45 · ✗ fallado",
    "cuotas": [
     1.45,
     3.84,
     6.27
    ],
    "tipo": "HOME WIN",
-   "inicio": "2026-12-04T15:30:00+00:00"
+   "inicio": "2026-12-04T15:30:00+00:00",
+   "resultado": "2 - 3"
   },
   {
    "liga": "Israel: Liga Alef",
@@ -3813,53 +3869,57 @@
    "liga": "Italy: Serie B",
    "local": "Pisa",
    "visitante": "Sampdoria",
-   "tendencia": "★★★ Pisa o empate · cuota ~1,19",
+   "tendencia": "★★★ Pisa o empate · cuota ~1,19 · ✓ acertado",
    "cuotas": [
     1.85,
     3.3,
     4.5
    ],
    "tipo": "HOME DC",
-   "inicio": "2026-12-04T19:30:00+00:00"
+   "inicio": "2026-12-04T19:30:00+00:00",
+   "resultado": "2 - 0"
   },
   {
    "liga": "Italy: Serie C - Girone A",
    "local": "PRO Vercelli",
    "visitante": "Lumezzane",
-   "tendencia": "★★★ PRO Vercelli o empate · cuota ~1,36",
+   "tendencia": "★★★ PRO Vercelli o empate · cuota ~1,36 · ✓ acertado",
    "cuotas": [
     2.45,
     3.06,
     2.58
    ],
    "tipo": "HOME DC",
-   "inicio": "2026-12-04T19:30:00+00:00"
+   "inicio": "2026-12-04T19:30:00+00:00",
+   "resultado": "2 - 2"
   },
   {
    "liga": "Italy: Serie C - Girone B",
    "local": "Livorno",
    "visitante": "Vis Pesaro",
-   "tendencia": "★★★ Gana Livorno · cuota 1,65",
+   "tendencia": "★★★ Gana Livorno · cuota 1,65 · ✗ fallado",
    "cuotas": [
     1.65,
     3.55,
     4.65
    ],
    "tipo": "HOME WIN",
-   "inicio": "2026-12-04T19:30:00+00:00"
+   "inicio": "2026-12-04T19:30:00+00:00",
+   "resultado": "0 - 1"
   },
   {
    "liga": "Italy: Serie C - Girone C",
    "local": "Audace Cerignola",
    "visitante": "Sorrento",
-   "tendencia": "★★★ Audace Cerignola o empate · cuota ~1,19",
+   "tendencia": "★★★ Audace Cerignola o empate · cuota ~1,19 · ✓ acertado",
    "cuotas": [
     1.87,
     3.25,
     3.95
    ],
    "tipo": "HOME DC",
-   "inicio": "2026-12-04T19:30:00+00:00"
+   "inicio": "2026-12-04T19:30:00+00:00",
+   "resultado": "3 - 2"
   },
   {
    "liga": "Jordan: League",
@@ -3879,92 +3939,99 @@
    "liga": "Jordan: League",
    "local": "Al Faisaly",
    "visitante": "Al Wihdat",
-   "tendencia": "★★★ Al Faisaly o empate · cuota ~1,22",
+   "tendencia": "★★★ Al Faisaly o empate · cuota ~1,22 · ✓ acertado",
    "cuotas": [
     2.02,
     3.05,
     3.75
    ],
    "tipo": "HOME DC",
-   "inicio": "2026-12-04T16:00:00+00:00"
+   "inicio": "2026-12-04T16:00:00+00:00",
+   "resultado": "2 - 1"
   },
   {
    "liga": "Kuwait: Premier League",
    "local": "Al Nasar",
    "visitante": "Al Sulaibikhat",
-   "tendencia": "★★★ Al Nasar o empate · cuota ~1,22",
+   "tendencia": "★★★ Al Nasar o empate · cuota ~1,22 · ✓ acertado",
    "cuotas": [
     1.91,
     3.35,
     3.49
    ],
    "tipo": "HOME DC",
-   "inicio": "2026-12-04T14:20:00+00:00"
+   "inicio": "2026-12-04T14:20:00+00:00",
+   "resultado": "1 - 0"
   },
   {
    "liga": "Kuwait: Premier League",
    "local": "Al Qadsia",
    "visitante": "Kazma",
-   "tendencia": "★★★ Al Qadsia o empate · cuota ~1,22",
+   "tendencia": "★★★ Al Qadsia o empate · cuota ~1,22 · ✓ acertado",
    "cuotas": [
     1.93,
     3.35,
     3.8
    ],
    "tipo": "HOME DC",
-   "inicio": "2026-12-04T16:35:00+00:00"
+   "inicio": "2026-12-04T16:35:00+00:00",
+   "resultado": "1 - 0"
   },
   {
    "liga": "Lebanon: Premier League",
    "local": "Al Ahed",
    "visitante": "Safa",
-   "tendencia": "★★★ Al Ahed o empate · cuota ~1,30",
+   "tendencia": "★★★ Al Ahed o empate · cuota ~1,30 · ✓ acertado",
    "cuotas": [
     2.21,
     3.18,
     2.93
    ],
    "tipo": "HOME DC",
-   "inicio": "2026-12-04T14:00:00+00:00"
+   "inicio": "2026-12-04T14:00:00+00:00",
+   "resultado": "2 - 2"
   },
   {
    "liga": "Libya: Premier League",
    "local": "Al Batnan",
    "visitante": "Al Afriqi Derna SC",
-   "tendencia": "★★★ Al Batnan o empate · cuota ~1,28",
+   "tendencia": "★★★ Al Batnan o empate · cuota ~1,28 · ✓ acertado",
    "cuotas": [
     1.91,
     3.9,
     3.03
    ],
    "tipo": "HOME DC",
-   "inicio": "2026-12-04T12:30:00+00:00"
+   "inicio": "2026-12-04T12:30:00+00:00",
+   "resultado": "0 - 0"
   },
   {
    "liga": "Libya: Premier League",
    "local": "Darnes",
    "visitante": "Al-Sharara",
-   "tendencia": "★★★ Gana Darnes · cuota 1,41",
+   "tendencia": "★★★ Gana Darnes · cuota 1,41 · ✓ acertado",
    "cuotas": [
     1.41,
     3.47,
     8.9
    ],
    "tipo": "HOME WIN",
-   "inicio": "2026-12-04T13:00:00+00:00"
+   "inicio": "2026-12-04T13:00:00+00:00",
+   "resultado": "2 - 1"
   },
   {
    "liga": "Libya: Premier League",
    "local": "Al Watan",
    "visitante": "Assabah SC",
-   "tendencia": "★★★ Assabah SC o empate · cuota ~1,28",
+   "tendencia": "★★★ Assabah SC o empate · cuota ~1,28 · ✗ fallado",
    "cuotas": [
     3.04,
     3.46,
     2.03
    ],
    "tipo": "AWAY DC",
-   "inicio": "2026-12-04T13:30:00+00:00"
+   "inicio": "2026-12-04T13:30:00+00:00",
+   "resultado": "1 - 0"
   },
   {
    "liga": "Libya: Premier League",
@@ -3983,27 +4050,29 @@
    "liga": "Mauritania: Premier League",
    "local": "Nouakchott Academie",
    "visitante": "Armée",
-   "tendencia": "★★★ Gana Nouakchott Academie · cuota 1,70",
+   "tendencia": "★★★ Gana Nouakchott Academie · cuota 1,70 · ✗ fallado",
    "cuotas": [
     1.7,
     3.3,
     4.65
    ],
    "tipo": "HOME WIN",
-   "inicio": "2026-12-04T17:00:00+00:00"
+   "inicio": "2026-12-04T17:00:00+00:00",
+   "resultado": "1 - 1"
   },
   {
    "liga": "Mauritania: Premier League",
    "local": "Police",
    "visitante": "Nouakchott King's",
-   "tendencia": "★★★ Gana Police · cuota 1,57",
+   "tendencia": "★★★ Gana Police · cuota 1,57 · ✗ fallado",
    "cuotas": [
     1.57,
     3.4,
     5.5
    ],
    "tipo": "HOME WIN",
-   "inicio": "2026-12-04T19:50:00+00:00"
+   "inicio": "2026-12-04T19:50:00+00:00",
+   "resultado": "0 - 1"
   },
   {
    "liga": "Montenegro: Second League",
@@ -4036,66 +4105,71 @@
    "liga": "Netherlands: Eerste Divisie",
    "local": "FC OSS",
    "visitante": "Almere City FC",
-   "tendencia": "★★★ Gana Almere City FC · cuota 1,63",
+   "tendencia": "★★★ Gana Almere City FC · cuota 1,63 · ✗ fallado",
    "cuotas": [
     4.28,
     4.3,
     1.63
    ],
    "tipo": "AWAY WIN",
-   "inicio": "2026-12-04T19:00:00+00:00"
+   "inicio": "2026-12-04T19:00:00+00:00",
+   "resultado": "2 - 0"
   },
   {
    "liga": "Netherlands: Eerste Divisie",
    "local": "Helmond Sport",
    "visitante": "Jong Utrecht",
-   "tendencia": "★★★ Helmond Sport o empate · cuota ~1,40",
+   "tendencia": "★★★ Helmond Sport o empate · cuota ~1,40 · ✓ acertado",
    "cuotas": [
     2.22,
     3.8,
     2.73
    ],
    "tipo": "HOME DC",
-   "inicio": "2026-12-04T19:00:00+00:00"
+   "inicio": "2026-12-04T19:00:00+00:00",
+   "resultado": "3 - 1"
   },
   {
    "liga": "Netherlands: Eerste Divisie",
    "local": "Waalwijk",
    "visitante": "Jong AZ",
-   "tendencia": "★★★ Gana Waalwijk · cuota 1,60",
+   "tendencia": "★★★ Gana Waalwijk · cuota 1,60 · ✓ acertado",
    "cuotas": [
     1.6,
     4.4,
     4.55
    ],
    "tipo": "HOME WIN",
-   "inicio": "2026-12-04T19:00:00+00:00"
+   "inicio": "2026-12-04T19:00:00+00:00",
+   "resultado": "4 - 0"
   },
   {
    "liga": "Netherlands: Eerste Divisie",
    "local": "MVV",
    "visitante": "Dordrecht",
-   "tendencia": "★★★ MVV o empate · cuota ~1,31",
+   "tendencia": "★★★ MVV o empate · cuota ~1,31 · ✗ fallado",
    "cuotas": [
     2.0,
     3.8,
     3.4
    ],
    "tipo": "HOME DC",
-   "inicio": "2026-12-04T19:00:00+00:00"
+   "inicio": "2026-12-04T19:00:00+00:00",
+   "resultado": "0 - 2"
   },
   {
    "liga": "Netherlands: Eerste Divisie",
    "local": "Vitesse",
    "visitante": "VVV Venlo",
-   "tendencia": "★★★ Vitesse o empate · cuota ~1,39",
+   "tendencia": "★★★ Vitesse o empate · cuota ~1,39 · ✗ fallado",
    "cuotas": [
     2.2,
     3.8,
     2.9
    ],
    "tipo": "HOME DC",
-   "inicio": "2026-12-04T19:00:00+00:00"
+   "inicio": "2026-12-04T19:00:00+00:00",
+   "resultado": "2 - 3"
   },
   {
    "liga": "Northern-Ireland: Championship",
@@ -4141,40 +4215,43 @@
    "liga": "Oman: Professional League",
    "local": "Al Nasr",
    "visitante": "Oman Club",
-   "tendencia": "★★★ Al Nasr o empate · cuota ~1,29",
+   "tendencia": "★★★ Al Nasr o empate · cuota ~1,29 · ✓ acertado",
    "cuotas": [
     2.37,
     2.85,
     3.0
    ],
    "tipo": "HOME DC",
-   "inicio": "2026-12-04T14:20:00+00:00"
+   "inicio": "2026-12-04T14:20:00+00:00",
+   "resultado": "2 - 1"
   },
   {
    "liga": "Oman: Professional League",
    "local": "Sohar",
    "visitante": "Al-Nahda",
-   "tendencia": "★★★ Gana Al-Nahda · cuota 1,62",
+   "tendencia": "★★★ Gana Al-Nahda · cuota 1,62 · ✗ fallado",
    "cuotas": [
     4.75,
     3.5,
     1.62
    ],
    "tipo": "AWAY WIN",
-   "inicio": "2026-12-04T15:10:00+00:00"
+   "inicio": "2026-12-04T15:10:00+00:00",
+   "resultado": "1 - 1"
   },
   {
    "liga": "Paraguay: Division Profesional - Clausura",
    "local": "Olimpia",
    "visitante": "Club Sp. San Lorenzo",
-   "tendencia": "★★★ Gana Olimpia · cuota 1,15",
+   "tendencia": "★★★ Gana Olimpia · cuota 1,15 · ✓ acertado",
    "cuotas": [
     1.15,
     7.9,
     13.7
    ],
    "tipo": "HOME WIN",
-   "inicio": "2026-12-04T20:30:00+00:00"
+   "inicio": "2026-12-04T20:30:00+00:00",
+   "resultado": "3 - 1"
   },
   {
    "liga": "Paraguay: Division Profesional - Clausura",
@@ -4193,14 +4270,15 @@
    "liga": "Poland: I Liga",
    "local": "Pogoń Siedlce",
    "visitante": "Miedz Legnica",
-   "tendencia": "★★★ Miedz Legnica o empate · cuota ~1,26",
+   "tendencia": "★★★ Miedz Legnica o empate · cuota ~1,26 · ✓ acertado",
    "cuotas": [
     3.21,
     3.52,
     1.96
    ],
    "tipo": "AWAY DC",
-   "inicio": "2026-12-04T17:00:00+00:00"
+   "inicio": "2026-12-04T17:00:00+00:00",
+   "resultado": "0 - 2"
   },
   {
    "liga": "Poland: I Liga",
@@ -4219,27 +4297,29 @@
    "liga": "Portugal: Liga 3",
    "local": "AD Marco 09",
    "visitante": "Varzim",
-   "tendencia": "★★★ AD Marco 09 o empate · cuota ~1,25",
+   "tendencia": "★★★ AD Marco 09 o empate · cuota ~1,25 · ✓ acertado",
    "cuotas": [
     2.1,
     3.08,
     3.24
    ],
    "tipo": "HOME DC",
-   "inicio": "2026-12-04T20:00:00+00:00"
+   "inicio": "2026-12-04T20:00:00+00:00",
+   "resultado": "1 - 1"
   },
   {
    "liga": "Portugal: Segunda Liga",
    "local": "Leixoes",
    "visitante": "Feirense",
-   "tendencia": "★★★ Gana Leixoes · cuota 1,65",
+   "tendencia": "★★★ Gana Leixoes · cuota 1,65 · ✗ fallado",
    "cuotas": [
     1.65,
     3.4,
     4.5
    ],
    "tipo": "HOME WIN",
-   "inicio": "2026-12-04T18:00:00+00:00"
+   "inicio": "2026-12-04T18:00:00+00:00",
+   "resultado": "0 - 1"
   },
   {
    "liga": "Qatar: Stars League",
@@ -4259,27 +4339,29 @@
    "liga": "Qatar: Stars League",
    "local": "Al-Sailiya",
    "visitante": "Al-Duhail SC",
-   "tendencia": "★★★ Gana Al-Duhail SC · cuota 1,18",
+   "tendencia": "★★★ Gana Al-Duhail SC · cuota 1,18 · ✓ acertado",
    "cuotas": [
     9.5,
     6.5,
     1.18
    ],
    "tipo": "AWAY WIN",
-   "inicio": "2026-12-04T15:30:00+00:00"
+   "inicio": "2026-12-04T15:30:00+00:00",
+   "resultado": "1 - 2"
   },
   {
    "liga": "Romania: Liga II",
    "local": "Popești-Leordeni",
    "visitante": "Concordia",
-   "tendencia": "★★★ Concordia o empate · cuota ~1,35",
+   "tendencia": "★★★ Concordia o empate · cuota ~1,35 · ✗ fallado",
    "cuotas": [
     2.72,
     3.38,
     2.25
    ],
    "tipo": "AWAY DC",
-   "inicio": "2026-12-04T15:00:00+00:00"
+   "inicio": "2026-12-04T15:00:00+00:00",
+   "resultado": "3 - 1"
   },
   {
    "liga": "Romania: Liga III - Serie 1",
@@ -4298,14 +4380,15 @@
    "liga": "Russia: First League",
    "local": "Spartak Kostroma",
    "visitante": "Ska-khabarovsk",
-   "tendencia": "★★★ Spartak Kostroma o empate · cuota ~1,35",
+   "tendencia": "★★★ Spartak Kostroma o empate · cuota ~1,35 · ✓ acertado",
    "cuotas": [
     2.23,
     3.44,
     3.24
    ],
    "tipo": "HOME DC",
-   "inicio": "2026-12-04T14:00:00+00:00"
+   "inicio": "2026-12-04T14:00:00+00:00",
+   "resultado": "2 - 0"
   },
   {
    "liga": "Saudi-Arabia: Division 2",
@@ -4324,27 +4407,29 @@
    "liga": "Saudi-Arabia: Division 2",
    "local": "Al Qalah",
    "visitante": "Mudhar Club",
-   "tendencia": "★★★ Al Qalah o empate · cuota ~1,15",
+   "tendencia": "★★★ Al Qalah o empate · cuota ~1,15 · ✓ acertado",
    "cuotas": [
     1.72,
     3.5,
     4.1
    ],
    "tipo": "HOME DC",
-   "inicio": "2026-12-04T12:20:00+00:00"
+   "inicio": "2026-12-04T12:20:00+00:00",
+   "resultado": "2 - 2"
   },
   {
    "liga": "Saudi-Arabia: Division 2",
    "local": "Al Rayan",
    "visitante": "Hetten FC",
-   "tendencia": "★★★ Al Rayan o empate · cuota ~1,24",
+   "tendencia": "★★★ Al Rayan o empate · cuota ~1,24 · ✓ acertado",
    "cuotas": [
     2.0,
     3.25,
     3.25
    ],
    "tipo": "HOME DC",
-   "inicio": "2026-12-04T12:20:00+00:00"
+   "inicio": "2026-12-04T12:20:00+00:00",
+   "resultado": "1 - 1"
   },
   {
    "liga": "Saudi-Arabia: Pro League",
@@ -4378,79 +4463,85 @@
    "liga": "Saudi-Arabia: Pro League",
    "local": "Al-Ahli Jeddah",
    "visitante": "Al-Faisaly FC",
-   "tendencia": "★★★ Gana Al-Ahli Jeddah · cuota 1,26",
+   "tendencia": "★★★ Gana Al-Ahli Jeddah · cuota 1,26 · ✓ acertado",
    "cuotas": [
     1.26,
     6.2,
     10.25
    ],
    "tipo": "HOME WIN",
-   "inicio": "2026-12-04T15:15:00+00:00"
+   "inicio": "2026-12-04T15:15:00+00:00",
+   "resultado": "2 - 1"
   },
   {
    "liga": "Saudi-Arabia: Pro League",
    "local": "Al-Nassr",
    "visitante": "Al-Qadisiyah FC",
-   "tendencia": "★★★ Al-Nassr o empate · cuota ~1,45",
+   "tendencia": "★★★ Al-Nassr o empate · cuota ~1,45 · ✓ acertado",
    "cuotas": [
     2.35,
     3.8,
     2.5
    ],
    "tipo": "HOME DC",
-   "inicio": "2026-12-04T17:30:00+00:00"
+   "inicio": "2026-12-04T17:30:00+00:00",
+   "resultado": "1 - 0"
   },
   {
    "liga": "Scotland: League Two",
    "local": "Dumbarton",
    "visitante": "Stranraer",
-   "tendencia": "★★★ Stranraer o empate · cuota ~1,23",
+   "tendencia": "★★★ Stranraer o empate · cuota ~1,23 · ✓ acertado",
    "cuotas": [
     3.42,
     3.65,
     1.85
    ],
    "tipo": "AWAY DC",
-   "inicio": "2026-12-04T19:45:00+00:00"
+   "inicio": "2026-12-04T19:45:00+00:00",
+   "resultado": "0 - 2"
   },
   {
    "liga": "South-Africa: 1st Division",
    "local": "Lerumo Lions",
    "visitante": "Gomora United FC",
-   "tendencia": "★★★ Lerumo Lions o empate · cuota ~1,12",
+   "tendencia": "★★★ Lerumo Lions o empate · cuota ~1,12 · ✓ acertado",
    "cuotas": [
     1.7,
     3.3,
     4.5
    ],
    "tipo": "HOME DC",
-   "inicio": "2026-12-04T13:30:00+00:00"
+   "inicio": "2026-12-04T13:30:00+00:00",
+   "resultado": "0 - 0"
   },
   {
    "liga": "South-Africa: 1st Division",
    "local": "Casric Stars",
    "visitante": "Orbit College",
-   "tendencia": "★★★ Casric Stars o empate · cuota ~1,12",
+   "tendencia": "★★★ Casric Stars o empate · cuota ~1,12 · ✓ acertado",
    "cuotas": [
     1.79,
     3.02,
     4.58
    ],
    "tipo": "HOME DC",
-   "inicio": "2026-12-04T13:30:00+00:00"
+   "inicio": "2026-12-04T13:30:00+00:00",
+   "resultado": "3 - 1"
   },
   {
    "liga": "Spain: Tercera División RFEF - Group 12",
    "local": "San Miguel",
    "visitante": "Real Unión de Tenerife",
-   "tendencia": "★★★ San Miguel o empate · cuota ~1,20",
+   "tendencia": "★★★ San Miguel o empate · cuota ~1,20 · ✓ acertado",
    "cuotas": [
     1.85,
     3.4,
     3.5
    ],
    "tipo": "HOME DC",
-   "inicio": "2026-12-04T20:30:00+00:00"
+   "inicio": "2026-12-04T20:30:00+00:00",
+   "resultado": "3 - 1"
   },
   {
    "liga": "Spain: Tercera División RFEF - Group 12",
@@ -4469,40 +4560,43 @@
    "liga": "Spain: Tercera División RFEF - Group 16",
    "local": "Varea",
    "visitante": "Yagüe",
-   "tendencia": "★★★ Gana Varea · cuota 1,30",
+   "tendencia": "★★★ Gana Varea · cuota 1,30 · ✓ acertado",
    "cuotas": [
     1.3,
     4.75,
     7.5
    ],
    "tipo": "HOME WIN",
-   "inicio": "2026-12-04T18:30:00+00:00"
+   "inicio": "2026-12-04T18:30:00+00:00",
+   "resultado": "1 - 0"
   },
   {
    "liga": "Spain: Tercera División RFEF - Group 16",
    "local": "Oyonesa",
    "visitante": "Agoncillo",
-   "tendencia": "★★★ Oyonesa o empate · cuota ~1,30",
+   "tendencia": "★★★ Oyonesa o empate · cuota ~1,30 · ✓ acertado",
    "cuotas": [
     2.1,
     3.4,
     3.15
    ],
    "tipo": "HOME DC",
-   "inicio": "2026-12-04T19:30:00+00:00"
+   "inicio": "2026-12-04T19:30:00+00:00",
+   "resultado": "1 - 0"
   },
   {
    "liga": "Spain: Tercera División RFEF - Group 3",
    "local": "Bezana",
    "visitante": "Solares",
-   "tendencia": "★★★ Bezana o empate · cuota ~1,06",
+   "tendencia": "★★★ Bezana o empate · cuota ~1,06 · ✗ fallado",
    "cuotas": [
     1.48,
     3.72,
     6.1
    ],
    "tipo": "HOME DC",
-   "inicio": "2026-12-04T19:00:00+00:00"
+   "inicio": "2026-12-04T19:00:00+00:00",
+   "resultado": "1 - 1"
   },
   {
    "liga": "Spain: Tercera División RFEF - Group 9",
@@ -4522,14 +4616,15 @@
    "liga": "Switzerland: Challenge League",
    "local": "Stade Nyonnais",
    "visitante": "SC Kriens",
-   "tendencia": "★★★ SC Kriens o empate · cuota ~1,20",
+   "tendencia": "★★★ SC Kriens o empate · cuota ~1,20 · ✓ acertado",
    "cuotas": [
     4.0,
     3.95,
     1.72
    ],
    "tipo": "AWAY DC",
-   "inicio": "2026-12-04T19:15:00+00:00"
+   "inicio": "2026-12-04T19:15:00+00:00",
+   "resultado": "3 - 3"
   },
   {
    "liga": "Thailand: Thai League 2",
@@ -4619,14 +4714,15 @@
    "liga": "United-Arab-Emirates: Pro League",
    "local": "Al Nasr",
    "visitante": "Shabab Al Ahli Dubai",
-   "tendencia": "★★★ Shabab Al Ahli Dubai o empate · cuota ~1,21",
+   "tendencia": "★★★ Shabab Al Ahli Dubai o empate · cuota ~1,21 · ✓ acertado",
    "cuotas": [
     3.58,
     3.78,
     1.78
    ],
    "tipo": "AWAY DC",
-   "inicio": "2026-12-04T15:25:00+00:00"
+   "inicio": "2026-12-04T15:25:00+00:00",
+   "resultado": "0 - 1"
   },
   {
    "liga": "Vietnam: V.League 1",
@@ -4646,66 +4742,71 @@
    "liga": "Wales: FAW Championship",
    "local": "Newport City",
    "visitante": "Cardiff Draconians",
-   "tendencia": "★★★ Newport City o empate · cuota ~1,24",
+   "tendencia": "★★★ Newport City o empate · cuota ~1,24 · ✓ acertado",
    "cuotas": [
     1.78,
     4.05,
     3.33
    ],
    "tipo": "HOME DC",
-   "inicio": "2026-12-04T19:30:00+00:00"
+   "inicio": "2026-12-04T19:30:00+00:00",
+   "resultado": "3 - 2"
   },
   {
    "liga": "Wales: FAW Championship",
    "local": "Pontypridd Town",
    "visitante": "Baglan Dragons",
-   "tendencia": "★★★ Gana Pontypridd Town · cuota 1,55",
+   "tendencia": "★★★ Gana Pontypridd Town · cuota 1,55 · ✗ fallado",
    "cuotas": [
     1.55,
     4.1,
     4.6
    ],
    "tipo": "HOME WIN",
-   "inicio": "2026-12-04T19:30:00+00:00"
+   "inicio": "2026-12-04T19:30:00+00:00",
+   "resultado": "2 - 3"
   },
   {
    "liga": "Wales: FAW Championship",
    "local": "Caerau (Ely)",
    "visitante": "Carmarthen Town",
-   "tendencia": "★★★ Gana Caerau (Ely) · cuota 1,36",
+   "tendencia": "★★★ Gana Caerau (Ely) · cuota 1,36 · ✗ fallado",
    "cuotas": [
     1.36,
     4.5,
     6.0
    ],
    "tipo": "HOME WIN",
-   "inicio": "2026-12-04T19:45:00+00:00"
+   "inicio": "2026-12-04T19:45:00+00:00",
+   "resultado": "0 - 0"
   },
   {
    "liga": "Wales: FAW Championship",
    "local": "Caerphilly Athletic",
    "visitante": "Swansea University",
-   "tendencia": "★★★ Swansea University o empate · cuota ~1,24",
+   "tendencia": "★★★ Swansea University o empate · cuota ~1,24 · ✓ acertado",
    "cuotas": [
     3.2,
     4.0,
     1.8
    ],
    "tipo": "AWAY DC",
-   "inicio": "2026-12-04T19:45:00+00:00"
+   "inicio": "2026-12-04T19:45:00+00:00",
+   "resultado": "1 - 2"
   },
   {
    "liga": "CAF Confederation Cup",
    "local": "Durban City",
    "visitante": "Azam",
-   "tendencia": "★★★ Durban City o empate · cuota ~1,19",
+   "tendencia": "★★★ Durban City o empate · cuota ~1,19 · ✗ fallado",
    "cuotas": [
     2.05,
     2.86,
     3.72
    ],
    "tipo": "HOME DC",
-   "inicio": "2026-12-04T16:00:00+00:00"
+   "inicio": "2026-12-04T16:00:00+00:00",
+   "resultado": "0 - 1"
   },
   {
    "liga": "England: Premier League",
@@ -9664,14 +9765,15 @@
    "liga": "Burkina-Faso: Ligue 1",
    "local": "RCK",
    "visitante": "SONABEL",
-   "tendencia": "★★★ SONABEL o empate · cuota ~1,28",
+   "tendencia": "★★★ SONABEL o empate · cuota ~1,28 · ✓ acertado",
    "cuotas": [
     3.04,
     2.88,
     2.31
    ],
    "tipo": "AWAY DC",
-   "inicio": "2026-12-04T15:30:00+00:00"
+   "inicio": "2026-12-04T15:30:00+00:00",
+   "resultado": "0 - 2"
   },
   {
    "liga": "Liberia: LFA First Division",
@@ -9690,14 +9792,15 @@
    "liga": "Rwanda: National Soccer League",
    "local": "APR",
    "visitante": "Amagaju",
-   "tendencia": "★★★ Gana APR · cuota 1,28",
+   "tendencia": "★★★ Gana APR · cuota 1,28 · ✗ fallado",
    "cuotas": [
     1.28,
     4.5,
     8.5
    ],
    "tipo": "HOME WIN",
-   "inicio": "2026-12-04T17:00:00+00:00"
+   "inicio": "2026-12-04T17:00:00+00:00",
+   "resultado": "0 - 1"
   },
   {
    "liga": "Montenegro: First League",
