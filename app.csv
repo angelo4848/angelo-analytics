@@ -363,7 +363,7 @@ Fecha,Hora,Liga,Local,Visitante,Pronóstico,Tipo,Cuota,Cuota 1,Cuota X,Cuota 2,P
 2026-12-06,06:00,Japan: J1 League,Gamba Osaka,Yokohama F. Marinos,Gamba Osaka o empate,Doble oport. local,1.40,2.23,3.74,3.02,71,"1,35-1,50",,,,,,,,,,,,,,,,,,,,,,,,,,,,
 2026-12-06,05:00,Japan: J2 League,Yokohama FC,Vanraure Hachinohe,Yokohama FC o empate,Doble oport. local,1.17,1.73,3.60,4.50,85,"1,01-1,20",,,,,,,,,,,,,,,,,,,,,,,,,,,,
 2026-12-06,05:00,Japan: J2 League,Ventforet Kofu,Sagan Tosu,Gana Sagan Tosu,Gana visitante,1.50,6.25,4.00,1.50,67,"1,50+",,,,,,,,,,,,,,,,,,,,,,,,,,,,
-2026-12-06,05:00,Japan: J1 League,Urawa,Nagoya Grampus,Urawa o empate,Doble oport. local,1.36,2.25,3.45,2.95,74,"1,35-1,50",,,,,,,,,,,,,,,,,,,,,,,,,,,,
+2026-12-06,05:00,Japan: J1 League,Urawa,Nagoya Grampus,Urawa o empate,Doble oport. local,1.36,2.25,3.45,2.95,74,"1,35-1,50",0 - 0,Acertado,1,3.60,0 - 0,No,0,0,0,No,No,,10,4,14,20,9,4,2,51.4,48.6,1,1,0,0,DLDLD,DWWDL,Saitama Stadium 2002
 2026-12-06,05:00,Japan: J2 League,Tokushima Vortis,Jubilo Iwata,Jubilo Iwata o empate,Doble oport. visitante,1.35,2.92,3.20,2.35,74,"1,35-1,50",,,,,,,,,,,,,,,,,,,,,,,,,,,,
 2026-12-06,05:00,Japan: J2 League,Tochigi City,Tegevajaro Miyazaki,Gana Tegevajaro Miyazaki,Gana visitante,1.72,4.20,3.85,1.72,58,"1,50+",,,,,,,,,,,,,,,,,,,,,,,,,,,,
 2026-12-06,05:00,Japan: J3 League,Sagamihara,Thespakusatsu Gunma,Gana Sagamihara,Gana local,1.57,1.57,3.90,4.50,64,"1,50+",,,,,,,,,,,,,,,,,,,,,,,,,,,,
@@ -377,34 +377,34 @@ Fecha,Hora,Liga,Local,Visitante,Pronóstico,Tipo,Cuota,Cuota 1,Cuota X,Cuota 2,P
 2026-12-06,04:00,Australia: Australian Championship,Broadmeadow Magic,South Melbourne,Gana South Melbourne,Gana visitante,1.50,5.00,4.10,1.50,67,"1,50+",,,,,,,,,,,,,,,,,,,,,,,,,,,,
 2026-12-06,01:30,Peru: Primera División,Universitario,Sport Huancayo,Gana Universitario,Gana local,1.47,1.47,4.80,7.20,68,"1,35-1,50",,,,,,,,,,,,,,,,,,,,,,,,,,,,
 2026-12-05,23:00,Panama: Liga Panameña de Fútbol,Plaza Amador,CD Arabe Unido,Plaza Amador o empate,Doble oport. local,1.22,1.90,3.40,3.50,82,"1,20-1,35",,,,,,,,,,,,,,,,,,,,,,,,,,,,
-2026-12-05,22:00,Venezuela: Primera División,Deportivo Tachira FC,Carabobo FC,Deportivo Tachira FC o empate,Doble oport. local,1.25,2.27,2.80,3.45,80,"1,20-1,35",,,,,,,,,,,,,,,,,,,,,,,,,,,,
+2026-12-05,22:00,Venezuela: Primera División,Deportivo Tachira FC,Carabobo FC,Deportivo Tachira FC o empate,Doble oport. local,1.25,2.27,2.80,3.45,80,"1,20-1,35",0 - 1,Fallado,0,-10.00,0 - 1,Sí,1,0,1,No,No,38' V,8,4,12,24,9,4,3,67.2,32.8,1,3,0,0,LWWWW,WLDDW,Estadio Pueblo Nuevo
 2026-12-05,21:45,Colombia: Primera A,Deportivo Cali,America de Cali,Deportivo Cali o empate,Doble oport. local,1.32,2.35,3.00,3.20,76,"1,20-1,35",,,,,,,,,,,,,,,,,,,,,,,,,,,,
 2026-12-05,21:30,Ecuador: Liga Pro,LDU de Quito,Independiente del Valle,LDU de Quito o empate,Doble oport. local,1.41,2.41,3.38,2.78,71,"1,35-1,50",,,,,,,,,,,,,,,,,,,,,,,,,,,,
-2026-12-05,21:30,Ecuador: Liga Pro,Aucas,Universidad Catolica,Aucas o empate,Doble oport. local,1.38,2.35,3.35,2.90,72,"1,35-1,50",,,,,,,,,,,,,,,,,,,,,,,,,,,,
-2026-12-05,21:00,Guatemala: Liga Nacional,Xelajú,Guastatoya,Gana Xelajú,Gana local,1.35,1.35,4.15,7.85,74,"1,35-1,50",,,,,,,,,,,,,,,,,,,,,,,,,,,,
+2026-12-05,21:30,Ecuador: Liga Pro,Aucas,Universidad Catolica,Aucas o empate,Doble oport. local,1.38,2.35,3.35,2.90,72,"1,35-1,50",0 - 0,Acertado,1,3.80,0 - 0,No,0,0,0,No,No,,3,2,5,12,12,3,3,37.4,62.6,1,2,1,0,DWWLW,DDLDL,Estadio Gonzalo Pozo Ripalda
+2026-12-05,21:00,Guatemala: Liga Nacional,Xelajú,Guastatoya,Gana Xelajú,Gana local,1.35,1.35,4.15,7.85,74,"1,35-1,50",1 - 0,Acertado,1,3.50,1 - 0,Sí,1,0,1,No,No,10' L,,,,,,,,,,0,0,0,0,WLLWW,LWLWL,Estadio Mario Camposeco
 2026-12-05,21:00,CONCACAF Caribbean Club Championship,Violette AC,Club Sando,Violette AC o empate,Doble oport. local,1.12,1.69,3.34,4.62,89,"1,01-1,20",,,,,,,,,,,,,,,,,,,,,,,,,,,,
-2026-12-05,21:00,Paraguay: Division Profesional - Clausura,Sportivo Ameliano,Libertad Asuncion,Libertad Asuncion o empate,Doble oport. visitante,1.31,3.30,3.40,2.12,76,"1,20-1,35",,,,,,,,,,,,,,,,,,,,,,,,,,,,
+2026-12-05,21:00,Paraguay: Division Profesional - Clausura,Sportivo Ameliano,Libertad Asuncion,Libertad Asuncion o empate,Doble oport. visitante,1.31,3.30,3.40,2.12,76,"1,20-1,35",1 - 1,Acertado,1,3.10,0 - 0,No,0,2,2,No,Sí,69' L · 51' V,3,3,6,14,11,2,3,38.5,61.5,1,4,0,1,DLWLL,DWWWL,Estadio Ameliano Villeta
 2026-12-05,21:00,Brazil: Copa Fares Lopes,Icasa,Vila Real,Gana Icasa,Gana local,1.59,1.59,3.64,4.87,63,"1,50+",,,,,,,,,,,,,,,,,,,,,,,,,,,,
-2026-12-05,21:00,Chile: Primera División,Huachipato,Nublense,Nublense o empate,Doble oport. visitante,1.38,3.05,3.55,2.27,72,"1,35-1,50",,,,,,,,,,,,,,,,,,,,,,,,,,,,
-2026-12-05,21:00,Chile: Primera División,Deportes Limache,Concepción,Deportes Limache o empate,Doble oport. local,1.35,2.19,3.55,2.75,74,"1,35-1,50",,,,,,,,,,,,,,,,,,,,,,,,,,,,
+2026-12-05,21:00,Chile: Primera División,Huachipato,Nublense,Nublense o empate,Doble oport. visitante,1.38,3.05,3.55,2.27,72,"1,35-1,50",1 - 1,Acertado,1,3.80,0 - 0,No,0,2,2,No,Sí,56' L · 74' V,0,0,0,0,0,0,0,0,0,2,3,0,0,DLDLD,DWWLL,Estadio Huachipato-CAP Acero
+2026-12-05,21:00,Chile: Primera División,Deportes Limache,Concepción,Deportes Limache o empate,Doble oport. local,1.35,2.19,3.55,2.75,74,"1,35-1,50",1 - 0,Acertado,1,3.50,0 - 0,No,0,1,1,No,No,65' L,3,3,6,7,15,3,4,40.7,59.3,2,5,1,0,DLLLW,DLDWW,Estadio Lucio Fariña Fernández
 2026-12-05,21:00,Chile: Primera División,D. La Serena,A. Italiano,D. La Serena o empate,Doble oport. local,1.16,1.70,3.70,4.75,86,"1,01-1,20",,,,,,,,,,,,,,,,,,,,,,,,,,,,
-2026-12-05,21:00,Paraguay: Division Profesional - Clausura,2 de Mayo,Nacional Asuncion,Nacional Asuncion o empate,Doble oport. visitante,1.34,3.05,3.46,2.20,75,"1,20-1,35",,,,,,,,,,,,,,,,,,,,,,,,,,,,
-2026-12-05,20:30,Portugal: Primeira Liga,SC Braga,Arouca,Gana SC Braga,Gana local,1.57,1.57,4.05,5.90,64,"1,50+",,,,,,,,,,,,,,,,,,,,,,,,,,,,
-2026-12-05,20:00,Spain: Segunda División,Tenerife,Eldense,Tenerife o empate,Doble oport. local,1.25,2.05,3.20,3.60,80,"1,20-1,35",,,,,,,,,,,,,,,,,,,,,,,,,,,,
-2026-12-05,20:00,Argentina: Primera B Metropolitana,Talleres Remedios,Deportivo Camioneros,Talleres Remedios o empate,Doble oport. local,1.22,2.05,3.00,3.40,82,"1,20-1,35",,,,,,,,,,,,,,,,,,,,,,,,,,,,
+2026-12-05,21:00,Paraguay: Division Profesional - Clausura,2 de Mayo,Nacional Asuncion,Nacional Asuncion o empate,Doble oport. visitante,1.34,3.05,3.46,2.20,75,"1,20-1,35",1 - 2,Acertado,1,3.40,0 - 0,No,0,3,3,Sí,Sí,86' L · 56' V · 90'+1' V,4,4,8,22,20,6,5,51,49,1,1,0,0,DLDLD,DWWLL,Estadio Río Parapití
+2026-12-05,20:30,Portugal: Primeira Liga,SC Braga,Arouca,Gana SC Braga,Gana local,1.57,1.57,4.05,5.90,64,"1,50+",3 - 2,Acertado,1,5.70,2 - 1,Sí,3,2,5,Sí,Sí,17' L · 35' L · 79' L · 26' V · 85' V,7,3,10,17,15,6,3,51.4,48.6,1,3,1,0,WDWWW,LDLLW,Estádio Municipal de Braga
+2026-12-05,20:00,Spain: Segunda División,Tenerife,Eldense,Tenerife o empate,Doble oport. local,1.25,2.05,3.20,3.60,80,"1,20-1,35",1 - 1,Acertado,1,2.50,1 - 1,Sí,2,0,2,No,Sí,5' L · 17' V,5,5,10,13,12,4,2,45,55,5,3,1,0,DWLDW,DLWLW,Estadio Heliodoro Rodríguez López
+2026-12-05,20:00,Argentina: Primera B Metropolitana,Talleres Remedios,Deportivo Camioneros,Talleres Remedios o empate,Doble oport. local,1.22,2.05,3.00,3.40,82,"1,20-1,35",1 - 1,Acertado,1,2.20,1 - 0,Sí,1,1,2,No,Sí,43' L · 79' V,,,,,,,,,,0,0,0,0,DLWLL,DWWWW,Estadio Pablo Comelli
 2026-12-05,20:00,Portugal: Liga 3,Paredes,Pacos Ferreira,Gana Paredes,Gana local,1.47,1.47,4.25,5.70,68,"1,35-1,50",,,,,,,,,,,,,,,,,,,,,,,,,,,,
-2026-12-05,20:00,Netherlands: Eredivisie,Fortuna Sittard,PEC Zwolle,Fortuna Sittard o empate,Doble oport. local,1.37,2.20,3.60,3.15,73,"1,35-1,50",,,,,,,,,,,,,,,,,,,,,,,,,,,,
+2026-12-05,20:00,Netherlands: Eredivisie,Fortuna Sittard,PEC Zwolle,Fortuna Sittard o empate,Doble oport. local,1.37,2.20,3.60,3.15,73,"1,35-1,50",0 - 0,Acertado,1,3.70,0 - 0,No,0,0,0,No,No,,6,8,14,15,13,3,5,52.4,47.6,4,2,0,0,DWLWD,DDWDW,Fortuna Sittard Stadion
 2026-12-05,20:00,Spain: Primera División RFEF - Group 2,FC Cartagena,Hércules,FC Cartagena o empate,Doble oport. local,1.26,2.02,3.35,3.40,79,"1,20-1,35",,,,,,,,,,,,,,,,,,,,,,,,,,,,
-2026-12-05,20:00,England: Premier League,Brentford,Manchester City,Manchester City o empate,Doble oport. visitante,1.32,3.40,3.90,2.00,76,"1,20-1,35",,,,,,,,,,,,,,,,,,,,,,,,,,,,
-2026-12-05,20:00,England: FA Cup,Barrow,Kidderminster Harriers,Barrow o empate,Doble oport. local,1.20,1.82,3.55,4.05,83,"1,20-1,35",,,,,,,,,,,,,,,,,,,,,,,,,,,,
-2026-12-05,20:00,Spain: La Liga,Barcelona,Celta Vigo,Gana Barcelona,Gana local,1.17,1.17,7.80,15.50,85,"1,01-1,20",,,,,,,,,,,,,,,,,,,,,,,,,,,,
-2026-12-05,19:45,France: Ligue 1,Strasbourg,Lorient,Strasbourg o empate,Doble oport. local,1.26,2.00,3.40,3.80,79,"1,20-1,35",,,,,,,,,,,,,,,,,,,,,,,,,,,,
-2026-12-05,19:45,France: Ligue 2,Saint Etienne,Nancy,Gana Saint Etienne,Gana local,1.78,1.78,3.65,4.75,56,"1,50+",,,,,,,,,,,,,,,,,,,,,,,,,,,,
+2026-12-05,20:00,England: Premier League,Brentford,Manchester City,Manchester City o empate,Doble oport. visitante,1.32,3.40,3.90,2.00,76,"1,20-1,35",1 - 1,Acertado,1,3.20,0 - 1,Sí,1,1,2,No,Sí,88' L · 45' V,7,4,11,14,17,4,7,54.1,45.9,1,1,0,0,DDWWL,DWDDD,Gtech Community Stadium
+2026-12-05,20:00,England: FA Cup,Barrow,Kidderminster Harriers,Barrow o empate,Doble oport. local,1.20,1.82,3.55,4.05,83,"1,20-1,35",3 - 3,Acertado,1,2.00,1 - 0,Sí,1,5,6,Sí,Sí,43' L · 56' L · 110' L · 65' V · 86' V · 94' V,15,5,20,34,12,10,6,52.9,47.1,2,5,0,0,WWWLW,LWLDD,SO Legal Stadium
+2026-12-05,20:00,Spain: La Liga,Barcelona,Celta Vigo,Gana Barcelona,Gana local,1.17,1.17,7.80,15.50,85,"1,01-1,20",4 - 1,Acertado,1,1.70,1 - 0,Sí,1,4,5,Sí,Sí,42' L · 57' L · 68' L · 81' L · 89' V,2,3,5,21,8,6,5,63.9,36.1,1,5,0,0,WWWWW,LLLLL,Spotify Camp Nou
+2026-12-05,19:45,France: Ligue 1,Strasbourg,Lorient,Strasbourg o empate,Doble oport. local,1.26,2.00,3.40,3.80,79,"1,20-1,35",0 - 2,Fallado,0,-10.00,0 - 0,No,0,2,2,No,No,49' V · 58' V,10,3,13,20,10,5,5,66.4,33.6,0,1,0,0,LWLLW,WLDWL,Stade de la Meinau
+2026-12-05,19:45,France: Ligue 2,Saint Etienne,Nancy,Gana Saint Etienne,Gana local,1.78,1.78,3.65,4.75,56,"1,50+",0 - 0,Fallado,0,-10.00,0 - 0,No,0,0,0,No,No,,5,2,7,8,11,2,3,49.5,50.5,4,2,1,0,DWWWW,DWWWW,Stade Geoffroy Guichard
 2026-12-05,19:45,Belgium: Cup,RAAL La Louvière,Standard Liege,Standard Liege o empate,Doble oport. visitante,1.29,2.90,3.25,2.15,78,"1,20-1,35",,,,,,,,,,,,,,,,,,,,,,,,,,,,
-2026-12-05,19:45,France: Ligue 1,Paris FC,Le Mans,Gana Paris FC,Gana local,1.48,1.48,4.82,7.49,68,"1,35-1,50",,,,,,,,,,,,,,,,,,,,,,,,,,,,
-2026-12-05,19:45,Italy: Serie A,Napoli,Lecce,Gana Napoli,Gana local,1.36,1.36,5.70,9.40,74,"1,35-1,50",,,,,,,,,,,,,,,,,,,,,,,,,,,,
-2026-12-05,19:45,France: Ligue 1,Monaco,Angers,Gana Monaco,Gana local,1.25,1.25,6.25,11.00,80,"1,20-1,35",,,,,,,,,,,,,,,,,,,,,,,,,,,,
-2026-12-05,19:45,France: Ligue 1,Lens,Le Havre,Gana Lens,Gana local,1.33,1.33,5.25,8.50,75,"1,20-1,35",,,,,,,,,,,,,,,,,,,,,,,,,,,,
+2026-12-05,19:45,France: Ligue 1,Paris FC,Le Mans,Gana Paris FC,Gana local,1.48,1.48,4.82,7.49,68,"1,35-1,50",0 - 0,Fallado,0,-10.00,0 - 0,No,0,0,0,No,No,,5,1,6,17,2,8,0,71.7,28.3,5,2,0,0,DLWWW,DWWDL,Stade Jean Bouin
+2026-12-05,19:45,Italy: Serie A,Napoli,Lecce,Gana Napoli,Gana local,1.36,1.36,5.70,9.40,74,"1,35-1,50",0 - 1,Fallado,0,-10.00,0 - 1,Sí,1,0,1,No,No,10' V,12,3,15,24,5,4,3,68.6,31.4,0,1,0,0,LDDWD,WLLDL,Stadio Diego Armando Maradona
+2026-12-05,19:45,France: Ligue 1,Monaco,Angers,Gana Monaco,Gana local,1.25,1.25,6.25,11.00,80,"1,20-1,35",2 - 1,Acertado,1,2.50,1 - 1,Sí,2,1,3,Sí,Sí,25' L · 89' L · 6' V,9,1,10,11,9,4,3,64.9,35.1,1,2,0,0,WWWDD,LLLLL,Stade Louis II
+2026-12-05,19:45,France: Ligue 1,Lens,Le Havre,Gana Lens,Gana local,1.33,1.33,5.25,8.50,75,"1,20-1,35",0 - 1,Fallado,0,-10.00,0 - 1,Sí,1,0,1,No,No,10' V,9,4,13,25,9,5,3,63.3,36.7,3,1,0,0,LWLDL,WLLLL,Stade Bollaert-Delelis
 2026-12-05,19:45,Belgium: Cup,Beerschot VA,Genk,Genk o empate,Doble oport. visitante,1.29,3.00,3.60,2.00,78,"1,20-1,35",,,,,,,,,,,,,,,,,,,,,,,,,,,,
 2026-12-05,19:30,Bolivia: Primera División,Universitario de Vinto,Oriente Petrolero,Universitario de Vinto o empate,Doble oport. local,1.21,1.78,3.80,3.80,83,"1,20-1,35",0 - 0,Acertado,1,2.10,0 - 0,No,0,0,0,No,No,,11,4,15,21,11,7,3,61.4,38.6,3,2,0,0,DWWWD,DLLDW,Estadio Félix Capriles
 2026-12-05,19:30,Bolivia: Primera División,Real Oruro,Real Tomayapo,Real Tomayapo o empate,Doble oport. visitante,1.46,2.31,3.74,2.39,68,"1,35-1,50",0 - 1,Fallado,0,-10.00,0 - 1,Sí,1,0,1,No,No,11' V,2,0,2,3,12,1,4,57,43,3,1,1,0,LLLLW,WDLLW,Estadio Jesús Bermúdez
