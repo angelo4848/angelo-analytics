@@ -1,502 +1,519 @@
 Hora,Liga,Local,Visitante,"Prob −3,5 goles","Cuota justa −3,5","Prob −2,5 goles","Cuota justa −2,5","Prob −4,5 goles","Cuota justa −4,5",Goles esperados,Muestra liga,Datos de equipos,Fuente,Resultado,"Acierto −3,5"
 18:00,Algeria: Ligue 1,JS Kabylie,Ben Aknoun,82%,1.22,66%,1.52,90%,1.11,1.20,20,No,Registro ESPN/SofaScore,,
-13:00,Zambia: Super League,Nchanga Rangers,Power Dynamos,81%,1.24,62%,1.62,90%,1.11,1.24,21,No,Registro ESPN/SofaScore,,
-13:00,Zambia: Super League,Mutondo Stars,Kabwe Warriors,81%,1.24,62%,1.62,90%,1.11,1.24,21,No,Registro ESPN/SofaScore,,
-13:00,Zambia: Super League,Green Buffaloes,Roan United,81%,1.24,62%,1.62,90%,1.11,1.24,21,No,Registro ESPN/SofaScore,,
-15:00,Morocco: Botola 2,Stade Marocain,KAC Kenitra,80%,1.25,51%,1.95,90%,1.12,2.04,24,No,Registro ESPN/SofaScore,,
-15:00,Morocco: Botola 2,Olympique Khouribga,El Massira,80%,1.25,51%,1.95,90%,1.12,2.04,24,No,Registro ESPN/SofaScore,,
-15:00,Morocco: Botola 2,Chabab Mohammédia,Wydad Fès,80%,1.25,51%,1.95,90%,1.12,2.04,24,No,Registro ESPN/SofaScore,,
-15:00,Ghana: Premier League,Medeama,Karela,80%,1.26,60%,1.68,90%,1.11,1.43,14,No,Registro ESPN/SofaScore,,
-15:00,Ghana: Premier League,Heart of Lions,Vision,80%,1.26,60%,1.68,90%,1.11,1.43,14,No,Registro ESPN/SofaScore,,
-17:00,Ghana: Premier League,Asante Kotoko,Hearts of Oak,80%,1.26,60%,1.68,90%,1.11,1.43,14,No,Registro ESPN/SofaScore,,
-15:30,Spain: Tercera División RFEF - Group 13,Balsicas Atlético,Cotillas CD,79%,1.26,58%,1.72,89%,1.12,1.62,16,No,Registro ESPN/SofaScore,,
-16:00,Spain: Tercera División RFEF - Group 13,Bullas Deportivo,Santa Cruz,79%,1.26,58%,1.72,89%,1.12,1.62,16,No,Registro ESPN/SofaScore,,
-16:30,Senegal: Ligue 1,Guédiawaye,HLM,79%,1.26,59%,1.69,89%,1.12,1.39,18,No,Registro ESPN/SofaScore,,
-17:00,Senegal: Ligue 1,Jaraaf,Gorée,79%,1.26,59%,1.69,89%,1.12,1.39,18,No,Registro ESPN/SofaScore,,
+15:00,Morocco: Botola 2,Stade Marocain,KAC Kenitra,80%,1.25,51%,1.95,90%,1.12,2.04,26,No,Registro ESPN/SofaScore,1 - 0,Acertado
+15:00,Morocco: Botola 2,Olympique Khouribga,El Massira,80%,1.25,51%,1.95,90%,1.12,2.04,26,No,Registro ESPN/SofaScore,2 - 1,Acertado
+15:00,Morocco: Botola 2,Chabab Mohammédia,Wydad Fès,80%,1.25,51%,1.95,90%,1.12,2.04,26,No,Registro ESPN/SofaScore,,
+09:00,Greece: Gamma Ethniki - Group 6,Pallixouriakos,Plataria,80%,1.25,62%,1.62,90%,1.12,1.17,6,No,Registro ESPN/SofaScore (muestra baja),0 - 0,Acertado
+13:00,Greece: Gamma Ethniki - Group 6,Panagriniakos,Preveza,80%,1.25,62%,1.62,90%,1.12,1.17,6,No,Registro ESPN/SofaScore (muestra baja),0 - 1,Acertado
+16:30,Senegal: Ligue 1,Guédiawaye,HLM,79%,1.26,58%,1.72,89%,1.12,1.50,20,No,Registro ESPN/SofaScore,1 - 1,Acertado
+17:00,Senegal: Ligue 1,Jaraaf,Gorée,79%,1.26,58%,1.72,89%,1.12,1.50,20,No,Registro ESPN/SofaScore,2 - 1,Acertado
+13:00,Greece: Gamma Ethniki - Group 8,Vyrona,Proodeftiki,79%,1.26,60%,1.67,90%,1.11,1.36,11,No,Registro ESPN/SofaScore (muestra baja),3 - 0,Acertado
+13:00,Greece: Gamma Ethniki - Group 8,Ionikos,Afantou,79%,1.26,60%,1.67,90%,1.11,1.36,11,No,Registro ESPN/SofaScore (muestra baja),0 - 0,Acertado
+13:00,Greece: Gamma Ethniki - Group 8,Ethnikos Piraeus,PAO Rouf,79%,1.26,60%,1.67,90%,1.11,1.36,11,No,Registro ESPN/SofaScore (muestra baja),1 - 0,Acertado
+13:00,Greece: Gamma Ethniki - Group 8,Apollon Smirnis,Diagoras,79%,1.26,60%,1.67,90%,1.11,1.36,11,No,Registro ESPN/SofaScore (muestra baja),1 - 0,Acertado
+13:00,Greece: Gamma Ethniki - Group 8,Apollon Kalyt.,Egaleo,79%,1.26,60%,1.67,90%,1.11,1.36,11,No,Registro ESPN/SofaScore (muestra baja),0 - 1,Acertado
 23:30,Chile: Primera B,San Luis,Recoleta,79%,1.26,60%,1.66,89%,1.12,1.40,5,No,Registro ESPN/SofaScore (muestra baja),,
 23:30,Chile: Primera B,Antofagasta,San Marcos de Arica,79%,1.26,60%,1.66,89%,1.12,1.40,5,No,Registro ESPN/SofaScore (muestra baja),,
-13:30,Italy: Serie D - Girone F,Termoli Calcio,Recanatese,79%,1.26,58%,1.74,90%,1.11,1.85,27,No,Registro ESPN/SofaScore,,
-13:30,Italy: Serie D - Girone F,Teramo,Pietralunga,79%,1.26,58%,1.74,90%,1.11,1.85,27,No,Registro ESPN/SofaScore,,
-13:30,Italy: Serie D - Girone F,Sporting Trestina,Maceratese,79%,1.26,58%,1.74,90%,1.11,1.85,27,No,Registro ESPN/SofaScore,,
-13:30,Italy: Serie D - Girone F,Real Giulianova,Angelana,79%,1.26,58%,1.74,90%,1.11,1.85,27,No,Registro ESPN/SofaScore,,
-13:30,Italy: Serie D - Girone F,Lanciano FC,L'Aquila,79%,1.26,58%,1.74,90%,1.11,1.85,27,No,Registro ESPN/SofaScore,,
-13:30,Italy: Serie D - Girone F,Fossombrone,Montecchio Gallo,79%,1.26,58%,1.74,90%,1.11,1.85,27,No,Registro ESPN/SofaScore,,
-13:30,Italy: Serie D - Girone F,Atletico Ascoli,Foligno Calcio,79%,1.26,58%,1.74,90%,1.11,1.85,27,No,Registro ESPN/SofaScore,,
-14:00,Italy: Serie D - Girone F,Vigor Senigallia,Notaresco,79%,1.26,58%,1.74,90%,1.11,1.85,27,No,Registro ESPN/SofaScore,,
-11:00,Macedonia: First League,Aresimi,Struga,79%,1.27,55%,1.82,89%,1.12,1.94,18,No,Registro ESPN/SofaScore,,
-12:00,Macedonia: First League,Bashkimi Kumanovo,Shkendija,79%,1.27,55%,1.82,89%,1.12,1.94,18,No,Registro ESPN/SofaScore,,
-13:00,Tunisia: Ligue 1,US Monastirienne,AS Marsa,79%,1.27,56%,1.79,89%,1.12,1.94,17,No,Registro ESPN/SofaScore,,
-13:00,Tunisia: Ligue 1,US Ben Guerdane,CA Bizertin,79%,1.27,56%,1.79,89%,1.12,1.94,17,No,Registro ESPN/SofaScore,,
-13:00,Tunisia: Ligue 1,Olympique Béja,ES Metlaoui,79%,1.27,56%,1.79,89%,1.12,1.94,17,No,Registro ESPN/SofaScore,,
-13:00,Rwanda: National Soccer League,Al Merreikh,Bugesera,78%,1.28,55%,1.83,89%,1.13,1.89,19,No,Registro ESPN/SofaScore,,
-16:00,Morocco: Botola Pro,CR Khemis Zemamra,Wydad AC,78%,1.29,57%,1.75,90%,1.12,1.73,15,No,Registro ESPN/SofaScore,,
-18:00,Morocco: Botola Pro,Moghreb Tetouan,UTS Rabat,78%,1.29,57%,1.75,90%,1.12,1.73,15,No,Registro ESPN/SofaScore,,
-20:00,Morocco: Botola Pro,FUS Rabat,Ittihad Tanger,78%,1.29,57%,1.75,90%,1.12,1.73,15,No,Registro ESPN/SofaScore,,
+13:00,Zambia: Super League,Nchanga Rangers,Power Dynamos,79%,1.27,60%,1.68,90%,1.11,1.46,24,No,Registro ESPN/SofaScore,0 - 1,Acertado
+13:00,Zambia: Super League,Mutondo Stars,Kabwe Warriors,79%,1.27,60%,1.68,90%,1.11,1.46,24,No,Registro ESPN/SofaScore,3 - 1,Fallado
+13:00,Zambia: Super League,Green Buffaloes,Roan United,79%,1.27,60%,1.68,90%,1.11,1.46,24,No,Registro ESPN/SofaScore,1 - 3,Fallado
+15:00,Ghana: Premier League,Medeama,Karela,79%,1.27,59%,1.70,90%,1.11,1.59,17,No,Registro ESPN/SofaScore,2 - 2,Fallado
+15:00,Ghana: Premier League,Heart of Lions,Vision,79%,1.27,59%,1.70,90%,1.11,1.59,17,No,Registro ESPN/SofaScore,1 - 0,Acertado
+17:00,Ghana: Premier League,Asante Kotoko,Hearts of Oak,79%,1.27,59%,1.70,90%,1.11,1.59,17,No,Registro ESPN/SofaScore,2 - 0,Acertado
+13:00,Rwanda: National Soccer League,Al Merreikh,Bugesera,78%,1.28,55%,1.81,89%,1.13,1.85,20,No,Registro ESPN/SofaScore,1 - 0,Acertado
+12:00,Ethiopia: Premier League,Sheger Ketema,Sidama Bunna,78%,1.28,56%,1.79,89%,1.12,2.00,15,No,Registro ESPN/SofaScore,0 - 1,Acertado
+12:30,Ethiopia: Premier League,Kedus Giorgis,Halaba Ketema,78%,1.28,56%,1.79,89%,1.12,2.00,15,No,Registro ESPN/SofaScore,1 - 1,Acertado
+15:00,Ethiopia: Premier League,Negelle Arsi,Awassa Kenema,78%,1.28,56%,1.79,89%,1.12,2.00,15,No,Registro ESPN/SofaScore,1 - 1,Acertado
+16:00,CAF Champions League,Wiliete,Petro de Luanda,78%,1.29,56%,1.78,90%,1.11,1.64,14,No,Registro ESPN/SofaScore,1 - 2,Acertado
+16:00,CAF Champions League,Horoya,Pyramids FC,78%,1.29,56%,1.78,90%,1.11,1.64,14,No,Registro ESPN/SofaScore,0 - 3,Acertado
+16:00,CAF Champions League,Colombe,Simba,78%,1.29,56%,1.78,90%,1.11,1.64,14,No,Registro ESPN/SofaScore,0 - 0,Acertado
+19:00,CAF Champions League,Nouadhibou,ES Tunis,78%,1.29,56%,1.78,90%,1.11,1.64,14,No,Registro ESPN/SofaScore,,
+13:30,Italy: Serie D - Girone F,Termoli Calcio,Recanatese,78%,1.29,56%,1.78,90%,1.11,2.00,34,No,Registro ESPN/SofaScore,1 - 0,Acertado
+13:30,Italy: Serie D - Girone F,Teramo,Pietralunga,78%,1.29,56%,1.78,90%,1.11,2.00,34,No,Registro ESPN/SofaScore,2 - 0,Acertado
+13:30,Italy: Serie D - Girone F,Sporting Trestina,Maceratese,78%,1.29,56%,1.78,90%,1.11,2.00,34,No,Registro ESPN/SofaScore,2 - 2,Fallado
+13:30,Italy: Serie D - Girone F,Real Giulianova,Angelana,78%,1.29,56%,1.78,90%,1.11,2.00,34,No,Registro ESPN/SofaScore,0 - 3,Acertado
+13:30,Italy: Serie D - Girone F,Lanciano FC,L'Aquila,78%,1.29,56%,1.78,90%,1.11,2.00,34,No,Registro ESPN/SofaScore,2 - 0,Acertado
+13:30,Italy: Serie D - Girone F,Fossombrone,Montecchio Gallo,78%,1.29,56%,1.78,90%,1.11,2.00,34,No,Registro ESPN/SofaScore,1 - 1,Acertado
+13:30,Italy: Serie D - Girone F,Atletico Ascoli,Foligno Calcio,78%,1.29,56%,1.78,90%,1.11,2.00,34,No,Registro ESPN/SofaScore,2 - 2,Fallado
+14:00,Italy: Serie D - Girone F,Vigor Senigallia,Notaresco,78%,1.29,56%,1.78,90%,1.11,2.00,34,No,Registro ESPN/SofaScore,,
+11:00,Macedonia: First League,Aresimi,Struga,78%,1.29,55%,1.83,89%,1.12,2.00,20,No,Registro ESPN/SofaScore,1 - 3,Fallado
+12:00,Macedonia: First League,Bashkimi Kumanovo,Shkendija,78%,1.29,55%,1.83,89%,1.12,2.00,20,No,Registro ESPN/SofaScore,1 - 0,Acertado
+16:00,Libya: Premier League,Al-Nasr,Al Ahli Benghazi,78%,1.29,57%,1.75,89%,1.13,1.62,8,No,Registro ESPN/SofaScore (muestra baja),0 - 0,Acertado
+13:00,Tunisia: Ligue 1,US Monastirienne,AS Marsa,78%,1.29,55%,1.81,89%,1.12,2.05,20,No,Registro ESPN/SofaScore,2 - 2,Fallado
+13:00,Tunisia: Ligue 1,US Ben Guerdane,CA Bizertin,78%,1.29,55%,1.81,89%,1.12,2.05,20,No,Registro ESPN/SofaScore,1 - 1,Acertado
+13:00,Tunisia: Ligue 1,Olympique Béja,ES Metlaoui,78%,1.29,55%,1.81,89%,1.12,2.05,20,No,Registro ESPN/SofaScore,1 - 1,Acertado
+15:00,Portugal: Campeonato de Portugal Prio - Group B,Salgueiros,União Lamas,78%,1.29,59%,1.69,90%,1.12,1.80,15,No,Registro ESPN/SofaScore,1 - 1,Acertado
+15:00,Portugal: Campeonato de Portugal Prio - Group B,Guarda,Sousense,78%,1.29,59%,1.69,90%,1.12,1.80,15,No,Registro ESPN/SofaScore,1 - 0,Acertado
+15:00,Portugal: Campeonato de Portugal Prio - Group B,Florgrade,Estrela Calheta,78%,1.29,59%,1.69,90%,1.12,1.80,15,No,Registro ESPN/SofaScore,2 - 0,Acertado
+15:00,Portugal: Campeonato de Portugal Prio - Group B,Camacha,Ovarense,78%,1.29,59%,1.69,90%,1.12,1.80,15,No,Registro ESPN/SofaScore,1 - 1,Acertado
 16:00,Mali: Première Division,AS Kayes,Binga,77%,1.29,57%,1.77,90%,1.12,1.69,13,No,Registro ESPN/SofaScore,,
-13:00,Greece: Gamma Ethniki - Group 8,Vyrona,Proodeftiki,77%,1.29,58%,1.71,90%,1.12,1.50,6,No,Registro ESPN/SofaScore (muestra baja),,
-13:00,Greece: Gamma Ethniki - Group 8,Ionikos,Afantou,77%,1.29,58%,1.71,90%,1.12,1.50,6,No,Registro ESPN/SofaScore (muestra baja),,
-13:00,Greece: Gamma Ethniki - Group 8,Ethnikos Piraeus,PAO Rouf,77%,1.29,58%,1.71,90%,1.12,1.50,6,No,Registro ESPN/SofaScore (muestra baja),,
-13:00,Greece: Gamma Ethniki - Group 8,Apollon Smirnis,Diagoras,77%,1.29,58%,1.71,90%,1.12,1.50,6,No,Registro ESPN/SofaScore (muestra baja),,
-13:00,Greece: Gamma Ethniki - Group 8,Apollon Kalyt.,Egaleo,77%,1.29,58%,1.71,90%,1.12,1.50,6,No,Registro ESPN/SofaScore (muestra baja),,
-16:00,CAF Champions League,Wiliete,Petro de Luanda,77%,1.29,58%,1.73,90%,1.12,1.55,11,No,Registro ESPN/SofaScore (muestra baja),,
-16:00,CAF Champions League,Horoya,Pyramids FC,77%,1.29,58%,1.73,90%,1.12,1.55,11,No,Registro ESPN/SofaScore (muestra baja),,
-16:00,CAF Champions League,Colombe,Simba,77%,1.29,58%,1.73,90%,1.12,1.55,11,No,Registro ESPN/SofaScore (muestra baja),,
-19:00,CAF Champions League,Nouadhibou,ES Tunis,77%,1.29,58%,1.73,90%,1.12,1.55,11,No,Registro ESPN/SofaScore (muestra baja),,
-17:00,Guatemala: Liga Nacional,Mixco,Deportivo San Pedro,77%,1.30,59%,1.70,90%,1.11,1.88,26,No,Registro ESPN/SofaScore,,
-12:00,Ethiopia: Premier League,Sheger Ketema,Sidama Bunna,77%,1.30,54%,1.85,89%,1.12,2.08,12,No,Registro ESPN/SofaScore,,
-12:30,Ethiopia: Premier League,Kedus Giorgis,Halaba Ketema,77%,1.30,54%,1.85,89%,1.12,2.08,12,No,Registro ESPN/SofaScore,,
-15:00,Ethiopia: Premier League,Negelle Arsi,Awassa Kenema,77%,1.30,54%,1.85,89%,1.12,2.08,12,No,Registro ESPN/SofaScore,,
-13:00,Malawi: Super League,Silver Strikers,CIVO United,77%,1.30,55%,1.83,90%,1.12,1.93,14,No,Registro ESPN/SofaScore,,
-13:00,Malawi: Super League,Dedza Dynamos,MAFCO,77%,1.30,55%,1.83,90%,1.12,1.93,14,No,Registro ESPN/SofaScore,,
-13:00,Malawi: Super League,Chitipa United,Red Lions,77%,1.30,55%,1.83,90%,1.12,1.93,14,No,Registro ESPN/SofaScore,,
-16:00,Libya: Premier League,Al-Nasr,Al Ahli Benghazi,77%,1.30,55%,1.81,89%,1.13,1.86,7,No,Registro ESPN/SofaScore (muestra baja),,
-15:00,Portugal: Campeonato de Portugal Prio - Group B,Salgueiros,União Lamas,76%,1.31,58%,1.73,90%,1.12,1.82,11,No,Registro ESPN/SofaScore (muestra baja),,
-15:00,Portugal: Campeonato de Portugal Prio - Group B,Guarda,Sousense,76%,1.31,58%,1.73,90%,1.12,1.82,11,No,Registro ESPN/SofaScore (muestra baja),,
-15:00,Portugal: Campeonato de Portugal Prio - Group B,Florgrade,Estrela Calheta,76%,1.31,58%,1.73,90%,1.12,1.82,11,No,Registro ESPN/SofaScore (muestra baja),,
-15:00,Portugal: Campeonato de Portugal Prio - Group B,Camacha,Ovarense,76%,1.31,58%,1.73,90%,1.12,1.82,11,No,Registro ESPN/SofaScore (muestra baja),,
-13:00,Sweden: Allsvenskan,Orgryte IS,Varbergs BoIS FC,76%,1.31,52%,1.94,89%,1.13,2.18,38,No,Registro ESPN/SofaScore,,
+11:00,Portugal: Campeonato de Portugal Prio - Group D,Aljustrelense,Lajense,77%,1.29,55%,1.80,89%,1.12,1.94,16,No,Registro ESPN/SofaScore,2 - 1,Acertado
+15:00,Portugal: Campeonato de Portugal Prio - Group D,Sintrense,1º Dezembro,77%,1.29,55%,1.80,89%,1.12,1.94,16,No,Registro ESPN/SofaScore,0 - 0,Acertado
+15:00,Portugal: Campeonato de Portugal Prio - Group D,Santa Clara B,FC Serpa,77%,1.29,55%,1.80,89%,1.12,1.94,16,No,Registro ESPN/SofaScore,1 - 0,Acertado
+15:00,Portugal: Campeonato de Portugal Prio - Group D,Portel,Vitoria Setubal,77%,1.29,55%,1.80,89%,1.12,1.94,16,No,Registro ESPN/SofaScore,0 - 0,Acertado
+15:00,Portugal: Campeonato de Portugal Prio - Group D,Imortal Albufeira,Amora,77%,1.29,55%,1.80,89%,1.12,1.94,16,No,Registro ESPN/SofaScore,2 - 0,Acertado
+15:00,Portugal: Campeonato de Portugal Prio - Group D,Alcochetense,Real,77%,1.29,55%,1.80,89%,1.12,1.94,16,No,Registro ESPN/SofaScore,2 - 1,Acertado
+10:30,Chinese-Taipei: Taiwan Football Premier League,Tainan City,AC Taipei,77%,1.30,48%,2.08,89%,1.12,2.38,8,No,Registro ESPN/SofaScore (muestra baja),0 - 1,Acertado
+11:00,Chinese-Taipei: Taiwan Football Premier League,Kaohsiung,Taichung Futuro,77%,1.30,48%,2.08,89%,1.12,2.38,8,No,Registro ESPN/SofaScore (muestra baja),0 - 1,Acertado
+10:30,Spain: Tercera División RFEF - Group 6,Torrellano,SC Torrevieja,76%,1.31,55%,1.82,89%,1.12,2.05,19,No,Registro ESPN/SofaScore,1 - 1,Acertado
+10:30,Spain: Tercera División RFEF - Group 6,Eldense B,Crevillente,76%,1.31,55%,1.82,89%,1.12,2.05,19,No,Registro ESPN/SofaScore,1 - 0,Acertado
+16:00,Morocco: Botola Pro,CR Khemis Zemamra,Wydad AC,76%,1.31,56%,1.79,90%,1.12,1.88,16,No,Registro ESPN/SofaScore,1 - 3,Fallado
+18:00,Morocco: Botola Pro,Moghreb Tetouan,UTS Rabat,76%,1.31,56%,1.79,90%,1.12,1.88,16,No,Registro ESPN/SofaScore,,
+20:00,Morocco: Botola Pro,FUS Rabat,Ittihad Tanger,76%,1.31,56%,1.79,90%,1.12,1.88,16,No,Registro ESPN/SofaScore,,
+14:00,Slovenia: 1. SNL,Maribor,Radomlje,76%,1.31,55%,1.83,89%,1.12,2.04,24,No,Registro ESPN/SofaScore,0 - 0,Acertado
+16:30,Slovenia: 1. SNL,Celje,Bravo,76%,1.31,55%,1.83,89%,1.12,2.04,24,No,Registro ESPN/SofaScore,2 - 1,Acertado
+17:00,Guatemala: Liga Nacional,Mixco,Deportivo San Pedro,76%,1.31,58%,1.73,90%,1.12,1.96,27,No,Registro ESPN/SofaScore,3 - 1,Fallado
+15:30,Spain: Tercera División RFEF - Group 13,Balsicas Atlético,Cotillas CD,76%,1.31,54%,1.84,89%,1.13,2.06,18,No,Registro ESPN/SofaScore,6 - 1,Fallado
+16:00,Spain: Tercera División RFEF - Group 13,Bullas Deportivo,Santa Cruz,76%,1.31,54%,1.84,89%,1.13,2.06,18,No,Registro ESPN/SofaScore,1 - 3,Fallado
 05:00,Japan: J3 League,Sagamihara,Thespakusatsu Gunma,76%,1.32,53%,1.89,88%,1.13,2.27,22,No,Registro ESPN/SofaScore,,
 05:00,Japan: J3 League,Matsumoto Yamaga,Kochi United,76%,1.32,53%,1.89,88%,1.13,2.27,22,No,Registro ESPN/SofaScore,,
 05:00,Japan: J3 League,Kitakyushu,Tochigi SC,76%,1.32,53%,1.89,88%,1.13,2.27,22,No,Registro ESPN/SofaScore,,
 05:00,Japan: J3 League,FC Gifu,Biwako Shiga,76%,1.32,53%,1.89,88%,1.13,2.27,22,No,Registro ESPN/SofaScore,,
-14:00,Slovenia: 1. SNL,Maribor,Radomlje,76%,1.32,55%,1.83,89%,1.13,2.09,22,No,Registro ESPN/SofaScore,,
-16:30,Slovenia: 1. SNL,Celje,Bravo,76%,1.32,55%,1.83,89%,1.13,2.09,22,No,Registro ESPN/SofaScore,,
 22:00,Uruguay: Primera División,Penarol,Liverpool Montevideo,76%,1.32,52%,1.92,89%,1.12,2.25,20,No,Registro ESPN/SofaScore,,
-10:00,Vietnam: V.League 2,Ho Chi Minh,Dong Thap,76%,1.32,53%,1.90,89%,1.12,2.12,17,No,Registro ESPN/SofaScore,,
-10:30,Spain: Tercera División RFEF - Group 6,Torrellano,SC Torrevieja,76%,1.32,54%,1.86,89%,1.12,2.12,17,No,Registro ESPN/SofaScore,,
-10:30,Spain: Tercera División RFEF - Group 6,Eldense B,Crevillente,76%,1.32,54%,1.86,89%,1.12,2.12,17,No,Registro ESPN/SofaScore,,
-11:00,Vietnam: V.League 2,Than Quang Ninh,Binh Dinh,76%,1.32,53%,1.90,89%,1.12,2.12,17,No,Registro ESPN/SofaScore,,
-11:00,Vietnam: V.League 2,Binh Duong,Sanna Khanh Hoa,76%,1.32,53%,1.90,89%,1.12,2.12,17,No,Registro ESPN/SofaScore,,
-11:00,Kenya: FKF Premier League,Bandari,Kenya Police,75%,1.33,51%,1.98,89%,1.12,2.24,42,No,Registro ESPN/SofaScore,,
-11:00,Kenya: FKF Premier League,3K,Mathare United,75%,1.33,51%,1.98,89%,1.12,2.24,42,No,Registro ESPN/SofaScore,,
-12:00,Kenya: FKF Premier League,Tusker,Mombasa Elite,75%,1.33,51%,1.98,89%,1.12,2.24,42,No,Registro ESPN/SofaScore,,
-12:00,Kenya: FKF Premier League,Homeboyz,Migori Youth,75%,1.33,51%,1.98,89%,1.12,2.24,42,No,Registro ESPN/SofaScore,,
-12:00,Kenya: FKF Premier League,APS Bomet,Posta Rangers FC,75%,1.33,51%,1.98,89%,1.12,2.24,42,No,Registro ESPN/SofaScore,,
-13:00,Kenya: FKF Premier League,Nairobi United,Ulinzi Stars,75%,1.33,51%,1.98,89%,1.12,2.24,42,No,Registro ESPN/SofaScore,,
-13:00,Kenya: FKF Premier League,GOR Mahia,AFC Leopards,75%,1.33,51%,1.98,89%,1.12,2.24,42,No,Registro ESPN/SofaScore,,
-13:30,Belgium: Second Amateur Division - ACFF,Stockay-Warfusée,Ganshoren,75%,1.33,56%,1.79,89%,1.12,2.00,9,No,Registro ESPN/SofaScore (muestra baja),,
-14:00,Belgium: Second Amateur Division - ACFF,Crossing Schaerbeek,RUS Binche,75%,1.33,56%,1.79,89%,1.12,2.00,9,No,Registro ESPN/SofaScore (muestra baja),,
-11:00,Ukraine: Premier League,FC Kharkiv,Dynamo Kyiv,75%,1.33,54%,1.84,89%,1.12,2.23,31,No,Registro ESPN/SofaScore,,
-13:30,Ukraine: Premier League,Bukovyna,Chornomorets,75%,1.33,54%,1.84,89%,1.12,2.23,31,No,Registro ESPN/SofaScore,,
-13:30,Italy: Serie D - Girone H,USD Palmese,Gladiator,75%,1.33,53%,1.88,89%,1.13,2.31,32,No,Registro ESPN/SofaScore,,
-13:30,Italy: Serie D - Girone H,Melfi,Fidelis Andria,75%,1.33,53%,1.88,89%,1.13,2.31,32,No,Registro ESPN/SofaScore,,
-13:30,Italy: Serie D - Girone H,Ischia,Real Forio 2014,75%,1.33,53%,1.88,89%,1.13,2.31,32,No,Registro ESPN/SofaScore,,
-13:30,Italy: Serie D - Girone H,Ebolitana,Virtus Francavilla,75%,1.33,53%,1.88,89%,1.13,2.31,32,No,Registro ESPN/SofaScore,,
-14:00,Italy: Serie D - Girone H,Nocerina,Real Aversa,75%,1.33,53%,1.88,89%,1.13,2.31,32,No,Registro ESPN/SofaScore,,
-14:00,Italy: Serie D - Girone H,Nardò,Francavilla,75%,1.33,53%,1.88,89%,1.13,2.31,32,No,Registro ESPN/SofaScore,,
-14:30,Italy: Serie D - Girone H,Martina Franca,Gravina,75%,1.33,53%,1.88,89%,1.13,2.31,32,No,Registro ESPN/SofaScore,,
-14:30,Italy: Serie D - Girone H,Brindisi,Manfredonia,75%,1.33,53%,1.88,89%,1.13,2.31,32,No,Registro ESPN/SofaScore,,
-15:30,Italy: Serie D - Girone H,Bisceglie,Turris,75%,1.33,53%,1.88,89%,1.13,2.31,32,No,Registro ESPN/SofaScore,,
-15:00,Spain: Tercera División RFEF - Group 18,Torrijos,Villarrobledo,75%,1.34,52%,1.93,89%,1.13,2.42,19,No,Registro ESPN/SofaScore,,
-16:00,Spain: Tercera División RFEF - Group 18,Villarrubia,Villacañas,75%,1.34,52%,1.93,89%,1.13,2.42,19,No,Registro ESPN/SofaScore,,
-12:30,Albania: 1st Division,Sopoti Librazhd,Burreli,75%,1.34,53%,1.87,87%,1.15,2.29,21,No,Registro ESPN/SofaScore,,
-12:30,Albania: 1st Division,Pogradeci,FK Kukesi,75%,1.34,53%,1.87,87%,1.15,2.29,21,No,Registro ESPN/SofaScore,,
-12:30,Albania: 1st Division,Oriku,Besa Kavajë,75%,1.34,53%,1.87,87%,1.15,2.29,21,No,Registro ESPN/SofaScore,,
-12:30,Albania: 1st Division,Iliria Fushë-Krujë,Korabi Peshkopi,75%,1.34,53%,1.87,87%,1.15,2.29,21,No,Registro ESPN/SofaScore,,
-15:00,Albania: 1st Division,Flamurtari,Kastrioti Krujë,75%,1.34,53%,1.87,87%,1.15,2.29,21,No,Registro ESPN/SofaScore,,
-16:00,Spain: Segunda División RFEF - Group 2,Olot,Arnedo,75%,1.34,51%,1.97,88%,1.13,2.33,27,No,Registro ESPN/SofaScore,,
-16:30,Spain: Segunda División RFEF - Group 2,Reddis,Barbastro,75%,1.34,51%,1.97,88%,1.13,2.33,27,No,Registro ESPN/SofaScore,,
-11:00,Portugal: Campeonato de Portugal Prio - Group D,Aljustrelense,Lajense,75%,1.34,54%,1.86,89%,1.13,2.20,10,No,Registro ESPN/SofaScore (muestra baja),,
-15:00,Portugal: Campeonato de Portugal Prio - Group D,Sintrense,1º Dezembro,75%,1.34,54%,1.86,89%,1.13,2.20,10,No,Registro ESPN/SofaScore (muestra baja),,
-15:00,Portugal: Campeonato de Portugal Prio - Group D,Santa Clara B,FC Serpa,75%,1.34,54%,1.86,89%,1.13,2.20,10,No,Registro ESPN/SofaScore (muestra baja),,
-15:00,Portugal: Campeonato de Portugal Prio - Group D,Portel,Vitoria Setubal,75%,1.34,54%,1.86,89%,1.13,2.20,10,No,Registro ESPN/SofaScore (muestra baja),,
-15:00,Portugal: Campeonato de Portugal Prio - Group D,Imortal Albufeira,Amora,75%,1.34,54%,1.86,89%,1.13,2.20,10,No,Registro ESPN/SofaScore (muestra baja),,
-15:00,Portugal: Campeonato de Portugal Prio - Group D,Alcochetense,Real,75%,1.34,54%,1.86,89%,1.13,2.20,10,No,Registro ESPN/SofaScore (muestra baja),,
+15:30,Ivory-Coast: Ligue 1,ISCA,San-Pédro,76%,1.32,49%,2.05,89%,1.13,2.40,5,No,Registro ESPN/SofaScore (muestra baja),1 - 2,Acertado
+13:00,Malawi: Super League,Silver Strikers,CIVO United,76%,1.32,54%,1.87,89%,1.12,2.06,16,No,Registro ESPN/SofaScore,1 - 0,Acertado
+13:00,Malawi: Super League,Dedza Dynamos,MAFCO,76%,1.32,54%,1.87,89%,1.12,2.06,16,No,Registro ESPN/SofaScore,2 - 3,Fallado
+13:00,Malawi: Super League,Chitipa United,Red Lions,76%,1.32,54%,1.87,89%,1.12,2.06,16,No,Registro ESPN/SofaScore,,
+13:00,Sweden: Allsvenskan,Orgryte IS,Varbergs BoIS FC,76%,1.32,51%,1.96,89%,1.13,2.23,39,No,Registro ESPN/SofaScore,3 - 1,Fallado
+11:00,Ukraine: Premier League,FC Kharkiv,Dynamo Kyiv,75%,1.33,54%,1.85,89%,1.12,2.24,33,No,Registro ESPN/SofaScore,2 - 0,Acertado
+13:30,Ukraine: Premier League,Bukovyna,Chornomorets,75%,1.33,54%,1.85,89%,1.12,2.24,33,No,Registro ESPN/SofaScore,2 - 1,Acertado
+15:00,Albania: Superliga,Tirana,Partizani,75%,1.33,52%,1.92,88%,1.13,2.23,22,No,Registro ESPN/SofaScore,0 - 2,Acertado
+15:00,Albania: Superliga,Egnatia Rrogozhinë,Laci,75%,1.33,52%,1.92,88%,1.13,2.23,22,No,Registro ESPN/SofaScore,0 - 0,Acertado
+12:30,Turkey: 3. Lig - Group 2,Karsiyaka,Eskişehirspor,75%,1.33,51%,1.97,89%,1.13,2.31,13,No,Registro ESPN/SofaScore,0 - 1,Acertado
+13:30,Italy: Serie D - Girone H,USD Palmese,Gladiator,75%,1.33,54%,1.84,89%,1.13,2.24,41,No,Registro ESPN/SofaScore,1 - 0,Acertado
+13:30,Italy: Serie D - Girone H,Melfi,Fidelis Andria,75%,1.33,54%,1.84,89%,1.13,2.24,41,No,Registro ESPN/SofaScore,0 - 1,Acertado
+13:30,Italy: Serie D - Girone H,Ischia,Real Forio 2014,75%,1.33,54%,1.84,89%,1.13,2.24,41,No,Registro ESPN/SofaScore,1 - 1,Acertado
+13:30,Italy: Serie D - Girone H,Ebolitana,Virtus Francavilla,75%,1.33,54%,1.84,89%,1.13,2.24,41,No,Registro ESPN/SofaScore,1 - 1,Acertado
+14:00,Italy: Serie D - Girone H,Nocerina,Real Aversa,75%,1.33,54%,1.84,89%,1.13,2.24,41,No,Registro ESPN/SofaScore,3 - 1,Fallado
+14:00,Italy: Serie D - Girone H,Nardò,Francavilla,75%,1.33,54%,1.84,89%,1.13,2.24,41,No,Registro ESPN/SofaScore,1 - 1,Acertado
+14:30,Italy: Serie D - Girone H,Martina Franca,Gravina,75%,1.33,54%,1.84,89%,1.13,2.24,41,No,Registro ESPN/SofaScore,3 - 1,Fallado
+14:30,Italy: Serie D - Girone H,Brindisi,Manfredonia,75%,1.33,54%,1.84,89%,1.13,2.24,41,No,Registro ESPN/SofaScore,0 - 0,Acertado
+15:30,Italy: Serie D - Girone H,Bisceglie,Turris,75%,1.33,54%,1.84,89%,1.13,2.24,41,No,Registro ESPN/SofaScore,1 - 1,Acertado
+11:00,Kenya: FKF Premier League,Bandari,Kenya Police,75%,1.33,51%,1.94,89%,1.12,2.20,49,No,Registro ESPN/SofaScore,0 - 1,Acertado
+11:00,Kenya: FKF Premier League,3K,Mathare United,75%,1.33,51%,1.94,89%,1.12,2.20,49,No,Registro ESPN/SofaScore,0 - 0,Acertado
+12:00,Kenya: FKF Premier League,Tusker,Mombasa Elite,75%,1.33,51%,1.94,89%,1.12,2.20,49,No,Registro ESPN/SofaScore,2 - 0,Acertado
+12:00,Kenya: FKF Premier League,Homeboyz,Migori Youth,75%,1.33,51%,1.94,89%,1.12,2.20,49,No,Registro ESPN/SofaScore,1 - 1,Acertado
+12:00,Kenya: FKF Premier League,APS Bomet,Posta Rangers FC,75%,1.33,51%,1.94,89%,1.12,2.20,49,No,Registro ESPN/SofaScore,2 - 2,Fallado
+13:00,Kenya: FKF Premier League,Nairobi United,Ulinzi Stars,75%,1.33,51%,1.94,89%,1.12,2.20,49,No,Registro ESPN/SofaScore,2 - 2,Fallado
+13:00,Kenya: FKF Premier League,GOR Mahia,AFC Leopards,75%,1.33,51%,1.94,89%,1.12,2.20,49,No,Registro ESPN/SofaScore,1 - 0,Acertado
+09:00,Russia: First League,Enisey,Ural,75%,1.34,52%,1.92,89%,1.12,2.24,34,No,Registro ESPN/SofaScore,0 - 0,Acertado
+13:00,Russia: First League,Rotor Volgograd,Shinnik Yaroslavl,75%,1.34,52%,1.92,89%,1.12,2.24,34,No,Registro ESPN/SofaScore,0 - 0,Acertado
+11:00,Portugal: Liga 3,CF Os Belenenses,Louletano,75%,1.34,52%,1.91,89%,1.13,2.34,32,No,Registro ESPN/SofaScore,0 - 1,Acertado
+14:30,Portugal: Liga 3,Leça,Guimaraes B,75%,1.34,52%,1.91,89%,1.13,2.34,32,No,Registro ESPN/SofaScore,1 - 1,Acertado
+15:00,Portugal: Liga 3,SC Covilha,Vitória de Sernache,75%,1.34,52%,1.91,89%,1.13,2.34,32,No,Registro ESPN/SofaScore,1 - 0,Acertado
+17:30,Portugal: Liga 3,Oliveirense,União Santarém,75%,1.34,52%,1.91,89%,1.13,2.34,32,No,Registro ESPN/SofaScore,,
+20:00,Portugal: Liga 3,Mafra,Atlético CP,75%,1.34,52%,1.91,89%,1.13,2.34,32,No,Registro ESPN/SofaScore,,
+13:30,South-Africa: Premier Soccer League,TS Galaxy,Richards Bay,75%,1.34,52%,1.92,89%,1.13,2.25,20,No,Registro ESPN/SofaScore,1 - 1,Acertado
+13:30,South-Africa: Premier Soccer League,Siwelele,Durban City,75%,1.34,52%,1.92,89%,1.13,2.25,20,No,Registro ESPN/SofaScore,,
 23:30,Argentina: Torneo Federal A,Olimpo Bahia Blanca,Cipolletti,75%,1.34,51%,1.97,89%,1.12,2.20,10,No,Registro ESPN/SofaScore (muestra baja),,
-13:30,South-Africa: Premier Soccer League,TS Galaxy,Richards Bay,75%,1.34,52%,1.93,89%,1.13,2.26,19,No,Registro ESPN/SofaScore,,
-13:30,South-Africa: Premier Soccer League,Siwelele,Durban City,75%,1.34,52%,1.93,89%,1.13,2.26,19,No,Registro ESPN/SofaScore,,
-12:30,Turkey: 3. Lig - Group 2,Karsiyaka,Eskişehirspor,75%,1.34,49%,2.02,89%,1.13,2.42,12,No,Registro ESPN/SofaScore,,
-13:00,Greece: Gamma Ethniki - Group 10,Rethymniakos,Giouchtas,74%,1.34,50%,1.99,89%,1.12,2.33,6,No,Registro ESPN/SofaScore (muestra baja),,
-13:00,Greece: Gamma Ethniki - Group 10,Panakrotiriakos,Platanias,74%,1.34,50%,1.99,89%,1.12,2.33,6,No,Registro ESPN/SofaScore (muestra baja),,
-13:00,Greece: Gamma Ethniki - Group 10,Ergotelis,Atsalenios,74%,1.34,50%,1.99,89%,1.12,2.33,6,No,Registro ESPN/SofaScore (muestra baja),,
-13:00,Greece: Gamma Ethniki - Group 10,AE Neapolis,Episkopi,74%,1.34,50%,1.99,89%,1.12,2.33,6,No,Registro ESPN/SofaScore (muestra baja),,
-11:00,Spain: Tercera División RFEF - Group 1,Villalbés,Lalin,74%,1.34,47%,2.14,88%,1.13,2.60,15,No,Registro ESPN/SofaScore,,
-11:00,Spain: Tercera División RFEF - Group 1,Coruña,Sarriana,74%,1.34,47%,2.14,88%,1.13,2.60,15,No,Registro ESPN/SofaScore,,
-11:00,Spain: Tercera División RFEF - Group 1,Atlético Arteixo,Silva,74%,1.34,47%,2.14,88%,1.13,2.60,15,No,Registro ESPN/SofaScore,,
-15:30,Spain: Tercera División RFEF - Group 1,Alondras,Arenteiro,74%,1.34,47%,2.14,88%,1.13,2.60,15,No,Registro ESPN/SofaScore,,
-16:00,Spain: Tercera División RFEF - Group 1,Estradense,Portonovo SD,74%,1.34,47%,2.14,88%,1.13,2.60,15,No,Registro ESPN/SofaScore,,
-15:00,Albania: Superliga,Tirana,Partizani,74%,1.34,51%,1.97,88%,1.14,2.35,20,No,Registro ESPN/SofaScore,,
-15:00,Albania: Superliga,Egnatia Rrogozhinë,Laci,74%,1.34,51%,1.97,88%,1.14,2.35,20,No,Registro ESPN/SofaScore,,
-13:00,CAF Confederation Cup,Black Bulls Maputo,USM Alger,74%,1.34,51%,1.94,89%,1.12,2.22,9,No,Registro ESPN/SofaScore (muestra baja),,
-16:00,CAF Confederation Cup,Réal Bamako,CS Sfaxien,74%,1.34,51%,1.94,89%,1.12,2.22,9,No,Registro ESPN/SofaScore (muestra baja),,
-16:00,CAF Confederation Cup,ASC Kara,Al Ahly,74%,1.34,51%,1.94,89%,1.12,2.22,9,No,Registro ESPN/SofaScore (muestra baja),,
-12:30,Romania: Liga I,Uta Arad,FC Voluntari,74%,1.35,53%,1.89,87%,1.15,2.32,28,No,Registro ESPN/SofaScore,,
-15:00,Romania: Liga I,FC Botosani,Universitatea Cluj,74%,1.35,53%,1.89,87%,1.15,2.32,28,No,Registro ESPN/SofaScore,,
-18:00,Romania: Liga I,Petrolul Ploiesti,Universitatea Craiova,74%,1.35,53%,1.89,87%,1.15,2.32,28,No,Registro ESPN/SofaScore,,
-11:30,India: Indian Super League,Kerala Blasters,Churchill Brothers,74%,1.35,49%,2.04,88%,1.13,2.58,19,No,Registro ESPN/SofaScore,,
-14:00,India: Indian Super League,NorthEast United,Chennaiyin,74%,1.35,49%,2.04,88%,1.13,2.58,19,No,Registro ESPN/SofaScore,,
-10:30,Chinese-Taipei: Taiwan Football Premier League,Tainan City,AC Taipei,74%,1.35,43%,2.33,88%,1.13,2.83,6,No,Registro ESPN/SofaScore (muestra baja),,
-11:00,Chinese-Taipei: Taiwan Football Premier League,Kaohsiung,Taichung Futuro,74%,1.35,43%,2.33,88%,1.13,2.83,6,No,Registro ESPN/SofaScore (muestra baja),,
-09:00,Russia: First League,Enisey,Ural,74%,1.35,51%,1.97,89%,1.13,2.38,32,No,Registro ESPN/SofaScore,,
-13:00,Russia: First League,Rotor Volgograd,Shinnik Yaroslavl,74%,1.35,51%,1.97,89%,1.13,2.38,32,No,Registro ESPN/SofaScore,,
-13:30,Italy: Serie D - Girone E,Ternana,Sasso Marconi Zola,74%,1.35,53%,1.90,89%,1.13,2.29,34,No,Registro ESPN/SofaScore,,
-13:30,Italy: Serie D - Girone E,Tau Altopascio,Mezzolara,74%,1.35,53%,1.90,89%,1.13,2.29,34,No,Registro ESPN/SofaScore,,
-13:30,Italy: Serie D - Girone E,Seravezza,Scandicci,74%,1.35,53%,1.90,89%,1.13,2.29,34,No,Registro ESPN/SofaScore,,
-13:30,Italy: Serie D - Girone E,Robur Siena,Terranuova Traiana,74%,1.35,53%,1.90,89%,1.13,2.29,34,No,Registro ESPN/SofaScore,,
-13:30,Italy: Serie D - Girone E,Progresso,Flaminia,74%,1.35,53%,1.90,89%,1.13,2.29,34,No,Registro ESPN/SofaScore,,
-13:30,Italy: Serie D - Girone E,Montevarchi Calcio,Gavorrano,74%,1.35,53%,1.90,89%,1.13,2.29,34,No,Registro ESPN/SofaScore,,
-13:30,Italy: Serie D - Girone E,Lucchese,Prato,74%,1.35,53%,1.90,89%,1.13,2.29,34,No,Registro ESPN/SofaScore,,
-13:30,Italy: Serie D - Girone E,Grassina,Ghivizzano Borgo Mozzano,74%,1.35,53%,1.90,89%,1.13,2.29,34,No,Registro ESPN/SofaScore,,
-11:00,Portugal: Liga 3,CF Os Belenenses,Louletano,74%,1.35,51%,1.96,89%,1.13,2.45,29,No,Registro ESPN/SofaScore,,
-14:30,Portugal: Liga 3,Leça,Guimaraes B,74%,1.35,51%,1.96,89%,1.13,2.45,29,No,Registro ESPN/SofaScore,,
-15:00,Portugal: Liga 3,SC Covilha,Vitória de Sernache,74%,1.35,51%,1.96,89%,1.13,2.45,29,No,Registro ESPN/SofaScore,,
-17:30,Portugal: Liga 3,Oliveirense,União Santarém,74%,1.35,51%,1.96,89%,1.13,2.45,29,No,Registro ESPN/SofaScore,,
-20:00,Portugal: Liga 3,Mafra,Atlético CP,74%,1.35,51%,1.96,89%,1.13,2.45,29,No,Registro ESPN/SofaScore,,
-15:00,Nigeria: NPFL,Ranchers Bees,Warri Wolves,74%,1.35,53%,1.89,89%,1.13,2.35,31,No,Registro ESPN/SofaScore,,
-15:00,Nigeria: NPFL,Ikorodu City,Katsina United,74%,1.35,53%,1.89,89%,1.13,2.35,31,No,Registro ESPN/SofaScore,,
-15:00,Nigeria: NPFL,Bendel Insurance,Enyimba,74%,1.35,53%,1.89,89%,1.13,2.35,31,No,Registro ESPN/SofaScore,,
-13:00,Montenegro: First League,Mornar,Dečić,74%,1.36,54%,1.85,87%,1.15,2.25,20,No,Registro ESPN/SofaScore,,
-15:30,Burkina-Faso: Ligue 1,Douanes,USFA,74%,1.36,54%,1.87,88%,1.13,2.20,15,No,Registro ESPN/SofaScore,,
-10:30,Spain: Tercera División RFEF - Group 7,RC Alcobendas,Fuenlabrada,74%,1.36,50%,1.99,89%,1.13,2.41,22,No,Registro ESPN/SofaScore,,
-11:00,Vietnam: V.League 1,Song Lam Nghe An,Thanh Hóa,74%,1.36,47%,2.12,88%,1.13,2.56,25,No,Registro ESPN/SofaScore,,
-11:00,Vietnam: V.League 1,Phu Dong,Công An Nhân Dân,74%,1.36,47%,2.12,88%,1.13,2.56,25,No,Registro ESPN/SofaScore,,
-12:15,Vietnam: V.League 1,Ha Noi,Hai Phong,74%,1.36,47%,2.12,88%,1.13,2.56,25,No,Registro ESPN/SofaScore,,
+11:00,Vietnam: V.League 1,Song Lam Nghe An,Thanh Hóa,75%,1.34,49%,2.03,89%,1.13,2.39,28,No,Registro ESPN/SofaScore,0 - 0,Acertado
+11:00,Vietnam: V.League 1,Phu Dong,Công An Nhân Dân,75%,1.34,49%,2.03,89%,1.13,2.39,28,No,Registro ESPN/SofaScore,0 - 1,Acertado
+12:15,Vietnam: V.League 1,Ha Noi,Hai Phong,75%,1.34,49%,2.03,89%,1.13,2.39,28,No,Registro ESPN/SofaScore,2 - 0,Acertado
+13:00,Greece: Gamma Ethniki - Group 3,Eordaikos,Makedonikos Siatista,74%,1.34,54%,1.85,88%,1.13,2.33,6,No,Registro ESPN/SofaScore (muestra baja),0 - 0,Acertado
+15:00,Nigeria: NPFL,Ranchers Bees,Warri Wolves,74%,1.34,52%,1.92,89%,1.13,2.35,34,No,Registro ESPN/SofaScore,2 - 1,Acertado
+15:00,Nigeria: NPFL,Ikorodu City,Katsina United,74%,1.34,52%,1.92,89%,1.13,2.35,34,No,Registro ESPN/SofaScore,2 - 1,Acertado
+15:00,Nigeria: NPFL,Bendel Insurance,Enyimba,74%,1.34,52%,1.92,89%,1.13,2.35,34,No,Registro ESPN/SofaScore,1 - 0,Acertado
+15:30,Burkina-Faso: Ligue 1,Douanes,USFA,74%,1.35,54%,1.84,88%,1.13,2.12,16,No,Registro ESPN/SofaScore,1 - 0,Acertado
+10:30,Spain: Tercera División RFEF - Group 7,RC Alcobendas,Fuenlabrada,74%,1.35,51%,1.95,89%,1.12,2.30,23,No,Registro ESPN/SofaScore,0 - 0,Acertado
+13:00,Montenegro: First League,Mornar,Dečić,74%,1.35,55%,1.83,87%,1.15,2.24,21,No,Registro ESPN/SofaScore,1 - 1,Acertado
+15:00,Spain: Tercera División RFEF - Group 18,Torrijos,Villarrobledo,74%,1.35,51%,1.95,89%,1.13,2.48,21,No,Registro ESPN/SofaScore,3 - 1,Fallado
+16:00,Spain: Tercera División RFEF - Group 18,Villarrubia,Villacañas,74%,1.35,51%,1.95,89%,1.13,2.48,21,No,Registro ESPN/SofaScore,1 - 1,Acertado
+13:30,Italy: Serie D - Girone A,Millesimo,Bra,74%,1.35,52%,1.91,88%,1.13,2.32,47,No,Registro ESPN/SofaScore,2 - 2,Fallado
+13:30,Italy: Serie D - Girone A,Lascaris,Ligorna,74%,1.35,52%,1.91,88%,1.13,2.32,47,No,Registro ESPN/SofaScore,0 - 1,Acertado
+13:30,Italy: Serie D - Girone A,Biellese,Derthona,74%,1.35,52%,1.91,88%,1.13,2.32,47,No,Registro ESPN/SofaScore,3 - 0,Acertado
+13:30,Italy: Serie D - Girone A,Asti,Saluzzo,74%,1.35,52%,1.91,88%,1.13,2.32,47,No,Registro ESPN/SofaScore,0 - 2,Acertado
+13:30,Italy: Serie D - Girone A,Alessandria,Chisola,74%,1.35,52%,1.91,88%,1.13,2.32,47,No,Registro ESPN/SofaScore,1 - 2,Acertado
+14:00,Italy: Serie D - Girone A,Valenzana,Sestri Levante,74%,1.35,52%,1.91,88%,1.13,2.32,47,No,Registro ESPN/SofaScore,,
+14:00,Italy: Serie D - Girone A,Imperia,Gozzano,74%,1.35,52%,1.91,88%,1.13,2.32,47,No,Registro ESPN/SofaScore,0 - 0,Acertado
+14:00,Italy: Serie D - Girone A,Borgosesia,Sanremese,74%,1.35,52%,1.91,88%,1.13,2.32,47,No,Registro ESPN/SofaScore,0 - 0,Acertado
+13:30,Italy: Serie D - Girone E,Ternana,Sasso Marconi Zola,74%,1.36,52%,1.91,88%,1.13,2.33,42,No,Registro ESPN/SofaScore,2 - 3,Fallado
+13:30,Italy: Serie D - Girone E,Tau Altopascio,Mezzolara,74%,1.36,52%,1.91,88%,1.13,2.33,42,No,Registro ESPN/SofaScore,1 - 1,Acertado
+13:30,Italy: Serie D - Girone E,Seravezza,Scandicci,74%,1.36,52%,1.91,88%,1.13,2.33,42,No,Registro ESPN/SofaScore,2 - 1,Acertado
+13:30,Italy: Serie D - Girone E,Robur Siena,Terranuova Traiana,74%,1.36,52%,1.91,88%,1.13,2.33,42,No,Registro ESPN/SofaScore,1 - 0,Acertado
+13:30,Italy: Serie D - Girone E,Progresso,Flaminia,74%,1.36,52%,1.91,88%,1.13,2.33,42,No,Registro ESPN/SofaScore,0 - 0,Acertado
+13:30,Italy: Serie D - Girone E,Montevarchi Calcio,Gavorrano,74%,1.36,52%,1.91,88%,1.13,2.33,42,No,Registro ESPN/SofaScore,1 - 1,Acertado
+13:30,Italy: Serie D - Girone E,Lucchese,Prato,74%,1.36,52%,1.91,88%,1.13,2.33,42,No,Registro ESPN/SofaScore,2 - 3,Fallado
+13:30,Italy: Serie D - Girone E,Grassina,Ghivizzano Borgo Mozzano,74%,1.36,52%,1.91,88%,1.13,2.33,42,No,Registro ESPN/SofaScore,1 - 1,Acertado
+12:30,Romania: Liga I,Uta Arad,FC Voluntari,74%,1.36,52%,1.91,86%,1.17,2.37,30,No,Registro ESPN/SofaScore,1 - 0,Acertado
+15:00,Romania: Liga I,FC Botosani,Universitatea Cluj,74%,1.36,52%,1.91,86%,1.17,2.37,30,No,Registro ESPN/SofaScore,1 - 4,Fallado
+18:00,Romania: Liga I,Petrolul Ploiesti,Universitatea Craiova,74%,1.36,52%,1.91,86%,1.17,2.37,30,No,Registro ESPN/SofaScore,,
 05:00,Japan: J2 League,Yokohama FC,Vanraure Hachinohe,74%,1.36,47%,2.12,89%,1.13,2.50,28,No,Registro ESPN/SofaScore,,
 05:00,Japan: J2 League,Ventforet Kofu,Sagan Tosu,74%,1.36,47%,2.12,89%,1.13,2.50,28,No,Registro ESPN/SofaScore,,
 05:00,Japan: J2 League,Tokushima Vortis,Jubilo Iwata,74%,1.36,47%,2.12,89%,1.13,2.50,28,No,Registro ESPN/SofaScore,,
 05:00,Japan: J2 League,Tochigi City,Tegevajaro Miyazaki,74%,1.36,47%,2.12,89%,1.13,2.50,28,No,Registro ESPN/SofaScore,,
 05:00,Japan: J2 League,Consadole Sapporo,Albirex Niigata,74%,1.36,47%,2.12,89%,1.13,2.50,28,No,Registro ESPN/SofaScore,,
 06:00,Japan: J2 League,Imabari,Oita Trinita,74%,1.36,47%,2.12,89%,1.13,2.50,28,No,Registro ESPN/SofaScore,,
+10:30,Spain: Segunda División RFEF - Group 3,Ucam Murcia,Poblense,74%,1.36,53%,1.88,88%,1.14,2.26,23,No,Registro ESPN/SofaScore,1 - 1,Acertado
+11:00,Spain: Segunda División RFEF - Group 3,Peña Deportiva,La Nucía,74%,1.36,53%,1.88,88%,1.14,2.26,23,No,Registro ESPN/SofaScore,,
+16:00,Spain: Segunda División RFEF - Group 3,Orihuela,Alcoyano,74%,1.36,53%,1.88,88%,1.14,2.26,23,No,Registro ESPN/SofaScore,0 - 0,Acertado
+17:00,Spain: Segunda División RFEF - Group 3,Lorca Deportiva,Deportiva Minera,74%,1.36,53%,1.88,88%,1.14,2.26,23,No,Registro ESPN/SofaScore,1 - 0,Acertado
+12:00,Indonesia: Liga 2,Persela Lamongan,Tornado Pekanbaru,73%,1.36,48%,2.09,89%,1.13,2.45,31,No,Registro ESPN/SofaScore,,
+12:00,Indonesia: Liga 2,PSGC Ciamis,PSPS,73%,1.36,48%,2.09,89%,1.13,2.45,31,No,Registro ESPN/SofaScore,1 - 0,Acertado
+13:30,Indonesia: Liga 2,Persiraja Banda Aceh,PSIS Semarang,73%,1.36,48%,2.09,89%,1.13,2.45,31,No,Registro ESPN/SofaScore,0 - 0,Acertado
+12:30,Albania: 1st Division,Sopoti Librazhd,Burreli,73%,1.36,53%,1.90,86%,1.16,2.42,26,No,Registro ESPN/SofaScore,1 - 1,Acertado
+12:30,Albania: 1st Division,Pogradeci,FK Kukesi,73%,1.36,53%,1.90,86%,1.16,2.42,26,No,Registro ESPN/SofaScore,4 - 2,Fallado
+12:30,Albania: 1st Division,Oriku,Besa Kavajë,73%,1.36,53%,1.90,86%,1.16,2.42,26,No,Registro ESPN/SofaScore,1 - 0,Acertado
+12:30,Albania: 1st Division,Iliria Fushë-Krujë,Korabi Peshkopi,73%,1.36,53%,1.90,86%,1.16,2.42,26,No,Registro ESPN/SofaScore,2 - 0,Acertado
+15:00,Albania: 1st Division,Flamurtari,Kastrioti Krujë,73%,1.36,53%,1.90,86%,1.16,2.42,26,No,Registro ESPN/SofaScore,4 - 0,Fallado
 20:00,Argentina: Primera B Metropolitana,Arsenal Sarandi,Deportivo Armenio,73%,1.36,51%,1.96,87%,1.15,2.41,17,No,Registro ESPN/SofaScore,,
-10:30,Turkey: 1. Lig,Kayserispor,Bodrum FK,73%,1.36,49%,2.05,88%,1.13,2.54,37,No,Registro ESPN/SofaScore,,
-10:30,Turkey: 1. Lig,Batman Petrolspor,Keçiörengücü,73%,1.36,49%,2.05,88%,1.13,2.54,37,No,Registro ESPN/SofaScore,,
-13:00,Turkey: 1. Lig,Muğlaspor,Antalyaspor,73%,1.36,49%,2.05,88%,1.13,2.54,37,No,Registro ESPN/SofaScore,,
-16:00,Turkey: 1. Lig,Bursaspor,Boluspor,73%,1.36,49%,2.05,88%,1.13,2.54,37,No,Registro ESPN/SofaScore,,
-15:30,Spain: Tercera División RFEF - Group 11,Porreres,Binissalem,73%,1.36,54%,1.87,86%,1.16,2.43,21,No,Registro ESPN/SofaScore,,
+15:30,Spain: Tercera División RFEF - Group 11,Porreres,Binissalem,73%,1.36,53%,1.89,87%,1.16,2.45,22,No,Registro ESPN/SofaScore,2 - 1,Acertado
+10:00,Vietnam: V.League 2,Ho Chi Minh,Dong Thap,73%,1.36,50%,2.01,89%,1.13,2.35,20,No,Registro ESPN/SofaScore,1 - 3,Fallado
+11:00,Vietnam: V.League 2,Than Quang Ninh,Binh Dinh,73%,1.36,50%,2.01,89%,1.13,2.35,20,No,Registro ESPN/SofaScore,3 - 1,Fallado
+11:00,Vietnam: V.League 2,Binh Duong,Sanna Khanh Hoa,73%,1.36,50%,2.01,89%,1.13,2.35,20,No,Registro ESPN/SofaScore,2 - 1,Acertado
 19:45,Italy: Serie A,AC Milan,Parma,73%,1.36,50%,2.00,88%,1.13,2.36,2030,Sí,Histórico 5 años,,
+14:20,Kuwait: Premier League,Al Jahra,Al Tadhamon,73%,1.37,48%,2.09,88%,1.13,2.60,15,No,Registro ESPN/SofaScore,1 - 1,Acertado
+16:35,Kuwait: Premier League,Al Fahaheel,Al Salmiyah,73%,1.37,48%,2.09,88%,1.13,2.60,15,No,Registro ESPN/SofaScore,1 - 1,Acertado
 20:30,Portugal: Primeira Liga,Famalicao,Academico Viseu,73%,1.37,50%,2.00,88%,1.13,2.32,1637,Sí,Histórico 5 años,,
-13:30,Italy: Serie D - Girone A,Millesimo,Bra,73%,1.37,52%,1.92,88%,1.14,2.40,40,No,Registro ESPN/SofaScore,,
-13:30,Italy: Serie D - Girone A,Lascaris,Ligorna,73%,1.37,52%,1.92,88%,1.14,2.40,40,No,Registro ESPN/SofaScore,,
-13:30,Italy: Serie D - Girone A,Biellese,Derthona,73%,1.37,52%,1.92,88%,1.14,2.40,40,No,Registro ESPN/SofaScore,,
-13:30,Italy: Serie D - Girone A,Asti,Saluzzo,73%,1.37,52%,1.92,88%,1.14,2.40,40,No,Registro ESPN/SofaScore,,
-13:30,Italy: Serie D - Girone A,Alessandria,Chisola,73%,1.37,52%,1.92,88%,1.14,2.40,40,No,Registro ESPN/SofaScore,,
-14:00,Italy: Serie D - Girone A,Valenzana,Sestri Levante,73%,1.37,52%,1.92,88%,1.14,2.40,40,No,Registro ESPN/SofaScore,,
-14:00,Italy: Serie D - Girone A,Imperia,Gozzano,73%,1.37,52%,1.92,88%,1.14,2.40,40,No,Registro ESPN/SofaScore,,
-14:00,Italy: Serie D - Girone A,Borgosesia,Sanremese,73%,1.37,52%,1.92,88%,1.14,2.40,40,No,Registro ESPN/SofaScore,,
+10:30,Greece: Super League 2,Niki Volos,Marko,73%,1.37,49%,2.06,85%,1.18,2.69,26,No,Registro ESPN/SofaScore,1 - 1,Acertado
+12:45,Greece: Super League 2,Larisa,Panionios,73%,1.37,49%,2.06,85%,1.18,2.69,26,No,Registro ESPN/SofaScore,1 - 1,Acertado
+12:00,Armenia: Premier League,Ararat,FC Noah,73%,1.37,49%,2.06,89%,1.13,2.45,29,No,Registro ESPN/SofaScore,0 - 2,Acertado
+14:00,Armenia: Premier League,Shirak,Van,73%,1.37,49%,2.06,89%,1.13,2.45,29,No,Registro ESPN/SofaScore,0 - 0,Acertado
+11:00,Spain: Primera División RFEF - Group 1,UD Ourense,CD Coria,73%,1.37,49%,2.03,88%,1.13,2.59,37,No,Registro ESPN/SofaScore,1 - 1,Acertado
+11:00,Spain: Primera División RFEF - Group 1,Arenas Getxo,Lugo,73%,1.37,49%,2.03,88%,1.13,2.59,37,No,Registro ESPN/SofaScore,1 - 1,Acertado
+15:00,Spain: Primera División RFEF - Group 1,Ponferradina,UD Logroñés,73%,1.37,49%,2.03,88%,1.13,2.59,37,No,Registro ESPN/SofaScore,1 - 1,Acertado
+17:15,Spain: Primera División RFEF - Group 1,Cacereño,Real Unión,73%,1.37,49%,2.03,88%,1.13,2.59,37,No,Registro ESPN/SofaScore,0 - 2,Acertado
+19:30,Spain: Primera División RFEF - Group 1,Pontevedra,Unionistas de Salamanca,73%,1.37,49%,2.03,88%,1.13,2.59,37,No,Registro ESPN/SofaScore,,
+16:00,Spain: Segunda División RFEF - Group 2,Olot,Arnedo,73%,1.37,49%,2.03,88%,1.14,2.48,29,No,Registro ESPN/SofaScore,3 - 2,Fallado
+16:30,Spain: Segunda División RFEF - Group 2,Reddis,Barbastro,73%,1.37,49%,2.03,88%,1.14,2.48,29,No,Registro ESPN/SofaScore,2 - 2,Fallado
+09:30,Uzbekistan: Super League,Surkhon,Kokand-1912,73%,1.37,48%,2.07,89%,1.12,2.44,32,No,Registro ESPN/SofaScore,0 - 2,Acertado
+12:00,Uzbekistan: Super League,Xorazm,Bunyodkor,73%,1.37,48%,2.07,89%,1.12,2.44,32,No,Registro ESPN/SofaScore,2 - 1,Acertado
 20:30,Colombia: Primera A,Once Caldas,Santa Fe,73%,1.37,50%,1.99,88%,1.13,2.49,37,No,Registro ESPN/SofaScore,,
 23:30,Colombia: Primera A,Independiente Medellin,Atletico Nacional,73%,1.37,50%,1.99,88%,1.13,2.49,37,No,Registro ESPN/SofaScore,,
-13:00,Iran: Persian Gulf Pro League,Fajr Sepasi,Esteghlal Khuzestan,73%,1.37,50%,2.00,89%,1.13,2.46,24,No,Registro ESPN/SofaScore,,
-10:45,Spain: Tercera División RFEF - Group 5,Grama,San Juan Atletico de Montcada,73%,1.37,53%,1.89,88%,1.14,2.29,17,No,Registro ESPN/SofaScore,,
-11:00,Spain: Tercera División RFEF - Group 5,San Cristóbal,Atlètic Lleida,73%,1.37,53%,1.89,88%,1.14,2.29,17,No,Registro ESPN/SofaScore,,
-11:00,Spain: Tercera División RFEF - Group 5,Montañesa,L'Hospitalet,73%,1.37,53%,1.89,88%,1.14,2.29,17,No,Registro ESPN/SofaScore,,
-11:00,Spain: Tercera División RFEF - Group 5,Martinenc,Mollerussa,73%,1.37,53%,1.89,88%,1.14,2.29,17,No,Registro ESPN/SofaScore,,
-11:30,Russia: Premier League,Fakel,FC Rostov,73%,1.37,47%,2.14,88%,1.13,2.70,33,No,Registro ESPN/SofaScore,,
-14:00,Russia: Premier League,Spartak Moscow,Dynamo,73%,1.37,47%,2.14,88%,1.13,2.70,33,No,Registro ESPN/SofaScore,,
-16:30,Russia: Premier League,FC Krasnodar,Rubin,73%,1.37,47%,2.14,88%,1.13,2.70,33,No,Registro ESPN/SofaScore,,
-17:30,Spain: Segunda División,AD Ceuta FC,Albacete,73%,1.38,50%,2.02,88%,1.13,2.57,2483,Sí,Histórico 5 años,,
-09:30,Uzbekistan: Super League,Surkhon,Kokand-1912,73%,1.38,48%,2.07,89%,1.12,2.43,30,No,Registro ESPN/SofaScore,,
-12:00,Uzbekistan: Super League,Xorazm,Bunyodkor,73%,1.38,48%,2.07,89%,1.12,2.43,30,No,Registro ESPN/SofaScore,,
-12:00,Indonesia: Liga 2,Persela Lamongan,Tornado Pekanbaru,73%,1.38,46%,2.16,89%,1.13,2.59,29,No,Registro ESPN/SofaScore,,
-12:00,Indonesia: Liga 2,PSGC Ciamis,PSPS,73%,1.38,46%,2.16,89%,1.13,2.59,29,No,Registro ESPN/SofaScore,,
-13:30,Indonesia: Liga 2,Persiraja Banda Aceh,PSIS Semarang,73%,1.38,46%,2.16,89%,1.13,2.59,29,No,Registro ESPN/SofaScore,,
-10:30,Greece: Super League 2,Niki Volos,Marko,73%,1.38,48%,2.10,84%,1.20,2.75,24,No,Registro ESPN/SofaScore,,
-12:45,Greece: Super League 2,Larisa,Panionios,73%,1.38,48%,2.10,84%,1.20,2.75,24,No,Registro ESPN/SofaScore,,
-14:00,Italy: Serie B,Cremonese,Catanzaro,73%,1.38,49%,2.03,88%,1.13,2.56,2040,Sí,Histórico 5 años,,
+13:00,Greece: Gamma Ethniki - Group 2,Mpam,Panedessaikos,73%,1.38,51%,1.98,88%,1.13,2.43,7,No,Registro ESPN/SofaScore (muestra baja),4 - 1,Fallado
+13:00,Greece: Gamma Ethniki - Group 2,Iraklis Therm.,Agiou Nikolaou,73%,1.38,51%,1.98,88%,1.13,2.43,7,No,Registro ESPN/SofaScore (muestra baja),1 - 1,Acertado
+13:00,Greece: Gamma Ethniki - Group 2,Akrites Sykeon,Makedonikos Neapolis,73%,1.38,51%,1.98,88%,1.13,2.43,7,No,Registro ESPN/SofaScore (muestra baja),1 - 3,Fallado
+17:30,Spain: Segunda División,AD Ceuta FC,Albacete,73%,1.38,50%,2.02,88%,1.13,2.57,2483,Sí,Histórico 5 años,0 - 0,Acertado
+13:30,Belgium: Second Amateur Division - ACFF,Stockay-Warfusée,Ganshoren,73%,1.38,51%,1.94,88%,1.13,2.45,11,No,Registro ESPN/SofaScore (muestra baja),2 - 1,Acertado
+14:00,Belgium: Second Amateur Division - ACFF,Crossing Schaerbeek,RUS Binche,73%,1.38,51%,1.94,88%,1.13,2.45,11,No,Registro ESPN/SofaScore (muestra baja),4 - 2,Fallado
+13:00,Denmark: 1. Division,Vejle,Hobro,73%,1.38,51%,1.95,88%,1.13,2.48,23,No,Registro ESPN/SofaScore,1 - 0,Acertado
+14:00,Denmark: 1. Division,FC Fredericia,Hvidovre,73%,1.38,51%,1.95,88%,1.13,2.48,23,No,Registro ESPN/SofaScore,1 - 1,Acertado
+12:00,Turkey: 3. Lig - Group 1,Küçükçekmece Sinopspor,Silivrispor,73%,1.38,53%,1.88,88%,1.13,2.31,13,No,Registro ESPN/SofaScore,1 - 0,Acertado
+14:00,Italy: Serie B,Cremonese,Catanzaro,73%,1.38,49%,2.03,88%,1.13,2.56,2040,Sí,Histórico 5 años,1 - 1,Acertado
 04:00,Japan: J1 League,JEF United Chiba,Kashima,72%,1.38,49%,2.04,89%,1.13,2.44,48,No,Registro ESPN/SofaScore,,
 05:00,Japan: J1 League,Urawa,Nagoya Grampus,72%,1.38,49%,2.04,89%,1.13,2.44,48,No,Registro ESPN/SofaScore,0 - 0,Acertado
 06:00,Japan: J1 League,Gamba Osaka,Yokohama F. Marinos,72%,1.38,49%,2.04,89%,1.13,2.44,48,No,Registro ESPN/SofaScore,0 - 0,Acertado
 07:00,Japan: J1 League,Machida Zelvia,Fagiano Okayama,72%,1.38,49%,2.04,89%,1.13,2.44,48,No,Registro ESPN/SofaScore,1 - 1,Acertado
 07:00,Japan: J1 League,Kashiwa Reysol,Avispa Fukuoka,72%,1.38,49%,2.04,89%,1.13,2.44,48,No,Registro ESPN/SofaScore,1 - 0,Acertado
-11:30,Italy: Serie A,Genoa,Torino,72%,1.38,49%,2.05,88%,1.13,2.50,2030,Sí,Histórico 5 años,,
-14:30,Slovakia: Super Liga,Dunajska Streda,Skalica,72%,1.38,49%,2.03,86%,1.17,2.62,29,No,Registro ESPN/SofaScore,,
-17:00,Slovakia: Super Liga,FK Košice,Podbrezová,72%,1.38,49%,2.03,86%,1.17,2.62,29,No,Registro ESPN/SofaScore,,
-12:00,Armenia: Premier League,Ararat,FC Noah,72%,1.38,47%,2.11,88%,1.13,2.56,27,No,Registro ESPN/SofaScore,,
-14:00,Armenia: Premier League,Shirak,Van,72%,1.38,47%,2.11,88%,1.13,2.56,27,No,Registro ESPN/SofaScore,,
-14:20,Kuwait: Premier League,Al Jahra,Al Tadhamon,72%,1.38,46%,2.17,88%,1.13,2.69,13,No,Registro ESPN/SofaScore,,
-16:35,Kuwait: Premier League,Al Fahaheel,Al Salmiyah,72%,1.38,46%,2.17,88%,1.13,2.69,13,No,Registro ESPN/SofaScore,,
-13:30,Italy: Serie D - Girone D,Solbiatese,Arconatese,72%,1.38,51%,1.98,86%,1.16,2.53,34,No,Registro ESPN/SofaScore,,
-13:30,Italy: Serie D - Girone D,Pro Sesto,Pro Patria,72%,1.38,51%,1.98,86%,1.16,2.53,34,No,Registro ESPN/SofaScore,,
-13:30,Italy: Serie D - Girone D,Pontedera,Correggese,72%,1.38,51%,1.98,86%,1.16,2.53,34,No,Registro ESPN/SofaScore,,
-13:30,Italy: Serie D - Girone D,Lentigione,USD Casatese,72%,1.38,51%,1.98,86%,1.16,2.53,34,No,Registro ESPN/SofaScore,,
-13:30,Italy: Serie D - Girone D,Crema,Sant'Angelo,72%,1.38,51%,1.98,86%,1.16,2.53,34,No,Registro ESPN/SofaScore,,
-13:30,Italy: Serie D - Girone D,Città di Varese,Pistoiese,72%,1.38,51%,1.98,86%,1.16,2.53,34,No,Registro ESPN/SofaScore,,
-13:30,Italy: Serie D - Girone D,Cittadella Vis Modena,Castellanzese,72%,1.38,51%,1.98,86%,1.16,2.53,34,No,Registro ESPN/SofaScore,,
-14:00,Italy: Serie D - Girone D,Oltrepò,Varesina,72%,1.38,51%,1.98,86%,1.16,2.53,34,No,Registro ESPN/SofaScore,,
+11:30,Italy: Serie A,Genoa,Torino,72%,1.38,49%,2.05,88%,1.13,2.50,2030,Sí,Histórico 5 años,2 - 2,Fallado
+13:30,Italy: Serie D - Girone D,Solbiatese,Arconatese,72%,1.38,49%,2.02,86%,1.17,2.58,40,No,Registro ESPN/SofaScore,2 - 1,Acertado
+13:30,Italy: Serie D - Girone D,Pro Sesto,Pro Patria,72%,1.38,49%,2.02,86%,1.17,2.58,40,No,Registro ESPN/SofaScore,,
+13:30,Italy: Serie D - Girone D,Pontedera,Correggese,72%,1.38,49%,2.02,86%,1.17,2.58,40,No,Registro ESPN/SofaScore,,
+13:30,Italy: Serie D - Girone D,Lentigione,USD Casatese,72%,1.38,49%,2.02,86%,1.17,2.58,40,No,Registro ESPN/SofaScore,5 - 2,Fallado
+13:30,Italy: Serie D - Girone D,Crema,Sant'Angelo,72%,1.38,49%,2.02,86%,1.17,2.58,40,No,Registro ESPN/SofaScore,0 - 3,Acertado
+13:30,Italy: Serie D - Girone D,Città di Varese,Pistoiese,72%,1.38,49%,2.02,86%,1.17,2.58,40,No,Registro ESPN/SofaScore,0 - 0,Acertado
+13:30,Italy: Serie D - Girone D,Cittadella Vis Modena,Castellanzese,72%,1.38,49%,2.02,86%,1.17,2.58,40,No,Registro ESPN/SofaScore,0 - 1,Acertado
+14:00,Italy: Serie D - Girone D,Oltrepò,Varesina,72%,1.38,49%,2.02,86%,1.17,2.58,40,No,Registro ESPN/SofaScore,1 - 2,Acertado
+14:00,Cyprus: 1. Division,Pafos,Krasava Ypsonas,72%,1.38,51%,1.96,88%,1.13,2.45,29,No,Registro ESPN/SofaScore,2 - 0,Acertado
+17:00,Cyprus: 1. Division,AEL,Apollon Limassol,72%,1.38,51%,1.96,88%,1.13,2.45,29,No,Registro ESPN/SofaScore,1 - 0,Acertado
+10:45,Bulgaria: First League,Arda Kardzhali,Dunav Ruse,72%,1.38,51%,1.95,84%,1.19,2.56,27,No,Registro ESPN/SofaScore,0 - 1,Acertado
+13:15,Bulgaria: First League,Lokomotiv Plovdiv,Levski Sofia,72%,1.38,51%,1.95,84%,1.19,2.56,27,No,Registro ESPN/SofaScore,1 - 1,Acertado
+15:45,Bulgaria: First League,Spartak Varna,Botev Plovdiv,72%,1.38,51%,1.95,84%,1.19,2.56,27,No,Registro ESPN/SofaScore,0 - 2,Acertado
 12:00,Croatia: Second NL,Koprivnica,Lucko,72%,1.38,48%,2.09,88%,1.13,2.53,30,No,Registro ESPN/SofaScore,,
-13:30,Belgium: First Amateur Division,Onhaye,Meux,72%,1.39,45%,2.20,87%,1.14,2.78,45,No,Registro ESPN/SofaScore,,
-14:00,Belgium: First Amateur Division,Tienen,Houtvenne,72%,1.39,45%,2.20,87%,1.14,2.78,45,No,Registro ESPN/SofaScore,,
-14:00,Belgium: First Amateur Division,Spouwen-Mopertingen,Harelbeke,72%,1.39,45%,2.20,87%,1.14,2.78,45,No,Registro ESPN/SofaScore,,
-14:00,Belgium: First Amateur Division,Knokke,Lyra-Lierse Berlaar,72%,1.39,45%,2.20,87%,1.14,2.78,45,No,Registro ESPN/SofaScore,,
-11:00,Spain: Primera División RFEF - Group 1,UD Ourense,CD Coria,72%,1.39,48%,2.10,88%,1.14,2.67,33,No,Registro ESPN/SofaScore,,
-11:00,Spain: Primera División RFEF - Group 1,Arenas Getxo,Lugo,72%,1.39,48%,2.10,88%,1.14,2.67,33,No,Registro ESPN/SofaScore,,
-15:00,Spain: Primera División RFEF - Group 1,Ponferradina,UD Logroñés,72%,1.39,48%,2.10,88%,1.14,2.67,33,No,Registro ESPN/SofaScore,,
-17:15,Spain: Primera División RFEF - Group 1,Cacereño,Real Unión,72%,1.39,48%,2.10,88%,1.14,2.67,33,No,Registro ESPN/SofaScore,,
-19:30,Spain: Primera División RFEF - Group 1,Pontevedra,Unionistas de Salamanca,72%,1.39,48%,2.10,88%,1.14,2.67,33,No,Registro ESPN/SofaScore,,
+10:45,Spain: Tercera División RFEF - Group 5,Grama,San Juan Atletico de Montcada,72%,1.39,51%,1.95,88%,1.14,2.40,20,No,Registro ESPN/SofaScore,2 - 1,Acertado
+11:00,Spain: Tercera División RFEF - Group 5,San Cristóbal,Atlètic Lleida,72%,1.39,51%,1.95,88%,1.14,2.40,20,No,Registro ESPN/SofaScore,0 - 4,Fallado
+11:00,Spain: Tercera División RFEF - Group 5,Montañesa,L'Hospitalet,72%,1.39,51%,1.95,88%,1.14,2.40,20,No,Registro ESPN/SofaScore,,
+11:00,Spain: Tercera División RFEF - Group 5,Martinenc,Mollerussa,72%,1.39,51%,1.95,88%,1.14,2.40,20,No,Registro ESPN/SofaScore,1 - 1,Acertado
+10:30,Turkey: 1. Lig,Kayserispor,Bodrum FK,72%,1.39,48%,2.08,88%,1.14,2.66,41,No,Registro ESPN/SofaScore,2 - 4,Fallado
+10:30,Turkey: 1. Lig,Batman Petrolspor,Keçiörengücü,72%,1.39,48%,2.08,88%,1.14,2.66,41,No,Registro ESPN/SofaScore,2 - 0,Acertado
+13:00,Turkey: 1. Lig,Muğlaspor,Antalyaspor,72%,1.39,48%,2.08,88%,1.14,2.66,41,No,Registro ESPN/SofaScore,1 - 1,Acertado
+16:00,Turkey: 1. Lig,Bursaspor,Boluspor,72%,1.39,48%,2.08,88%,1.14,2.66,41,No,Registro ESPN/SofaScore,4 - 1,Fallado
 14:00,Greece: Super League 1,Asteras Tripolis,Kifisia,72%,1.39,48%,2.07,88%,1.14,2.60,1272,Sí,Histórico 5 años,,
-12:00,Saudi-Arabia: Division 1,Al Jeel,Al Anwar,72%,1.39,47%,2.12,87%,1.15,2.64,28,No,Registro ESPN/SofaScore,,
-12:20,Saudi-Arabia: Division 1,Al Orubah,Al Taee,72%,1.39,47%,2.12,87%,1.15,2.64,28,No,Registro ESPN/SofaScore,,
-12:35,Saudi-Arabia: Division 1,Al Ula,Al Saqer,72%,1.39,47%,2.12,87%,1.15,2.64,28,No,Registro ESPN/SofaScore,,
-15:20,Saudi-Arabia: Division 1,Jeddah Club,Al Okhdood,72%,1.39,47%,2.12,87%,1.15,2.64,28,No,Registro ESPN/SofaScore,,
-12:00,Kenya: Super League,Kabati Youth FC,Naivas,72%,1.39,48%,2.08,89%,1.13,2.57,7,No,Registro ESPN/SofaScore (muestra baja),,
-13:00,Kenya: Super League,Talanta,Fortune Sacco,72%,1.39,48%,2.08,89%,1.13,2.57,7,No,Registro ESPN/SofaScore (muestra baja),,
-13:00,Greece: Gamma Ethniki - Group 3,Eordaikos,Makedonikos Siatista,72%,1.39,51%,1.97,86%,1.16,2.80,5,No,Registro ESPN/SofaScore (muestra baja),,
-17:30,Spain: Segunda División,Sporting Gijon,Granada CF,72%,1.39,49%,2.05,88%,1.14,2.66,2483,Sí,Histórico 5 años,,
-15:00,Spain: Primera División RFEF - Group 2,Antequera,Europa Fc,72%,1.39,51%,1.96,88%,1.13,2.58,26,No,Registro ESPN/SofaScore,,
-17:15,Spain: Primera División RFEF - Group 2,Huesca,Real Murcia,72%,1.39,51%,1.96,88%,1.13,2.58,26,No,Registro ESPN/SofaScore,,
-19:30,Spain: Primera División RFEF - Group 2,Ibiza,Gimnastic,72%,1.39,51%,1.96,88%,1.13,2.58,26,No,Registro ESPN/SofaScore,,
-14:00,England: Premier League,Everton,Fulham,72%,1.39,49%,2.04,88%,1.14,2.33,2029,Sí,Histórico 5 años,,
-15:15,Spain: La Liga,Athletic Club,Real Madrid,72%,1.39,48%,2.07,87%,1.15,2.62,2041,No,Histórico 5 años,,
-10:30,Spain: Segunda División RFEF - Group 3,Ucam Murcia,Poblense,72%,1.39,51%,1.96,86%,1.16,2.45,20,No,Registro ESPN/SofaScore,,
-11:00,Spain: Segunda División RFEF - Group 3,Peña Deportiva,La Nucía,72%,1.39,51%,1.96,86%,1.16,2.45,20,No,Registro ESPN/SofaScore,,
-16:00,Spain: Segunda División RFEF - Group 3,Orihuela,Alcoyano,72%,1.39,51%,1.96,86%,1.16,2.45,20,No,Registro ESPN/SofaScore,,
-17:00,Spain: Segunda División RFEF - Group 3,Lorca Deportiva,Deportiva Minera,72%,1.39,51%,1.96,86%,1.16,2.45,20,No,Registro ESPN/SofaScore,,
-15:30,Portugal: Primeira Liga,Rio Ave,Casa Pia,72%,1.39,49%,2.06,88%,1.14,2.51,1637,Sí,Histórico 5 años,,
-15:00,Spain: Tercera División RFEF - Group 16,River Ebro,Calahorra,72%,1.39,49%,2.05,88%,1.13,2.63,19,No,Registro ESPN/SofaScore,,
-15:30,Greece: Super League 1,Panathinaikos,Aris Thessalonikis,72%,1.39,48%,2.08,87%,1.14,2.63,1272,Sí,Histórico 5 años,,
+15:00,Spain: Tercera División RFEF - Group 16,River Ebro,Calahorra,72%,1.39,48%,2.08,88%,1.13,2.65,20,No,Registro ESPN/SofaScore,1 - 2,Acertado
+13:00,Greece: Gamma Ethniki - Group 7,Panargiakos,Panthouriakos,72%,1.39,45%,2.23,88%,1.13,2.80,5,No,Registro ESPN/SofaScore (muestra baja),1 - 0,Acertado
+13:00,Greece: Gamma Ethniki - Group 7,Loutraki,Miltiadis Pyrgos,72%,1.39,45%,2.23,88%,1.13,2.80,5,No,Registro ESPN/SofaScore (muestra baja),3 - 1,Fallado
+13:00,Greece: Gamma Ethniki - Group 7,Iraklis Xylokastro,Panthyreatikos,72%,1.39,45%,2.23,88%,1.13,2.80,5,No,Registro ESPN/SofaScore (muestra baja),2 - 1,Acertado
+17:30,Spain: Segunda División,Sporting Gijon,Granada CF,72%,1.39,49%,2.05,88%,1.14,2.66,2483,Sí,Histórico 5 años,0 - 0,Acertado
+11:00,Spain: Tercera División RFEF - Group 1,Villalbés,Lalin,72%,1.39,44%,2.26,87%,1.14,2.84,19,No,Registro ESPN/SofaScore,,
+11:00,Spain: Tercera División RFEF - Group 1,Coruña,Sarriana,72%,1.39,44%,2.26,87%,1.14,2.84,19,No,Registro ESPN/SofaScore,0 - 3,Acertado
+11:00,Spain: Tercera División RFEF - Group 1,Atlético Arteixo,Silva,72%,1.39,44%,2.26,87%,1.14,2.84,19,No,Registro ESPN/SofaScore,3 - 3,Fallado
+15:30,Spain: Tercera División RFEF - Group 1,Alondras,Arenteiro,72%,1.39,44%,2.26,87%,1.14,2.84,19,No,Registro ESPN/SofaScore,2 - 0,Acertado
+16:00,Spain: Tercera División RFEF - Group 1,Estradense,Portonovo SD,72%,1.39,44%,2.26,87%,1.14,2.84,19,No,Registro ESPN/SofaScore,4 - 0,Fallado
+13:00,Iran: Persian Gulf Pro League,Fajr Sepasi,Esteghlal Khuzestan,72%,1.39,49%,2.04,89%,1.13,2.52,25,No,Registro ESPN/SofaScore,2 - 2,Fallado
+15:00,Chile: Primera División,Universidad de Concepcion,U. Catolica,72%,1.39,46%,2.15,86%,1.17,2.72,25,No,Registro ESPN/SofaScore,0 - 3,Acertado
+21:00,Chile: Primera División,Universidad de Chile,Union La Calera,72%,1.39,46%,2.15,86%,1.17,2.72,25,No,Registro ESPN/SofaScore,,
+21:00,Chile: Primera División,O'Higgins,Coquimbo Unido,72%,1.39,46%,2.15,86%,1.17,2.72,25,No,Registro ESPN/SofaScore,,
+21:00,Chile: Primera División,Cobresal,Colo Colo,72%,1.39,46%,2.15,86%,1.17,2.72,25,No,Registro ESPN/SofaScore,,
+14:00,England: Premier League,Everton,Fulham,72%,1.39,49%,2.04,88%,1.14,2.33,2029,Sí,Histórico 5 años,2 - 2,Fallado
+15:15,Spain: La Liga,Athletic Club,Real Madrid,72%,1.39,48%,2.07,87%,1.15,2.62,2041,No,Histórico 5 años,1 - 1,Acertado
+15:30,Portugal: Primeira Liga,Rio Ave,Casa Pia,72%,1.39,49%,2.06,88%,1.14,2.51,1637,Sí,Histórico 5 años,2 - 2,Fallado
+12:30,Germany: 3. Liga,SSV Jahn Regensburg,Preußen Münster,72%,1.39,41%,2.47,85%,1.18,2.86,37,No,Registro ESPN/SofaScore,1 - 1,Acertado
+18:30,Germany: 3. Liga,Alemannia Aachen,Havelse,72%,1.39,41%,2.47,85%,1.18,2.86,37,No,Registro ESPN/SofaScore,,
+12:00,Saudi-Arabia: Division 1,Al Jeel,Al Anwar,72%,1.39,46%,2.16,87%,1.14,2.69,32,No,Registro ESPN/SofaScore,1 - 2,Acertado
+12:20,Saudi-Arabia: Division 1,Al Orubah,Al Taee,72%,1.39,46%,2.16,87%,1.14,2.69,32,No,Registro ESPN/SofaScore,2 - 1,Acertado
+12:35,Saudi-Arabia: Division 1,Al Ula,Al Saqer,72%,1.39,46%,2.16,87%,1.14,2.69,32,No,Registro ESPN/SofaScore,4 - 0,Fallado
+15:20,Saudi-Arabia: Division 1,Jeddah Club,Al Okhdood,72%,1.39,46%,2.16,87%,1.14,2.69,32,No,Registro ESPN/SofaScore,0 - 2,Acertado
+15:30,Greece: Super League 1,Panathinaikos,Aris Thessalonikis,72%,1.39,48%,2.08,87%,1.14,2.63,1272,Sí,Histórico 5 años,2 - 0,Acertado
+12:00,Bosnia: Premijer Liga,Sloga Doboj,FK Sarajevo,72%,1.39,49%,2.05,88%,1.13,2.50,24,No,Registro ESPN/SofaScore,1 - 4,Fallado
+14:00,Bosnia: Premijer Liga,Borac Banja Luka,Siroki Brijeg,72%,1.39,49%,2.05,88%,1.13,2.50,24,No,Registro ESPN/SofaScore,1 - 0,Acertado
+16:30,Bosnia: Premijer Liga,Velež,Zrinjski,72%,1.39,49%,2.05,88%,1.13,2.50,24,No,Registro ESPN/SofaScore,0 - 0,Acertado
 18:30,Italy: Serie B,Virtus Entella,Empoli,72%,1.39,49%,2.06,88%,1.14,2.66,2040,Sí,Histórico 5 años,,
-15:00,Chile: Primera División,Universidad de Concepcion,U. Catolica,72%,1.39,47%,2.13,86%,1.17,2.71,24,No,Registro ESPN/SofaScore,,
-21:00,Chile: Primera División,Universidad de Chile,Union La Calera,72%,1.39,47%,2.13,86%,1.17,2.71,24,No,Registro ESPN/SofaScore,,
-21:00,Chile: Primera División,O'Higgins,Coquimbo Unido,72%,1.39,47%,2.13,86%,1.17,2.71,24,No,Registro ESPN/SofaScore,,
-21:00,Chile: Primera División,Cobresal,Colo Colo,72%,1.39,47%,2.13,86%,1.17,2.71,24,No,Registro ESPN/SofaScore,,
-13:30,Italy: Serie D - Girone G,Unipomezia,Afragolese,72%,1.39,51%,1.96,84%,1.18,2.59,29,No,Registro ESPN/SofaScore,,
-13:30,Italy: Serie D - Girone G,Sarrabus Ogliastra,Atletico Lodigiani,72%,1.39,51%,1.96,84%,1.18,2.59,29,No,Registro ESPN/SofaScore,,
-13:30,Italy: Serie D - Girone G,Monastir,Paganese,72%,1.39,51%,1.96,84%,1.18,2.59,29,No,Registro ESPN/SofaScore,,
-13:30,Italy: Serie D - Girone G,Latte Dolce,Sarnese,72%,1.39,51%,1.96,84%,1.18,2.59,29,No,Registro ESPN/SofaScore,,
-13:30,Italy: Serie D - Girone G,Certosa V. Campagnano,Gelbison,72%,1.39,51%,1.96,84%,1.18,2.59,29,No,Registro ESPN/SofaScore,,
-13:30,Italy: Serie D - Girone G,Aranova,Città di Anagni,72%,1.39,51%,1.96,84%,1.18,2.59,29,No,Registro ESPN/SofaScore,,
-13:30,Italy: Serie D - Girone G,Albalonga,Venafro,72%,1.39,51%,1.96,84%,1.18,2.59,29,No,Registro ESPN/SofaScore,,
-14:00,Italy: Serie D - Girone G,Trastevere,Budoni,72%,1.39,51%,1.96,84%,1.18,2.59,29,No,Registro ESPN/SofaScore,,
-12:00,Turkey: 3. Lig - Group 1,Küçükçekmece Sinopspor,Silivrispor,72%,1.39,52%,1.92,88%,1.14,2.42,12,No,Registro ESPN/SofaScore,,
-14:30,Germany: Bundesliga,FC Schalke 04,Borussia Dortmund,72%,1.39,50%,2.02,87%,1.14,2.12,1629,Sí,Histórico 5 años,,
-12:00,Bosnia: Premijer Liga,Sloga Doboj,FK Sarajevo,72%,1.39,48%,2.08,88%,1.13,2.57,21,No,Registro ESPN/SofaScore,,
-13:00,Denmark: 1. Division,Vejle,Hobro,72%,1.39,50%,2.00,88%,1.13,2.57,21,No,Registro ESPN/SofaScore,,
-14:00,Denmark: 1. Division,FC Fredericia,Hvidovre,72%,1.39,50%,2.00,88%,1.13,2.57,21,No,Registro ESPN/SofaScore,,
-14:00,Bosnia: Premijer Liga,Borac Banja Luka,Siroki Brijeg,72%,1.39,48%,2.08,88%,1.13,2.57,21,No,Registro ESPN/SofaScore,,
-16:30,Bosnia: Premijer Liga,Velež,Zrinjski,72%,1.39,48%,2.08,88%,1.13,2.57,21,No,Registro ESPN/SofaScore,,
+11:30,India: Indian Super League,Kerala Blasters,Churchill Brothers,72%,1.39,47%,2.12,86%,1.16,2.76,21,No,Registro ESPN/SofaScore,4 - 1,Fallado
+14:00,India: Indian Super League,NorthEast United,Chennaiyin,72%,1.39,47%,2.12,86%,1.16,2.76,21,No,Registro ESPN/SofaScore,1 - 3,Fallado
+12:40,United-Arab-Emirates: Division 1,Palm City,Dibba Al-Fujairah,72%,1.39,46%,2.16,88%,1.13,2.72,32,No,Registro ESPN/SofaScore,2 - 1,Acertado
+12:40,United-Arab-Emirates: Division 1,Al Bataeh,Dubai City,72%,1.39,46%,2.16,88%,1.13,2.72,32,No,Registro ESPN/SofaScore,2 - 1,Acertado
+14:30,Germany: Bundesliga,FC Schalke 04,Borussia Dortmund,72%,1.39,50%,2.02,87%,1.14,2.12,1629,Sí,Histórico 5 años,0 - 1,Acertado
+11:30,Russia: Premier League,Fakel,FC Rostov,72%,1.39,46%,2.16,88%,1.13,2.72,36,No,Registro ESPN/SofaScore,2 - 2,Fallado
+14:00,Russia: Premier League,Spartak Moscow,Dynamo,72%,1.39,46%,2.16,88%,1.13,2.72,36,No,Registro ESPN/SofaScore,1 - 3,Fallado
+16:30,Russia: Premier League,FC Krasnodar,Rubin,72%,1.39,46%,2.16,88%,1.13,2.72,36,No,Registro ESPN/SofaScore,1 - 0,Acertado
 18:30,Israel: Ligat Ha'al,Beitar Jerusalem,Hapoel Beer Sheva,72%,1.40,51%,1.98,88%,1.14,2.75,20,No,Registro ESPN/SofaScore,,
-12:30,Germany: 3. Liga,SSV Jahn Regensburg,Preußen Münster,72%,1.40,39%,2.53,84%,1.19,2.89,36,No,Registro ESPN/SofaScore,,
-18:30,Germany: 3. Liga,Alemannia Aachen,Havelse,72%,1.40,39%,2.53,84%,1.19,2.89,36,No,Registro ESPN/SofaScore,,
-14:00,Cyprus: 1. Division,Pafos,Krasava Ypsonas,72%,1.40,50%,2.00,88%,1.13,2.52,27,No,Registro ESPN/SofaScore,,
-17:00,Cyprus: 1. Division,AEL,Apollon Limassol,72%,1.40,50%,2.00,88%,1.13,2.52,27,No,Registro ESPN/SofaScore,,
-12:40,United-Arab-Emirates: Division 1,Palm City,Dibba Al-Fujairah,71%,1.40,47%,2.13,88%,1.14,2.70,30,No,Registro ESPN/SofaScore,,
-12:40,United-Arab-Emirates: Division 1,Al Bataeh,Dubai City,71%,1.40,47%,2.13,88%,1.14,2.70,30,No,Registro ESPN/SofaScore,,
-16:30,England: Premier League,Tottenham,Arsenal,71%,1.40,48%,2.08,87%,1.15,2.43,2029,Sí,Histórico 5 años,,
-12:00,England: Championship,Burnley,Preston,71%,1.40,47%,2.11,87%,1.15,2.72,2976,Sí,Histórico 5 años,,
-11:00,Spain: Tercera División RFEF - Group 3,Cayón,Atlético Albericia,71%,1.40,46%,2.19,88%,1.13,2.72,18,No,Registro ESPN/SofaScore,,
-16:00,Spain: Tercera División RFEF - Group 3,Vimenor,Naval Reinosa,71%,1.40,46%,2.19,88%,1.13,2.72,18,No,Registro ESPN/SofaScore,,
-13:00,Spain: La Liga,Osasuna,Elche,71%,1.40,48%,2.10,86%,1.16,2.72,2041,Sí,Histórico 5 años,,
-10:45,Bulgaria: First League,Arda Kardzhali,Dunav Ruse,71%,1.41,50%,2.01,82%,1.21,2.67,24,No,Registro ESPN/SofaScore,,
-13:15,Bulgaria: First League,Lokomotiv Plovdiv,Levski Sofia,71%,1.41,50%,2.01,82%,1.21,2.67,24,No,Registro ESPN/SofaScore,,
-15:45,Bulgaria: First League,Spartak Varna,Botev Plovdiv,71%,1.41,50%,2.01,82%,1.21,2.67,24,No,Registro ESPN/SofaScore,,
-13:30,Italy: Serie D - Girone C,Legnago Salus,Virtus Bolzano,71%,1.41,46%,2.18,85%,1.18,2.84,31,No,Registro ESPN/SofaScore,,
-13:30,Italy: Serie D - Girone C,LME,Sandona,71%,1.41,46%,2.18,85%,1.18,2.84,31,No,Registro ESPN/SofaScore,,
-13:30,Italy: Serie D - Girone C,FC Obermais,Altavilla,71%,1.41,46%,2.18,85%,1.18,2.84,31,No,Registro ESPN/SofaScore,,
-13:30,Italy: Serie D - Girone C,Conegliano,Luparense,71%,1.41,46%,2.18,85%,1.18,2.84,31,No,Registro ESPN/SofaScore,,
-13:30,Italy: Serie D - Girone C,Campodarsego,Bassano Virtus,71%,1.41,46%,2.18,85%,1.18,2.84,31,No,Registro ESPN/SofaScore,,
-14:00,Italy: Serie A,Lazio,Atalanta,71%,1.41,47%,2.11,87%,1.15,2.71,2030,Sí,Histórico 5 años,,
+16:30,England: Premier League,Tottenham,Arsenal,71%,1.40,48%,2.08,87%,1.15,2.43,2029,Sí,Histórico 5 años,1 - 1,Acertado
+15:00,Spain: Primera División RFEF - Group 2,Antequera,Europa Fc,71%,1.40,50%,2.01,88%,1.13,2.64,28,No,Registro ESPN/SofaScore,1 - 2,Acertado
+17:15,Spain: Primera División RFEF - Group 2,Huesca,Real Murcia,71%,1.40,50%,2.01,88%,1.13,2.64,28,No,Registro ESPN/SofaScore,3 - 1,Fallado
+19:30,Spain: Primera División RFEF - Group 2,Ibiza,Gimnastic,71%,1.40,50%,2.01,88%,1.13,2.64,28,No,Registro ESPN/SofaScore,,
+12:00,England: Championship,Burnley,Preston,71%,1.40,47%,2.11,87%,1.15,2.72,2976,Sí,Histórico 5 años,1 - 1,Acertado
+13:00,Spain: La Liga,Osasuna,Elche,71%,1.40,48%,2.10,86%,1.16,2.72,2041,Sí,Histórico 5 años,2 - 0,Acertado
+10:00,Malta: Premier League,Gzira United,Birkirkara,71%,1.41,49%,2.03,87%,1.15,2.58,26,No,Registro ESPN/SofaScore,0 - 0,Acertado
+14:00,Malta: Premier League,Marsaxlokk,Valletta FC,71%,1.41,49%,2.03,87%,1.15,2.58,26,No,Registro ESPN/SofaScore,0 - 2,Acertado
+16:30,Malta: Premier League,Mosta,Zabbar St. Patrick,71%,1.41,49%,2.03,87%,1.15,2.58,26,No,Registro ESPN/SofaScore,1 - 3,Fallado
+12:30,Belgium: Cup,Rochefort,KV Mechelen,71%,1.41,43%,2.33,85%,1.18,3.00,5,No,Registro ESPN/SofaScore (muestra baja),1 - 0,Acertado
+17:30,Belgium: Cup,Antwerp,OH Leuven,71%,1.41,43%,2.33,85%,1.18,3.00,5,No,Registro ESPN/SofaScore (muestra baja),,
+13:30,Italy: Serie D - Girone C,Legnago Salus,Virtus Bolzano,71%,1.41,45%,2.20,86%,1.17,2.83,35,No,Registro ESPN/SofaScore,2 - 1,Acertado
+13:30,Italy: Serie D - Girone C,LME,Sandona,71%,1.41,45%,2.20,86%,1.17,2.83,35,No,Registro ESPN/SofaScore,1 - 0,Acertado
+13:30,Italy: Serie D - Girone C,FC Obermais,Altavilla,71%,1.41,45%,2.20,86%,1.17,2.83,35,No,Registro ESPN/SofaScore,,
+13:30,Italy: Serie D - Girone C,Conegliano,Luparense,71%,1.41,45%,2.20,86%,1.17,2.83,35,No,Registro ESPN/SofaScore,3 - 1,Fallado
+13:30,Italy: Serie D - Girone C,Campodarsego,Bassano Virtus,71%,1.41,45%,2.20,86%,1.17,2.83,35,No,Registro ESPN/SofaScore,2 - 1,Acertado
+13:30,Belgium: First Amateur Division,Onhaye,Meux,71%,1.41,44%,2.28,85%,1.17,2.90,49,No,Registro ESPN/SofaScore,2 - 3,Fallado
+14:00,Belgium: First Amateur Division,Tienen,Houtvenne,71%,1.41,44%,2.28,85%,1.17,2.90,49,No,Registro ESPN/SofaScore,2 - 1,Acertado
+14:00,Belgium: First Amateur Division,Spouwen-Mopertingen,Harelbeke,71%,1.41,44%,2.28,85%,1.17,2.90,49,No,Registro ESPN/SofaScore,7 - 0,Fallado
+14:00,Belgium: First Amateur Division,Knokke,Lyra-Lierse Berlaar,71%,1.41,44%,2.28,85%,1.17,2.90,49,No,Registro ESPN/SofaScore,2 - 0,Acertado
+14:00,Italy: Serie A,Lazio,Atalanta,71%,1.41,47%,2.11,87%,1.15,2.71,2030,Sí,Histórico 5 años,2 - 2,Fallado
+10:30,Azerbaijan: Premyer Liqa,Şamaxı FK,Kapaz,71%,1.41,49%,2.04,88%,1.14,2.56,25,No,Registro ESPN/SofaScore,2 - 1,Acertado
+14:00,Azerbaijan: Premyer Liqa,Sumqayıt,Turan,71%,1.41,49%,2.04,88%,1.14,2.56,25,No,Registro ESPN/SofaScore,1 - 2,Acertado
 22:00,Argentina: Liga Profesional Argentina,River Plate,Independiente,71%,1.41,50%,2.01,89%,1.13,2.56,25,No,Registro ESPN/SofaScore,,
-10:00,Malta: Premier League,Gzira United,Birkirkara,71%,1.41,49%,2.06,86%,1.17,2.65,23,No,Registro ESPN/SofaScore,,
-14:00,Malta: Premier League,Marsaxlokk,Valletta FC,71%,1.41,49%,2.06,86%,1.17,2.65,23,No,Registro ESPN/SofaScore,,
-16:30,Malta: Premier League,Mosta,Zabbar St. Patrick,71%,1.41,49%,2.06,86%,1.17,2.65,23,No,Registro ESPN/SofaScore,,
 18:00,Portugal: Primeira Liga,Estoril,Vitória SC,71%,1.41,47%,2.11,87%,1.14,2.65,1637,No,Histórico 5 años,,
-16:00,Greece: Super League 1,OFI,Iraklis 1908,71%,1.41,47%,2.13,86%,1.16,2.78,1272,Sí,Histórico 5 años,,
+16:00,Greece: Super League 1,OFI,Iraklis 1908,71%,1.41,47%,2.13,86%,1.16,2.78,1272,Sí,Histórico 5 años,2 - 0,Acertado
 20:00,Spain: Segunda División,Girona,Valladolid,71%,1.41,48%,2.10,86%,1.16,2.84,2483,Sí,Histórico 5 años,,
 22:00,Venezuela: Segunda División,Fundación Lara Deportiva,Deportivo Lara,71%,1.41,46%,2.17,84%,1.19,3.17,6,No,Registro ESPN/SofaScore (muestra baja),,
-14:00,Italy: Serie B,Avellino,Sudtirol,71%,1.42,47%,2.12,86%,1.16,2.84,2040,Sí,Histórico 5 años,,
-10:30,Azerbaijan: Premyer Liqa,Şamaxı FK,Kapaz,71%,1.42,50%,2.00,88%,1.14,2.52,23,No,Registro ESPN/SofaScore,,
-14:00,Azerbaijan: Premyer Liqa,Sumqayıt,Turan,71%,1.42,50%,2.00,88%,1.14,2.52,23,No,Registro ESPN/SofaScore,,
-11:30,Italy: Serie C - Girone B,Pianese,Reggiana,71%,1.42,48%,2.10,88%,1.14,2.64,45,No,Registro ESPN/SofaScore,,
-16:30,Italy: Serie C - Girone B,Vado,Guidonia Montecelio 1937,71%,1.42,48%,2.10,88%,1.14,2.64,45,No,Registro ESPN/SofaScore,,
-16:30,Italy: Serie C - Girone B,Ostia Mare,Pineto,71%,1.42,48%,2.10,88%,1.14,2.64,45,No,Registro ESPN/SofaScore,,
-11:00,Spain: Segunda División RFEF - Group 1,Gernika,Portugalete,71%,1.42,47%,2.12,87%,1.15,2.74,23,No,Registro ESPN/SofaScore,,
-16:00,Spain: Segunda División RFEF - Group 1,Marino de Luanco,Amorebieta,71%,1.42,47%,2.12,87%,1.15,2.74,23,No,Registro ESPN/SofaScore,,
-17:30,Spain: Segunda División RFEF - Group 1,Sestao River,Ourense CF,71%,1.42,47%,2.12,87%,1.15,2.74,23,No,Registro ESPN/SofaScore,,
-18:00,Spain: Segunda División RFEF - Group 1,Gimnástica Torrelavega,Compostela,71%,1.42,47%,2.12,87%,1.15,2.74,23,No,Registro ESPN/SofaScore,,
-11:45,Croatia: First NL,Bsk Bijelo Brdo,Segesta Sisak,71%,1.42,49%,2.04,84%,1.19,2.69,29,No,Registro ESPN/SofaScore,,
+11:00,Poland: I Liga,Polonia Warszawa,Podbeskidzie,71%,1.41,47%,2.11,87%,1.15,2.78,32,No,Registro ESPN/SofaScore,1 - 1,Acertado
+13:30,Poland: I Liga,Ruch Chorzów,Puszcza Niepołomice,71%,1.41,47%,2.11,87%,1.15,2.78,32,No,Registro ESPN/SofaScore,0 - 1,Acertado
+16:00,Poland: I Liga,Stal Rzeszów,Warta Poznań,71%,1.41,47%,2.11,87%,1.15,2.78,32,No,Registro ESPN/SofaScore,2 - 1,Acertado
+11:45,Croatia: First NL,Bsk Bijelo Brdo,Segesta Sisak,71%,1.41,48%,2.06,84%,1.19,2.70,30,No,Registro ESPN/SofaScore,2 - 1,Acertado
+13:00,CAF Confederation Cup,Black Bulls Maputo,USM Alger,71%,1.41,48%,2.07,87%,1.16,2.67,12,No,Registro ESPN/SofaScore,2 - 3,Fallado
+16:00,CAF Confederation Cup,Réal Bamako,CS Sfaxien,71%,1.41,48%,2.07,87%,1.16,2.67,12,No,Registro ESPN/SofaScore,1 - 4,Fallado
+16:00,CAF Confederation Cup,ASC Kara,Al Ahly,71%,1.41,48%,2.07,87%,1.16,2.67,12,No,Registro ESPN/SofaScore,0 - 2,Acertado
+15:00,Portugal: Campeonato de Portugal Prio - Group A,Vinhais,SC Braga B,71%,1.41,46%,2.16,86%,1.16,2.91,23,No,Registro ESPN/SofaScore,0 - 2,Acertado
+15:00,Portugal: Campeonato de Portugal Prio - Group A,Vila Meã,Montalegre,71%,1.41,46%,2.16,86%,1.16,2.91,23,No,Registro ESPN/SofaScore,2 - 1,Acertado
+15:00,Portugal: Campeonato de Portugal Prio - Group A,Tirsense,Ponte da Barca,71%,1.41,46%,2.16,86%,1.16,2.91,23,No,Registro ESPN/SofaScore,2 - 2,Fallado
+15:00,Portugal: Campeonato de Portugal Prio - Group A,Rebordosa,Maia Lidador,71%,1.41,46%,2.16,86%,1.16,2.91,23,No,Registro ESPN/SofaScore,0 - 1,Acertado
+15:00,Portugal: Campeonato de Portugal Prio - Group A,Os Limianos,Bragança,71%,1.41,46%,2.16,86%,1.16,2.91,23,No,Registro ESPN/SofaScore,1 - 1,Acertado
+15:00,Portugal: Campeonato de Portugal Prio - Group A,Celoricense,Brito,71%,1.41,46%,2.16,86%,1.16,2.91,23,No,Registro ESPN/SofaScore,1 - 1,Acertado
+11:00,Spain: Tercera División RFEF - Group 3,Cayón,Atlético Albericia,71%,1.42,46%,2.19,88%,1.13,2.75,20,No,Registro ESPN/SofaScore,2 - 2,Fallado
+16:00,Spain: Tercera División RFEF - Group 3,Vimenor,Naval Reinosa,71%,1.42,46%,2.19,88%,1.13,2.75,20,No,Registro ESPN/SofaScore,1 - 1,Acertado
+16:00,Poland: II Liga - East,Chojniczanka Chojnice,Sandecja Nowy Sącz,71%,1.42,47%,2.14,88%,1.14,2.70,33,No,Registro ESPN/SofaScore,2 - 0,Acertado
+14:00,Italy: Serie B,Avellino,Sudtirol,71%,1.42,47%,2.12,86%,1.16,2.84,2040,Sí,Histórico 5 años,1 - 1,Acertado
+14:30,Slovakia: Super Liga,Dunajska Streda,Skalica,71%,1.42,48%,2.09,82%,1.21,2.77,31,No,Registro ESPN/SofaScore,4 - 1,Fallado
+17:00,Slovakia: Super Liga,FK Košice,Podbrezová,71%,1.42,48%,2.09,82%,1.21,2.77,31,No,Registro ESPN/SofaScore,4 - 1,Fallado
 06:00,Australia: A-League,Sydney,Melbourne Victory,71%,1.42,47%,2.15,85%,1.18,2.75,16,No,Registro ESPN/SofaScore,2 - 2,Fallado
-12:00,Serbia: Prva Liga,Semendrija 1924,TSC Backa Topola,70%,1.42,49%,2.02,81%,1.23,2.69,35,No,Registro ESPN/SofaScore,,
-12:00,Serbia: Prva Liga,FK Vozdovac,Teleoptik,70%,1.42,49%,2.02,81%,1.23,2.69,35,No,Registro ESPN/SofaScore,,
-12:00,Serbia: Prva Liga,Dubočica,Grafičar,70%,1.42,49%,2.02,81%,1.23,2.69,35,No,Registro ESPN/SofaScore,,
-12:00,Germany: Regionalliga - Nordost,BFC Preussen,Chemnitzer FC,70%,1.42,46%,2.17,87%,1.15,2.78,23,No,Registro ESPN/SofaScore,,
-13:00,Germany: Regionalliga - Nordost,FC Carl Zeiss Jena,SV Babelsberg 03,70%,1.42,46%,2.17,87%,1.15,2.78,23,No,Registro ESPN/SofaScore,,
-13:00,Germany: Regionalliga - Nordost,BSG Chemie Leipzig,BFC Dynamo,70%,1.42,46%,2.17,87%,1.15,2.78,23,No,Registro ESPN/SofaScore,,
-16:00,Poland: II Liga - East,Chojniczanka Chojnice,Sandecja Nowy Sącz,70%,1.42,46%,2.16,87%,1.15,2.72,32,No,Registro ESPN/SofaScore,,
+12:00,Kenya: Super League,Kabati Youth FC,Naivas,70%,1.42,45%,2.20,89%,1.13,2.78,9,No,Registro ESPN/SofaScore (muestra baja),1 - 2,Acertado
+13:00,Kenya: Super League,Talanta,Fortune Sacco,70%,1.42,45%,2.20,89%,1.13,2.78,9,No,Registro ESPN/SofaScore (muestra baja),2 - 2,Fallado
 23:15,Honduras: Liga Nacional,Real Espana,Estrella Roja,70%,1.42,51%,1.98,86%,1.16,2.75,12,No,Registro ESPN/SofaScore,,
-13:00,Turkey: Süper Lig,Gençlerbirliği S.K.,Eyüpspor,70%,1.42,46%,2.15,85%,1.17,2.68,1867,Sí,Histórico 5 años,,
-16:15,Italy: Serie B,Hellas Verona,Palermo,70%,1.43,47%,2.14,86%,1.17,2.92,2040,Sí,Histórico 5 años,,
+13:00,Turkey: Süper Lig,Gençlerbirliği S.K.,Eyüpspor,70%,1.42,46%,2.15,85%,1.17,2.68,1867,Sí,Histórico 5 años,0 - 0,Acertado
+11:30,Spain: Segunda División RFEF - Group 4,Linares Deportivo,Puente Genil,70%,1.42,47%,2.15,82%,1.22,2.87,31,No,Registro ESPN/SofaScore,2 - 0,Acertado
+11:30,Spain: Segunda División RFEF - Group 4,Antoniano,Marbella,70%,1.42,47%,2.15,82%,1.22,2.87,31,No,Registro ESPN/SofaScore,1 - 0,Acertado
+12:00,Spain: Segunda División RFEF - Group 4,Tamaraceite,Badajoz,70%,1.42,47%,2.15,82%,1.22,2.87,31,No,Registro ESPN/SofaScore,2 - 1,Acertado
+17:30,Spain: Segunda División RFEF - Group 4,Ciudad de Lucena,Sevilla Atletico,70%,1.42,47%,2.15,82%,1.22,2.87,31,No,Registro ESPN/SofaScore,,
+16:15,Italy: Serie B,Hellas Verona,Palermo,70%,1.43,47%,2.14,86%,1.17,2.92,2040,Sí,Histórico 5 años,2 - 2,Fallado
 20:00,Spain: La Liga,Atletico Madrid,Real Betis,70%,1.43,46%,2.16,85%,1.18,2.88,2041,Sí,Histórico 5 años,,
-14:00,France: Ligue 1,Estac Troyes,Lyon,70%,1.43,47%,2.15,85%,1.17,2.71,1786,Sí,Histórico 5 años,,
+14:00,France: Ligue 1,Estac Troyes,Lyon,70%,1.43,47%,2.15,85%,1.17,2.71,1786,Sí,Histórico 5 años,1 - 2,Acertado
+11:30,Italy: Serie C - Girone C,Catania,Cavese,70%,1.43,48%,2.07,85%,1.17,2.67,42,No,Registro ESPN/SofaScore,1 - 0,Acertado
+13:30,Italy: Serie C - Girone C,Cosenza,Salernitana,70%,1.43,48%,2.07,85%,1.17,2.67,42,No,Registro ESPN/SofaScore,1 - 1,Acertado
+13:30,Italy: Serie C - Girone C,AZ Picerno,Foggia,70%,1.43,48%,2.07,85%,1.17,2.67,42,No,Registro ESPN/SofaScore,,
+16:30,Italy: Serie C - Girone C,Scafatese,Casarano,70%,1.43,48%,2.07,85%,1.17,2.67,42,No,Registro ESPN/SofaScore,0 - 1,Acertado
 13:00,Germany: Regionalliga - Nord,Todesfelde,Schöningen,70%,1.43,47%,2.12,84%,1.18,2.82,22,No,Registro ESPN/SofaScore,,
-17:00,Italy: Serie A,Juventus,Udinese,70%,1.43,46%,2.17,85%,1.17,2.88,2030,Sí,Histórico 5 años,,
-14:00,San-Marino: Campionato,Virtus,Murata,70%,1.43,41%,2.43,83%,1.20,3.23,30,No,Registro ESPN/SofaScore,,
-14:00,San-Marino: Campionato,La Fiorita,Tre Fiori,70%,1.43,41%,2.43,83%,1.20,3.23,30,No,Registro ESPN/SofaScore,,
-14:00,San-Marino: Campionato,Juvenes / Dogana,Domagnano,70%,1.43,41%,2.43,83%,1.20,3.23,30,No,Registro ESPN/SofaScore,,
-14:00,San-Marino: Campionato,Folgore,Cosmos,70%,1.43,41%,2.43,83%,1.20,3.23,30,No,Registro ESPN/SofaScore,,
-17:30,San-Marino: Campionato,Fiorentino,San Giovanni,70%,1.43,41%,2.43,83%,1.20,3.23,30,No,Registro ESPN/SofaScore,,
-11:00,Poland: I Liga,Polonia Warszawa,Podbeskidzie,70%,1.44,47%,2.15,86%,1.17,2.86,29,No,Registro ESPN/SofaScore,,
-13:30,Poland: I Liga,Ruch Chorzów,Puszcza Niepołomice,70%,1.44,47%,2.15,86%,1.17,2.86,29,No,Registro ESPN/SofaScore,,
-16:00,Poland: I Liga,Stal Rzeszów,Warta Poznań,70%,1.44,47%,2.15,86%,1.17,2.86,29,No,Registro ESPN/SofaScore,,
-12:00,Serbia: Super Liga,Radnicki 1923,FK Partizan,69%,1.45,42%,2.38,85%,1.18,3.00,27,No,Registro ESPN/SofaScore,,
-14:00,Serbia: Super Liga,Mladost Lucani,Zemun,69%,1.45,42%,2.38,85%,1.18,3.00,27,No,Registro ESPN/SofaScore,,
-14:00,Serbia: Super Liga,Macva,Radnik Surdulica,69%,1.45,42%,2.38,85%,1.18,3.00,27,No,Registro ESPN/SofaScore,,
-16:00,Serbia: Super Liga,Vojvodina,Novi Pazar,69%,1.45,42%,2.38,85%,1.18,3.00,27,No,Registro ESPN/SofaScore,,
-17:30,Greece: Super League 1,PAOK,Volos NFC,69%,1.45,46%,2.20,84%,1.19,2.99,1272,Sí,Histórico 5 años,,
-12:15,Malaysia: Super League,Johor Darul Takzim FC,Kuala Lumpur FA,69%,1.45,44%,2.26,83%,1.20,3.06,17,No,Registro ESPN/SofaScore,,
-08:30,Indonesia: Liga 1,Persebaya Surabaya,Persib Bandung,69%,1.46,44%,2.28,85%,1.18,2.87,47,No,Registro ESPN/SofaScore,1 - 3,Fallado
-12:00,Indonesia: Liga 1,PSS Sleman,Persita,69%,1.46,44%,2.28,85%,1.18,2.87,47,No,Registro ESPN/SofaScore,,
-12:30,Germany: 2. Bundesliga,SV Darmstadt 98,Eintracht Braunschweig,69%,1.46,45%,2.22,84%,1.18,2.77,1647,Sí,Histórico 5 años,,
+11:00,Spain: Segunda División RFEF - Group 1,Gernika,Portugalete,70%,1.43,46%,2.17,87%,1.15,2.80,25,No,Registro ESPN/SofaScore,2 - 1,Acertado
+16:00,Spain: Segunda División RFEF - Group 1,Marino de Luanco,Amorebieta,70%,1.43,46%,2.17,87%,1.15,2.80,25,No,Registro ESPN/SofaScore,4 - 0,Fallado
+17:30,Spain: Segunda División RFEF - Group 1,Sestao River,Ourense CF,70%,1.43,46%,2.17,87%,1.15,2.80,25,No,Registro ESPN/SofaScore,,
+18:00,Spain: Segunda División RFEF - Group 1,Gimnástica Torrelavega,Compostela,70%,1.43,46%,2.17,87%,1.15,2.80,25,No,Registro ESPN/SofaScore,,
+17:00,Italy: Serie A,Juventus,Udinese,70%,1.43,46%,2.17,85%,1.17,2.88,2030,Sí,Histórico 5 años,4 - 0,Fallado
+13:00,Greece: Gamma Ethniki - Group 10,Rethymniakos,Giouchtas,70%,1.43,47%,2.14,84%,1.20,3.00,10,No,Registro ESPN/SofaScore (muestra baja),0 - 5,Fallado
+13:00,Greece: Gamma Ethniki - Group 10,Panakrotiriakos,Platanias,70%,1.43,47%,2.14,84%,1.20,3.00,10,No,Registro ESPN/SofaScore (muestra baja),0 - 0,Acertado
+13:00,Greece: Gamma Ethniki - Group 10,Ergotelis,Atsalenios,70%,1.43,47%,2.14,84%,1.20,3.00,10,No,Registro ESPN/SofaScore (muestra baja),2 - 0,Acertado
+13:00,Greece: Gamma Ethniki - Group 10,AE Neapolis,Episkopi,70%,1.43,47%,2.14,84%,1.20,3.00,10,No,Registro ESPN/SofaScore (muestra baja),7 - 2,Fallado
+12:00,Serbia: Prva Liga,Semendrija 1924,TSC Backa Topola,70%,1.44,48%,2.07,80%,1.25,2.76,37,No,Registro ESPN/SofaScore,3 - 0,Acertado
+12:00,Serbia: Prva Liga,FK Vozdovac,Teleoptik,70%,1.44,48%,2.07,80%,1.25,2.76,37,No,Registro ESPN/SofaScore,3 - 2,Fallado
+12:00,Serbia: Prva Liga,Dubočica,Grafičar,70%,1.44,48%,2.07,80%,1.25,2.76,37,No,Registro ESPN/SofaScore,,
+12:15,Malaysia: Super League,Johor Darul Takzim FC,Kuala Lumpur FA,70%,1.44,43%,2.31,84%,1.20,3.06,18,No,Registro ESPN/SofaScore,3 - 0,Acertado
+11:00,Spain: Tercera División RFEF - Group 2,Covadonga,L'Entregu,69%,1.44,47%,2.14,83%,1.20,2.84,25,No,Registro ESPN/SofaScore,2 - 0,Acertado
+11:00,Spain: Tercera División RFEF - Group 2,Ceares,Praviano,69%,1.44,47%,2.14,83%,1.20,2.84,25,No,Registro ESPN/SofaScore,0 - 1,Acertado
+10:00,Greece: Gamma Ethniki - Group 5,Nea Artaki,Diagoras Agias,69%,1.44,49%,2.04,87%,1.14,2.71,7,No,Registro ESPN/SofaScore (muestra baja),4 - 0,Fallado
+13:00,Greece: Gamma Ethniki - Group 5,Thiva,Fokikos,69%,1.44,49%,2.04,87%,1.14,2.71,7,No,Registro ESPN/SofaScore (muestra baja),2 - 2,Fallado
+13:00,Greece: Gamma Ethniki - Group 5,Karystos,A. Schimatari,69%,1.44,49%,2.04,87%,1.14,2.71,7,No,Registro ESPN/SofaScore (muestra baja),2 - 0,Acertado
+13:00,Greece: Gamma Ethniki - Group 5,Asteras Stavros,Kifissos,69%,1.44,49%,2.04,87%,1.14,2.71,7,No,Registro ESPN/SofaScore (muestra baja),1 - 0,Acertado
+11:30,Italy: Serie C - Girone B,Pianese,Reggiana,69%,1.44,47%,2.13,87%,1.15,2.73,48,No,Registro ESPN/SofaScore,2 - 2,Fallado
+16:30,Italy: Serie C - Girone B,Vado,Guidonia Montecelio 1937,69%,1.44,47%,2.13,87%,1.15,2.73,48,No,Registro ESPN/SofaScore,1 - 5,Fallado
+16:30,Italy: Serie C - Girone B,Ostia Mare,Pineto,69%,1.44,47%,2.13,87%,1.15,2.73,48,No,Registro ESPN/SofaScore,0 - 2,Acertado
+12:00,Serbia: Super Liga,Radnicki 1923,FK Partizan,69%,1.45,43%,2.30,84%,1.19,2.97,30,No,Registro ESPN/SofaScore,,
+14:00,Serbia: Super Liga,Mladost Lucani,Zemun,69%,1.45,43%,2.30,84%,1.19,2.97,30,No,Registro ESPN/SofaScore,0 - 2,Acertado
+14:00,Serbia: Super Liga,Macva,Radnik Surdulica,69%,1.45,43%,2.30,84%,1.19,2.97,30,No,Registro ESPN/SofaScore,0 - 1,Acertado
+16:00,Serbia: Super Liga,Vojvodina,Novi Pazar,69%,1.45,43%,2.30,84%,1.19,2.97,30,No,Registro ESPN/SofaScore,2 - 3,Fallado
+17:30,Greece: Super League 1,PAOK,Volos NFC,69%,1.45,46%,2.20,84%,1.19,2.99,1272,Sí,Histórico 5 años,2 - 0,Acertado
+13:30,Italy: Serie D - Girone G,Unipomezia,Afragolese,69%,1.46,48%,2.09,82%,1.22,2.86,37,No,Registro ESPN/SofaScore,4 - 4,Fallado
+13:30,Italy: Serie D - Girone G,Sarrabus Ogliastra,Atletico Lodigiani,69%,1.46,48%,2.09,82%,1.22,2.86,37,No,Registro ESPN/SofaScore,3 - 1,Fallado
+13:30,Italy: Serie D - Girone G,Monastir,Paganese,69%,1.46,48%,2.09,82%,1.22,2.86,37,No,Registro ESPN/SofaScore,3 - 0,Acertado
+13:30,Italy: Serie D - Girone G,Latte Dolce,Sarnese,69%,1.46,48%,2.09,82%,1.22,2.86,37,No,Registro ESPN/SofaScore,2 - 2,Fallado
+13:30,Italy: Serie D - Girone G,Certosa V. Campagnano,Gelbison,69%,1.46,48%,2.09,82%,1.22,2.86,37,No,Registro ESPN/SofaScore,4 - 1,Fallado
+13:30,Italy: Serie D - Girone G,Aranova,Città di Anagni,69%,1.46,48%,2.09,82%,1.22,2.86,37,No,Registro ESPN/SofaScore,2 - 1,Acertado
+13:30,Italy: Serie D - Girone G,Albalonga,Venafro,69%,1.46,48%,2.09,82%,1.22,2.86,37,No,Registro ESPN/SofaScore,1 - 1,Acertado
+14:00,Italy: Serie D - Girone G,Trastevere,Budoni,69%,1.46,48%,2.09,82%,1.22,2.86,37,No,Registro ESPN/SofaScore,2 - 0,Acertado
+12:30,Germany: 2. Bundesliga,SV Darmstadt 98,Eintracht Braunschweig,69%,1.46,45%,2.22,84%,1.18,2.77,1647,Sí,Histórico 5 años,1 - 0,Acertado
 05:00,South-Korea: K League 1,Jeju United FC,Bucheon FC 1995,69%,1.46,44%,2.29,82%,1.22,3.08,13,No,Registro ESPN/SofaScore,,
 05:00,South-Korea: K League 1,FC Anyang,Gwangju FC,69%,1.46,44%,2.29,82%,1.22,3.08,13,No,Registro ESPN/SofaScore,,
-15:00,Portugal: Campeonato de Portugal Prio - Group A,Vinhais,SC Braga B,68%,1.46,44%,2.29,83%,1.21,3.12,17,No,Registro ESPN/SofaScore,,
-15:00,Portugal: Campeonato de Portugal Prio - Group A,Vila Meã,Montalegre,68%,1.46,44%,2.29,83%,1.21,3.12,17,No,Registro ESPN/SofaScore,,
-15:00,Portugal: Campeonato de Portugal Prio - Group A,Tirsense,Ponte da Barca,68%,1.46,44%,2.29,83%,1.21,3.12,17,No,Registro ESPN/SofaScore,,
-15:00,Portugal: Campeonato de Portugal Prio - Group A,Rebordosa,Maia Lidador,68%,1.46,44%,2.29,83%,1.21,3.12,17,No,Registro ESPN/SofaScore,,
-15:00,Portugal: Campeonato de Portugal Prio - Group A,Os Limianos,Bragança,68%,1.46,44%,2.29,83%,1.21,3.12,17,No,Registro ESPN/SofaScore,,
-15:00,Portugal: Campeonato de Portugal Prio - Group A,Celoricense,Brito,68%,1.46,44%,2.29,83%,1.21,3.12,17,No,Registro ESPN/SofaScore,,
-16:15,France: Ligue 1,Rennes,Stade Brestois 29,68%,1.46,46%,2.19,84%,1.19,2.83,1786,No,Histórico 5 años,,
-16:00,Peru: Segunda División,U. San Martin,Deportiva Agropecuaria,68%,1.46,48%,2.08,85%,1.18,3.00,5,No,Registro ESPN/SofaScore (muestra baja),,
-11:30,Spain: Segunda División RFEF - Group 4,Linares Deportivo,Puente Genil,68%,1.47,46%,2.19,80%,1.25,2.96,28,No,Registro ESPN/SofaScore,,
-11:30,Spain: Segunda División RFEF - Group 4,Antoniano,Marbella,68%,1.47,46%,2.19,80%,1.25,2.96,28,No,Registro ESPN/SofaScore,,
-12:00,Spain: Segunda División RFEF - Group 4,Tamaraceite,Badajoz,68%,1.47,46%,2.19,80%,1.25,2.96,28,No,Registro ESPN/SofaScore,,
-17:30,Spain: Segunda División RFEF - Group 4,Ciudad de Lucena,Sevilla Atletico,68%,1.47,46%,2.19,80%,1.25,2.96,28,No,Registro ESPN/SofaScore,,
-11:30,Italy: Serie C - Girone C,Catania,Cavese,68%,1.47,47%,2.13,84%,1.19,2.77,39,No,Registro ESPN/SofaScore,,
-13:30,Italy: Serie C - Girone C,Cosenza,Salernitana,68%,1.47,47%,2.13,84%,1.19,2.77,39,No,Registro ESPN/SofaScore,,
-13:30,Italy: Serie C - Girone C,AZ Picerno,Foggia,68%,1.47,47%,2.13,84%,1.19,2.77,39,No,Registro ESPN/SofaScore,,
-16:30,Italy: Serie C - Girone C,Scafatese,Casarano,68%,1.47,47%,2.13,84%,1.19,2.77,39,No,Registro ESPN/SofaScore,,
-15:00,Belgium: Challenger Pro League,AS Eupen,Seraing United,68%,1.47,40%,2.48,81%,1.23,3.15,13,No,Registro ESPN/SofaScore,,
-15:00,Portugal: Campeonato de Portugal Prio - Group C,UD da Serra,Sertanense,68%,1.48,45%,2.23,81%,1.23,3.08,12,No,Registro ESPN/SofaScore,,
-15:00,Portugal: Campeonato de Portugal Prio - Group C,Naval 1893,Fátima,68%,1.48,45%,2.23,81%,1.23,3.08,12,No,Registro ESPN/SofaScore,,
-15:00,Portugal: Campeonato de Portugal Prio - Group C,Fazendense,Oliveira Hospital,68%,1.48,45%,2.23,81%,1.23,3.08,12,No,Registro ESPN/SofaScore,,
-11:00,Thailand: Thai League 2,Satun,Esan Pattaya,68%,1.48,44%,2.30,83%,1.20,2.96,46,No,Registro ESPN/SofaScore,,
-11:00,Thailand: Thai League 2,Muangthong United,Khon Kaen United,68%,1.48,44%,2.30,83%,1.20,2.96,46,No,Registro ESPN/SofaScore,,
-11:30,Thailand: Thai League 2,Nong Bua Pitchaya,Nakhon Ratchasima FC,68%,1.48,44%,2.30,83%,1.20,2.96,46,No,Registro ESPN/SofaScore,,
-12:00,Thailand: Thai League 2,Chiangmai United,Chainat,68%,1.48,44%,2.30,83%,1.20,2.96,46,No,Registro ESPN/SofaScore,,
-10:30,Malta: Challenge League,Victoria Hotspurs,Zebbug Rangers,68%,1.48,42%,2.37,83%,1.20,3.00,34,No,Registro ESPN/SofaScore,,
-13:00,Malta: Challenge League,Vittoriosa Stars,Zurrieq,68%,1.48,42%,2.37,83%,1.20,3.00,34,No,Registro ESPN/SofaScore,,
-13:00,Malta: Challenge League,Santa Lucía,Sirens,68%,1.48,42%,2.37,83%,1.20,3.00,34,No,Registro ESPN/SofaScore,,
-15:30,Malta: Challenge League,Swieqi United,Fgura United,68%,1.48,42%,2.37,83%,1.20,3.00,34,No,Registro ESPN/SofaScore,,
-15:30,Malta: Challenge League,Mgarr United,Pietà Hotspurs,68%,1.48,42%,2.37,83%,1.20,3.00,34,No,Registro ESPN/SofaScore,,
-18:00,Malta: Challenge League,Tarxien Rainbows,Naxxar Lions,68%,1.48,42%,2.37,83%,1.20,3.00,34,No,Registro ESPN/SofaScore,,
+11:00,Portugal: Segunda Liga,Portimonense,Felgueiras 1932,68%,1.46,47%,2.14,81%,1.23,2.83,29,No,Registro ESPN/SofaScore,0 - 0,Acertado
+14:00,Portugal: Segunda Liga,Vizela,Farense,68%,1.46,47%,2.14,81%,1.23,2.83,29,No,Registro ESPN/SofaScore,,
+18:00,Portugal: Segunda Liga,Torreense,Sporting CP B,68%,1.46,47%,2.14,81%,1.23,2.83,29,No,Registro ESPN/SofaScore,,
+18:00,Portugal: Segunda Liga,Benfica B,Lusitânia Lourosa,68%,1.46,47%,2.14,81%,1.23,2.83,29,No,Registro ESPN/SofaScore,,
+16:15,France: Ligue 1,Rennes,Stade Brestois 29,68%,1.46,46%,2.19,84%,1.19,2.83,1786,No,Histórico 5 años,4 - 3,Fallado
+13:30,Italy: Serie D - Girone I,Siracusa,CastrumFavara,68%,1.46,47%,2.13,85%,1.17,2.77,31,No,Registro ESPN/SofaScore,1 - 0,Acertado
+13:30,Italy: Serie D - Girone I,Modica,Trapani 1905,68%,1.46,47%,2.13,85%,1.17,2.77,31,No,Registro ESPN/SofaScore,,
+13:30,Italy: Serie D - Girone I,Digiesse PraiaTortora,Reggina,68%,1.46,47%,2.13,85%,1.17,2.77,31,No,Registro ESPN/SofaScore,0 - 2,Acertado
+14:00,Italy: Serie D - Girone I,Vigor Lamezia,Vibonese,68%,1.46,47%,2.13,85%,1.17,2.77,31,No,Registro ESPN/SofaScore,0 - 0,Acertado
+14:00,Italy: Serie D - Girone I,Licata,Calcio Avola,68%,1.46,47%,2.13,85%,1.17,2.77,31,No,Registro ESPN/SofaScore,1 - 0,Acertado
+14:00,Italy: Serie D - Girone I,AC Palermo,Ragusa,68%,1.46,47%,2.13,85%,1.17,2.77,31,No,Registro ESPN/SofaScore,4 - 1,Fallado
+14:30,Italy: Serie D - Girone I,Milazzo,Igea Virtus,68%,1.46,47%,2.13,85%,1.17,2.77,31,No,Registro ESPN/SofaScore,2 - 0,Acertado
+11:00,Cambodia: C-League,Svay Rieng,Life Sihanoukville,68%,1.46,42%,2.41,88%,1.14,2.92,24,No,Registro ESPN/SofaScore,2 - 0,Acertado
+11:00,Cambodia: C-League,Phnom Penh Crown,Dangkor Senchey,68%,1.46,42%,2.41,88%,1.14,2.92,24,No,Registro ESPN/SofaScore,2 - 1,Acertado
+11:00,Cambodia: C-League,National Defense,Kirivong Sok Sen Chey,68%,1.46,42%,2.41,88%,1.14,2.92,24,No,Registro ESPN/SofaScore,1 - 0,Acertado
+11:00,Cambodia: C-League,Boeung Ket,Kompong Dewa,68%,1.46,42%,2.41,88%,1.14,2.92,24,No,Registro ESPN/SofaScore,1 - 3,Fallado
+12:00,Germany: Regionalliga - Nordost,BFC Preussen,Chemnitzer FC,68%,1.46,45%,2.20,87%,1.15,2.85,26,No,Registro ESPN/SofaScore,0 - 2,Acertado
+13:00,Germany: Regionalliga - Nordost,FC Carl Zeiss Jena,SV Babelsberg 03,68%,1.46,45%,2.20,87%,1.15,2.85,26,No,Registro ESPN/SofaScore,2 - 2,Fallado
+13:00,Germany: Regionalliga - Nordost,BSG Chemie Leipzig,BFC Dynamo,68%,1.46,45%,2.20,87%,1.15,2.85,26,No,Registro ESPN/SofaScore,2 - 2,Fallado
+15:00,Portugal: Campeonato de Portugal Prio - Group C,UD da Serra,Sertanense,68%,1.47,45%,2.25,83%,1.20,3.00,15,No,Registro ESPN/SofaScore,3 - 0,Acertado
+15:00,Portugal: Campeonato de Portugal Prio - Group C,Naval 1893,Fátima,68%,1.47,45%,2.25,83%,1.20,3.00,15,No,Registro ESPN/SofaScore,1 - 0,Acertado
+15:00,Portugal: Campeonato de Portugal Prio - Group C,Fazendense,Oliveira Hospital,68%,1.47,45%,2.25,83%,1.20,3.00,15,No,Registro ESPN/SofaScore,2 - 2,Fallado
+11:00,Thailand: Thai League 2,Satun,Esan Pattaya,68%,1.47,43%,2.34,83%,1.21,2.96,50,No,Registro ESPN/SofaScore,2 - 1,Acertado
+11:00,Thailand: Thai League 2,Muangthong United,Khon Kaen United,68%,1.47,43%,2.34,83%,1.21,2.96,50,No,Registro ESPN/SofaScore,3 - 0,Acertado
+11:30,Thailand: Thai League 2,Nong Bua Pitchaya,Nakhon Ratchasima FC,68%,1.47,43%,2.34,83%,1.21,2.96,50,No,Registro ESPN/SofaScore,3 - 2,Fallado
+12:00,Thailand: Thai League 2,Chiangmai United,Chainat,68%,1.47,43%,2.34,83%,1.21,2.96,50,No,Registro ESPN/SofaScore,1 - 0,Acertado
+16:00,Andorra: 1a Divisió,Inter Club d'Escaldes,FC Santa Coloma,68%,1.48,47%,2.11,84%,1.19,3.00,11,No,Registro ESPN/SofaScore (muestra baja),0 - 2,Acertado
+19:00,Andorra: 1a Divisió,Ordino,Carroi,68%,1.48,47%,2.11,84%,1.19,3.00,11,No,Registro ESPN/SofaScore (muestra baja),,
+08:30,Indonesia: Liga 1,Persebaya Surabaya,Persib Bandung,68%,1.48,43%,2.32,84%,1.19,2.92,48,No,Registro ESPN/SofaScore,1 - 3,Fallado
+12:00,Indonesia: Liga 1,PSS Sleman,Persita,68%,1.48,43%,2.32,84%,1.19,2.92,48,No,Registro ESPN/SofaScore,3 - 2,Fallado
 19:00,Ecuador: Liga Pro,Tecnico Universitario,Orense SC,68%,1.48,45%,2.22,85%,1.18,2.92,26,No,Registro ESPN/SofaScore,,
 19:00,Ecuador: Liga Pro,Deportivo Cuenca,Delfin SC,68%,1.48,45%,2.22,85%,1.18,2.92,26,No,Registro ESPN/SofaScore,,
 21:30,Ecuador: Liga Pro,Barcelona SC,Macara,68%,1.48,45%,2.22,85%,1.18,2.92,26,No,Registro ESPN/SofaScore,,
-15:15,Spain: Segunda División,Castellón,Almeria,68%,1.48,46%,2.20,83%,1.20,3.15,2483,Sí,Histórico 5 años,,
-11:30,Italy: Serie C - Girone A,Treviso,Arzignano Valchiampo,67%,1.48,47%,2.11,85%,1.18,2.63,38,No,Registro ESPN/SofaScore,,
-13:30,Italy: Serie C - Girone A,Trento,Renate,67%,1.48,47%,2.11,85%,1.18,2.63,38,No,Registro ESPN/SofaScore,,
-13:30,Italy: Serie C - Girone A,Giana Erminio,Novara,67%,1.48,47%,2.11,85%,1.18,2.63,38,No,Registro ESPN/SofaScore,,
-13:30,Italy: Serie C - Girone A,Folgore Caratese,Albinoleffe,67%,1.48,47%,2.11,85%,1.18,2.63,38,No,Registro ESPN/SofaScore,,
-16:30,Italy: Serie C - Girone A,Lecco,Ospitaletto,67%,1.48,47%,2.11,85%,1.18,2.63,38,No,Registro ESPN/SofaScore,,
-16:30,Italy: Serie C - Girone A,Alcione,Pergolettese,67%,1.48,47%,2.11,85%,1.18,2.63,38,No,Registro ESPN/SofaScore,,
-11:00,Spain: Tercera División RFEF - Group 2,Covadonga,L'Entregu,67%,1.48,45%,2.21,82%,1.22,2.96,23,No,Registro ESPN/SofaScore,,
-11:00,Spain: Tercera División RFEF - Group 2,Ceares,Praviano,67%,1.48,45%,2.21,82%,1.22,2.96,23,No,Registro ESPN/SofaScore,,
-11:00,Cambodia: C-League,Svay Rieng,Life Sihanoukville,67%,1.49,40%,2.50,87%,1.15,3.00,20,No,Registro ESPN/SofaScore,,
-11:00,Cambodia: C-League,Phnom Penh Crown,Dangkor Senchey,67%,1.49,40%,2.50,87%,1.15,3.00,20,No,Registro ESPN/SofaScore,,
-11:00,Cambodia: C-League,National Defense,Kirivong Sok Sen Chey,67%,1.49,40%,2.50,87%,1.15,3.00,20,No,Registro ESPN/SofaScore,,
-11:00,Cambodia: C-League,Boeung Ket,Kompong Dewa,67%,1.49,40%,2.50,87%,1.15,3.00,20,No,Registro ESPN/SofaScore,,
-11:00,Portugal: Segunda Liga,Portimonense,Felgueiras 1932,67%,1.49,46%,2.18,80%,1.24,2.93,28,No,Registro ESPN/SofaScore,,
-14:00,Portugal: Segunda Liga,Vizela,Farense,67%,1.49,46%,2.18,80%,1.24,2.93,28,No,Registro ESPN/SofaScore,,
-18:00,Portugal: Segunda Liga,Torreense,Sporting CP B,67%,1.49,46%,2.18,80%,1.24,2.93,28,No,Registro ESPN/SofaScore,,
-18:00,Portugal: Segunda Liga,Benfica B,Lusitânia Lourosa,67%,1.49,46%,2.18,80%,1.24,2.93,28,No,Registro ESPN/SofaScore,,
-13:00,Netherlands: Derde Divisie,Gemert,EVV,67%,1.50,46%,2.16,86%,1.16,2.80,20,No,Registro ESPN/SofaScore,,
-13:00,Netherlands: Derde Divisie,ADO '20,Hollandia,67%,1.50,46%,2.16,86%,1.16,2.80,20,No,Registro ESPN/SofaScore,,
-13:30,Netherlands: Derde Divisie,GOES,TOGB,67%,1.50,46%,2.16,86%,1.16,2.80,20,No,Registro ESPN/SofaScore,,
-12:30,Germany: 2. Bundesliga,FC St. Pauli,1. FC Heidenheim,66%,1.50,43%,2.33,83%,1.20,2.92,1647,Sí,Histórico 5 años,,
-10:00,Romania: Liga II,FC Bacau,Chindia Targoviste,66%,1.51,44%,2.25,82%,1.22,2.98,46,No,Registro ESPN/SofaScore,,
-13:15,Hungary: NB I,Zalaegerszegi TE,Gyori ETO FC,66%,1.51,42%,2.39,86%,1.17,3.00,25,No,Registro ESPN/SofaScore,,
-15:30,Hungary: NB I,Puskas Academy,Vasas,66%,1.51,42%,2.39,86%,1.17,3.00,25,No,Registro ESPN/SofaScore,,
-18:00,Hungary: NB I,Budapest Honved,Ferencvarosi TC,66%,1.51,42%,2.39,86%,1.17,3.00,25,No,Registro ESPN/SofaScore,,
-14:00,England: Premier League,Newcastle,Sunderland,66%,1.51,44%,2.27,83%,1.21,2.92,2029,Sí,Histórico 5 años,,
-13:00,Denmark: Superliga,FC Nordsjaelland,Lyngby,66%,1.51,45%,2.21,81%,1.23,2.95,21,No,Registro ESPN/SofaScore,,
-13:00,Denmark: Superliga,FC Midtjylland,Silkeborg,66%,1.51,45%,2.21,81%,1.23,2.95,21,No,Registro ESPN/SofaScore,,
-15:00,Denmark: Superliga,Brondby,Odense,66%,1.51,45%,2.21,81%,1.23,2.95,21,No,Registro ESPN/SofaScore,,
-17:00,Denmark: Superliga,AC Horsens,FC Copenhagen,66%,1.51,45%,2.21,81%,1.23,2.95,21,No,Registro ESPN/SofaScore,,
-16:00,Andorra: 1a Divisió,Inter Club d'Escaldes,FC Santa Coloma,66%,1.52,46%,2.16,83%,1.21,3.10,10,No,Registro ESPN/SofaScore (muestra baja),,
-19:00,Andorra: 1a Divisió,Ordino,Carroi,66%,1.52,46%,2.16,83%,1.21,3.10,10,No,Registro ESPN/SofaScore (muestra baja),,
-11:15,Poland: Ekstraklasa,Radomiak Radom,Raków Częstochowa,66%,1.53,41%,2.41,86%,1.16,2.96,26,No,Registro ESPN/SofaScore,,
-13:45,Poland: Ekstraklasa,Pogon Szczecin,Gornik Zabrze,66%,1.53,41%,2.41,86%,1.16,2.96,26,No,Registro ESPN/SofaScore,,
-16:30,Poland: Ekstraklasa,Piast Gliwice,Jagiellonia,66%,1.53,41%,2.41,86%,1.16,2.96,26,No,Registro ESPN/SofaScore,,
-13:30,Italy: Serie D - Girone I,Siracusa,CastrumFavara,65%,1.55,43%,2.30,84%,1.19,3.00,25,No,Registro ESPN/SofaScore,,
-13:30,Italy: Serie D - Girone I,Modica,Trapani 1905,65%,1.55,43%,2.30,84%,1.19,3.00,25,No,Registro ESPN/SofaScore,,
-13:30,Italy: Serie D - Girone I,Digiesse PraiaTortora,Reggina,65%,1.55,43%,2.30,84%,1.19,3.00,25,No,Registro ESPN/SofaScore,,
-14:00,Italy: Serie D - Girone I,Vigor Lamezia,Vibonese,65%,1.55,43%,2.30,84%,1.19,3.00,25,No,Registro ESPN/SofaScore,,
-14:00,Italy: Serie D - Girone I,Licata,Calcio Avola,65%,1.55,43%,2.30,84%,1.19,3.00,25,No,Registro ESPN/SofaScore,,
-14:00,Italy: Serie D - Girone I,AC Palermo,Ragusa,65%,1.55,43%,2.30,84%,1.19,3.00,25,No,Registro ESPN/SofaScore,,
-14:30,Italy: Serie D - Girone I,Milazzo,Igea Virtus,65%,1.55,43%,2.30,84%,1.19,3.00,25,No,Registro ESPN/SofaScore,,
-13:00,Turkey: Süper Lig,Beşiktaş,Samsunspor,65%,1.55,41%,2.41,81%,1.24,3.14,1867,Sí,Histórico 5 años,,
-12:00,Bulgaria: Second League,Rilski Sportist,Fratria,64%,1.56,41%,2.43,82%,1.23,3.18,33,No,Registro ESPN/SofaScore,,
-12:00,Bulgaria: Second League,Marek,Spartak Pleven,64%,1.56,41%,2.43,82%,1.23,3.18,33,No,Registro ESPN/SofaScore,,
-13:30,Austria: Bundesliga,Wolfsberger AC,Austria Lustenau,64%,1.57,39%,2.59,76%,1.32,3.35,23,No,Registro ESPN/SofaScore,,
-13:30,Austria: Bundesliga,Ried,WSG Wattens,64%,1.57,39%,2.59,76%,1.32,3.35,23,No,Registro ESPN/SofaScore,,
-16:00,Austria: Bundesliga,Sturm Graz,Austria Vienna,64%,1.57,39%,2.59,76%,1.32,3.35,23,No,Registro ESPN/SofaScore,,
-14:00,Croatia: HNL,NK Varazdin,HNK Gorica,64%,1.57,43%,2.35,82%,1.23,3.15,20,No,Registro ESPN/SofaScore,,
-17:00,Croatia: HNL,Dinamo Zagreb,NK Osijek,64%,1.57,43%,2.35,82%,1.23,3.15,20,No,Registro ESPN/SofaScore,,
-12:00,Kosovo: Superliga,Vushtrria,Feronikeli,64%,1.57,44%,2.29,82%,1.22,3.00,18,No,Registro ESPN/SofaScore,,
-12:00,Kosovo: Superliga,Llapi,Drenica Skënderaj,64%,1.57,44%,2.29,82%,1.22,3.00,18,No,Registro ESPN/SofaScore,,
-12:00,Kosovo: Superliga,Ballkani,Malisheva,64%,1.57,44%,2.29,82%,1.22,3.00,18,No,Registro ESPN/SofaScore,,
-12:00,Czech-Republic: Czech Liga,Bohemians 1905,Zlin,63%,1.58,41%,2.42,83%,1.20,2.91,32,No,Registro ESPN/SofaScore,,
-14:00,Czech-Republic: Czech Liga,Plzen,Teplice,63%,1.58,41%,2.42,83%,1.20,2.91,32,No,Registro ESPN/SofaScore,,
-17:00,Czech-Republic: Czech Liga,Baník Ostrava,Hradec Králové,63%,1.58,41%,2.42,83%,1.20,2.91,32,No,Registro ESPN/SofaScore,,
-09:30,Austria: 2. Liga,Austria Vienna (Am),Admira Wacker,63%,1.58,35%,2.86,80%,1.25,3.28,18,No,Registro ESPN/SofaScore,,
-17:00,USA: Major League Soccer,Charlotte,FC Cincinnati,63%,1.59,40%,2.51,82%,1.21,3.07,45,No,Registro ESPN/SofaScore,,
-20:30,USA: Major League Soccer,FC Dallas,St. Louis City,63%,1.59,40%,2.51,82%,1.21,3.07,45,No,Registro ESPN/SofaScore,,
-23:30,USA: Major League Soccer,Vancouver Whitecaps,San Jose Earthquakes,63%,1.59,40%,2.51,82%,1.21,3.07,45,No,Registro ESPN/SofaScore,,
+15:15,Spain: Segunda División,Castellón,Almeria,68%,1.48,46%,2.20,83%,1.20,3.15,2483,Sí,Histórico 5 años,2 - 0,Acertado
+13:00,Netherlands: Derde Divisie,Gemert,EVV,67%,1.48,47%,2.12,87%,1.15,2.74,23,No,Registro ESPN/SofaScore,2 - 0,Acertado
+13:00,Netherlands: Derde Divisie,ADO '20,Hollandia,67%,1.48,47%,2.12,87%,1.15,2.74,23,No,Registro ESPN/SofaScore,1 - 0,Acertado
+13:30,Netherlands: Derde Divisie,GOES,TOGB,67%,1.48,47%,2.12,87%,1.15,2.74,23,No,Registro ESPN/SofaScore,3 - 1,Fallado
+11:30,Italy: Serie C - Girone A,Treviso,Arzignano Valchiampo,67%,1.49,48%,2.10,86%,1.16,2.60,42,No,Registro ESPN/SofaScore,2 - 2,Fallado
+13:30,Italy: Serie C - Girone A,Trento,Renate,67%,1.49,48%,2.10,86%,1.16,2.60,42,No,Registro ESPN/SofaScore,0 - 4,Fallado
+13:30,Italy: Serie C - Girone A,Giana Erminio,Novara,67%,1.49,48%,2.10,86%,1.16,2.60,42,No,Registro ESPN/SofaScore,0 - 1,Acertado
+13:30,Italy: Serie C - Girone A,Folgore Caratese,Albinoleffe,67%,1.49,48%,2.10,86%,1.16,2.60,42,No,Registro ESPN/SofaScore,,
+16:30,Italy: Serie C - Girone A,Lecco,Ospitaletto,67%,1.49,48%,2.10,86%,1.16,2.60,42,No,Registro ESPN/SofaScore,,
+16:30,Italy: Serie C - Girone A,Alcione,Pergolettese,67%,1.49,48%,2.10,86%,1.16,2.60,42,No,Registro ESPN/SofaScore,0 - 0,Acertado
+10:00,Romania: Liga II,FC Bacau,Chindia Targoviste,67%,1.49,45%,2.22,82%,1.21,2.96,47,No,Registro ESPN/SofaScore,0 - 2,Acertado
+12:30,Germany: 2. Bundesliga,FC St. Pauli,1. FC Heidenheim,66%,1.50,43%,2.33,83%,1.20,2.92,1647,Sí,Histórico 5 años,2 - 1,Acertado
+14:00,England: Premier League,Newcastle,Sunderland,66%,1.51,44%,2.27,83%,1.21,2.92,2029,Sí,Histórico 5 años,0 - 1,Acertado
+14:00,San-Marino: Campionato,Virtus,Murata,66%,1.51,38%,2.63,82%,1.22,3.32,34,No,Registro ESPN/SofaScore,2 - 2,Fallado
+14:00,San-Marino: Campionato,La Fiorita,Tre Fiori,66%,1.51,38%,2.63,82%,1.22,3.32,34,No,Registro ESPN/SofaScore,2 - 1,Acertado
+14:00,San-Marino: Campionato,Juvenes / Dogana,Domagnano,66%,1.51,38%,2.63,82%,1.22,3.32,34,No,Registro ESPN/SofaScore,3 - 2,Fallado
+14:00,San-Marino: Campionato,Folgore,Cosmos,66%,1.51,38%,2.63,82%,1.22,3.32,34,No,Registro ESPN/SofaScore,4 - 0,Fallado
+17:30,San-Marino: Campionato,Fiorentino,San Giovanni,66%,1.51,38%,2.63,82%,1.22,3.32,34,No,Registro ESPN/SofaScore,,
+12:00,Bulgaria: Second League,Rilski Sportist,Fratria,66%,1.52,42%,2.39,82%,1.21,3.11,35,No,Registro ESPN/SofaScore,0 - 1,Acertado
+12:00,Bulgaria: Second League,Marek,Spartak Pleven,66%,1.52,42%,2.39,82%,1.21,3.11,35,No,Registro ESPN/SofaScore,2 - 1,Acertado
+09:30,Austria: 2. Liga,Austria Vienna (Am),Admira Wacker,65%,1.53,38%,2.65,82%,1.23,3.11,19,No,Registro ESPN/SofaScore,0 - 0,Acertado
+10:30,Malta: Challenge League,Victoria Hotspurs,Zebbug Rangers,65%,1.54,41%,2.42,80%,1.25,3.08,39,No,Registro ESPN/SofaScore,3 - 2,Fallado
+13:00,Malta: Challenge League,Vittoriosa Stars,Zurrieq,65%,1.54,41%,2.42,80%,1.25,3.08,39,No,Registro ESPN/SofaScore,0 - 0,Acertado
+13:00,Malta: Challenge League,Santa Lucía,Sirens,65%,1.54,41%,2.42,80%,1.25,3.08,39,No,Registro ESPN/SofaScore,1 - 0,Acertado
+15:30,Malta: Challenge League,Swieqi United,Fgura United,65%,1.54,41%,2.42,80%,1.25,3.08,39,No,Registro ESPN/SofaScore,4 - 2,Fallado
+15:30,Malta: Challenge League,Mgarr United,Pietà Hotspurs,65%,1.54,41%,2.42,80%,1.25,3.08,39,No,Registro ESPN/SofaScore,5 - 1,Fallado
+18:00,Malta: Challenge League,Tarxien Rainbows,Naxxar Lions,65%,1.54,41%,2.42,80%,1.25,3.08,39,No,Registro ESPN/SofaScore,,
+15:00,Belgium: Challenger Pro League,AS Eupen,Seraing United,65%,1.54,38%,2.61,78%,1.28,3.29,14,No,Registro ESPN/SofaScore,3 - 2,Fallado
+11:15,Poland: Ekstraklasa,Radomiak Radom,Raków Częstochowa,65%,1.54,41%,2.42,85%,1.18,3.00,28,No,Registro ESPN/SofaScore,0 - 5,Fallado
+13:45,Poland: Ekstraklasa,Pogon Szczecin,Gornik Zabrze,65%,1.54,41%,2.42,85%,1.18,3.00,28,No,Registro ESPN/SofaScore,0 - 2,Acertado
+16:30,Poland: Ekstraklasa,Piast Gliwice,Jagiellonia,65%,1.54,41%,2.42,85%,1.18,3.00,28,No,Registro ESPN/SofaScore,,
+13:00,Turkey: Süper Lig,Beşiktaş,Samsunspor,65%,1.55,41%,2.41,81%,1.24,3.14,1867,Sí,Histórico 5 años,6 - 2,Fallado
+12:00,Kosovo: Superliga,Vushtrria,Feronikeli,63%,1.58,45%,2.24,81%,1.24,3.05,21,No,Registro ESPN/SofaScore,1 - 5,Fallado
+12:00,Kosovo: Superliga,Llapi,Drenica Skënderaj,63%,1.58,45%,2.24,81%,1.24,3.05,21,No,Registro ESPN/SofaScore,1 - 1,Acertado
+12:00,Kosovo: Superliga,Ballkani,Malisheva,63%,1.58,45%,2.24,81%,1.24,3.05,21,No,Registro ESPN/SofaScore,1 - 1,Acertado
+13:00,Denmark: Superliga,FC Nordsjaelland,Lyngby,63%,1.58,44%,2.28,83%,1.21,2.96,25,No,Registro ESPN/SofaScore,0 - 0,Acertado
+13:00,Denmark: Superliga,FC Midtjylland,Silkeborg,63%,1.58,44%,2.28,83%,1.21,2.96,25,No,Registro ESPN/SofaScore,3 - 1,Fallado
+15:00,Denmark: Superliga,Brondby,Odense,63%,1.58,44%,2.28,83%,1.21,2.96,25,No,Registro ESPN/SofaScore,2 - 2,Fallado
+17:00,Denmark: Superliga,AC Horsens,FC Copenhagen,63%,1.58,44%,2.28,83%,1.21,2.96,25,No,Registro ESPN/SofaScore,2 - 2,Fallado
+13:00,Switzerland: Challenge League,Rapperswil,Neuchatel Xamax FC,63%,1.59,45%,2.24,80%,1.25,3.12,16,No,Registro ESPN/SofaScore,1 - 1,Acertado
+13:00,Switzerland: Challenge League,FC WIL 1900,Étoile Carouge,63%,1.59,45%,2.24,80%,1.25,3.12,16,No,Registro ESPN/SofaScore,2 - 0,Acertado
+14:00,Croatia: HNL,NK Varazdin,HNK Gorica,63%,1.59,43%,2.35,80%,1.25,3.18,22,No,Registro ESPN/SofaScore,0 - 0,Acertado
+17:00,Croatia: HNL,Dinamo Zagreb,NK Osijek,63%,1.59,43%,2.35,80%,1.25,3.18,22,No,Registro ESPN/SofaScore,7 - 0,Fallado
 04:00,Australia: Australian Championship,Broadmeadow Magic,South Melbourne,63%,1.59,40%,2.51,77%,1.30,3.25,20,No,Registro ESPN/SofaScore,,
+13:15,Hungary: NB I,Zalaegerszegi TE,Gyori ETO FC,63%,1.59,39%,2.55,83%,1.20,3.15,27,No,Registro ESPN/SofaScore,2 - 2,Fallado
+15:30,Hungary: NB I,Puskas Academy,Vasas,63%,1.59,39%,2.55,83%,1.20,3.15,27,No,Registro ESPN/SofaScore,2 - 4,Fallado
+18:00,Hungary: NB I,Budapest Honved,Ferencvarosi TC,63%,1.59,39%,2.55,83%,1.20,3.15,27,No,Registro ESPN/SofaScore,,
 20:00,Bolivia: Primera División,Guabirá,ABB,63%,1.59,42%,2.37,79%,1.26,3.11,37,No,Registro ESPN/SofaScore,,
 20:00,Bolivia: Primera División,Bolívar,Aurora,63%,1.59,42%,2.37,79%,1.26,3.11,37,No,Registro ESPN/SofaScore,,
 20:00,Bolivia: Primera División,Always Ready,Gualberto Villarroel SJ,63%,1.59,42%,2.37,79%,1.26,3.11,37,No,Registro ESPN/SofaScore,,
-13:30,Italy: Serie D - Girone B,Villa Valle,Rovato Vertovese,63%,1.60,46%,2.19,79%,1.27,2.96,24,No,Registro ESPN/SofaScore,,
-13:30,Italy: Serie D - Girone B,Scanzorosciate,Virtus Verona,63%,1.60,46%,2.19,79%,1.27,2.96,24,No,Registro ESPN/SofaScore,,
-13:30,Italy: Serie D - Girone B,Real Calepina,Leon,63%,1.60,46%,2.19,79%,1.27,2.96,24,No,Registro ESPN/SofaScore,,
-13:30,Italy: Serie D - Girone B,Pro Palazzolo,Virtus Ciserano Bergamo,63%,1.60,46%,2.19,79%,1.27,2.96,24,No,Registro ESPN/SofaScore,,
-13:30,Italy: Serie D - Girone B,Piacenza,Pavonese,63%,1.60,46%,2.19,79%,1.27,2.96,24,No,Registro ESPN/SofaScore,,
-13:30,Italy: Serie D - Girone B,Fiorenzuola,Tritium,63%,1.60,46%,2.19,79%,1.27,2.96,24,No,Registro ESPN/SofaScore,,
-17:00,Italy: Serie D - Girone B,Caldiero Terme,Chievo,63%,1.60,46%,2.19,79%,1.27,2.96,24,No,Registro ESPN/SofaScore,,
-12:15,England: FA Cup,Salisbury,Blackpool,62%,1.62,38%,2.60,77%,1.29,3.36,28,No,Registro ESPN/SofaScore,,
-14:30,England: FA Cup,AFC Fylde,Luton,62%,1.62,38%,2.60,77%,1.29,3.36,28,No,Registro ESPN/SofaScore,,
-15:15,England: FA Cup,Crewe,Plymouth,62%,1.62,38%,2.60,77%,1.29,3.36,28,No,Registro ESPN/SofaScore,,
-17:30,England: FA Cup,Plymouth Parkway,Barnet,62%,1.62,38%,2.60,77%,1.29,3.36,28,No,Registro ESPN/SofaScore,,
+16:00,Peru: Segunda División,U. San Martin,Deportiva Agropecuaria,63%,1.60,45%,2.20,79%,1.27,3.33,6,No,Registro ESPN/SofaScore (muestra baja),4 - 1,Fallado
+17:00,USA: Major League Soccer,Charlotte,FC Cincinnati,62%,1.61,39%,2.55,82%,1.21,3.09,46,No,Registro ESPN/SofaScore,3 - 1,Fallado
+20:30,USA: Major League Soccer,FC Dallas,St. Louis City,62%,1.61,39%,2.55,82%,1.21,3.09,46,No,Registro ESPN/SofaScore,,
+23:30,USA: Major League Soccer,Vancouver Whitecaps,San Jose Earthquakes,62%,1.61,39%,2.55,82%,1.21,3.09,46,No,Registro ESPN/SofaScore,,
+11:00,Spain: Segunda División RFEF - Group 5,Navalcarnero,Calvo Sotelo,62%,1.61,41%,2.45,84%,1.18,3.00,34,No,Registro ESPN/SofaScore,3 - 0,Acertado
+11:00,Spain: Segunda División RFEF - Group 5,Atlético Paso,Gimnástica Segoviana,62%,1.61,41%,2.45,84%,1.18,3.00,34,No,Registro ESPN/SofaScore,1 - 1,Acertado
+16:00,Spain: Segunda División RFEF - Group 5,Real Ávila,Atlético Tordesillas,62%,1.61,41%,2.45,84%,1.18,3.00,34,No,Registro ESPN/SofaScore,1 - 0,Acertado
+16:00,Spain: Segunda División RFEF - Group 5,CF Talavera,Guadalajara,62%,1.61,41%,2.45,84%,1.18,3.00,34,No,Registro ESPN/SofaScore,0 - 0,Acertado
+17:00,Spain: Segunda División RFEF - Group 5,Conquense,SS Reyes,62%,1.61,41%,2.45,84%,1.18,3.00,34,No,Registro ESPN/SofaScore,1 - 0,Acertado
+13:30,Italy: Serie D - Girone B,Villa Valle,Rovato Vertovese,62%,1.62,46%,2.18,80%,1.26,2.93,30,No,Registro ESPN/SofaScore,3 - 1,Fallado
+13:30,Italy: Serie D - Girone B,Scanzorosciate,Virtus Verona,62%,1.62,46%,2.18,80%,1.26,2.93,30,No,Registro ESPN/SofaScore,,
+13:30,Italy: Serie D - Girone B,Real Calepina,Leon,62%,1.62,46%,2.18,80%,1.26,2.93,30,No,Registro ESPN/SofaScore,4 - 0,Fallado
+13:30,Italy: Serie D - Girone B,Pro Palazzolo,Virtus Ciserano Bergamo,62%,1.62,46%,2.18,80%,1.26,2.93,30,No,Registro ESPN/SofaScore,1 - 0,Acertado
+13:30,Italy: Serie D - Girone B,Piacenza,Pavonese,62%,1.62,46%,2.18,80%,1.26,2.93,30,No,Registro ESPN/SofaScore,2 - 0,Acertado
+13:30,Italy: Serie D - Girone B,Fiorenzuola,Tritium,62%,1.62,46%,2.18,80%,1.26,2.93,30,No,Registro ESPN/SofaScore,0 - 1,Acertado
+17:00,Italy: Serie D - Girone B,Caldiero Terme,Chievo,62%,1.62,46%,2.18,80%,1.26,2.93,30,No,Registro ESPN/SofaScore,3 - 2,Fallado
+11:00,Thailand: Thai League 1,Chiangrai United,Ayutthaya FC,62%,1.62,36%,2.78,79%,1.26,3.30,33,No,Registro ESPN/SofaScore,1 - 1,Acertado
+11:30,Thailand: Thai League 1,Ratchaburi,Uthai Thani,62%,1.62,36%,2.78,79%,1.26,3.30,33,No,Registro ESPN/SofaScore,2 - 2,Fallado
+12:00,Thailand: Thai League 1,Buriram United,Port FC,62%,1.62,36%,2.78,79%,1.26,3.30,33,No,Registro ESPN/SofaScore,1 - 1,Acertado
+12:00,Czech-Republic: Czech Liga,Bohemians 1905,Zlin,62%,1.62,41%,2.47,81%,1.24,2.97,35,No,Registro ESPN/SofaScore,4 - 1,Fallado
+14:00,Czech-Republic: Czech Liga,Plzen,Teplice,62%,1.62,41%,2.47,81%,1.24,2.97,35,No,Registro ESPN/SofaScore,3 - 2,Fallado
+17:00,Czech-Republic: Czech Liga,Baník Ostrava,Hradec Králové,62%,1.62,41%,2.47,81%,1.24,2.97,35,No,Registro ESPN/SofaScore,0 - 1,Acertado
 20:00,Jamaica: Premier League,Tru-Juice,Arnett Gardens,61%,1.63,42%,2.37,80%,1.25,3.38,8,No,Registro ESPN/SofaScore (muestra baja),,
 20:00,Jamaica: Premier League,Tivoli Gardens,Waterhouse,61%,1.63,42%,2.37,80%,1.25,3.38,8,No,Registro ESPN/SofaScore (muestra baja),,
 20:00,Jamaica: Premier League,Montego Bay United,Treasure Beach,61%,1.63,42%,2.37,80%,1.25,3.38,8,No,Registro ESPN/SofaScore (muestra baja),,
-11:00,Thailand: Thai League 1,Chiangrai United,Ayutthaya FC,61%,1.64,34%,2.93,78%,1.28,3.37,30,No,Registro ESPN/SofaScore,,
-11:30,Thailand: Thai League 1,Ratchaburi,Uthai Thani,61%,1.64,34%,2.93,78%,1.28,3.37,30,No,Registro ESPN/SofaScore,,
-12:00,Thailand: Thai League 1,Buriram United,Port FC,61%,1.64,34%,2.93,78%,1.28,3.37,30,No,Registro ESPN/SofaScore,,
-16:00,Israel: Liga Alef,Maccabi K. Ata Bialik,Tzeirey Tamra,61%,1.65,38%,2.65,78%,1.28,3.39,41,No,Registro ESPN/SofaScore,,
-16:15,Israel: Liga Alef,Holon Yermiyahu,Hapoel Azor,61%,1.65,38%,2.65,78%,1.28,3.39,41,No,Registro ESPN/SofaScore,,
+13:30,Austria: Bundesliga,Wolfsberger AC,Austria Lustenau,61%,1.64,37%,2.68,73%,1.38,3.46,26,No,Registro ESPN/SofaScore,5 - 1,Fallado
+13:30,Austria: Bundesliga,Ried,WSG Wattens,61%,1.64,37%,2.68,73%,1.38,3.46,26,No,Registro ESPN/SofaScore,4 - 2,Fallado
+16:00,Austria: Bundesliga,Sturm Graz,Austria Vienna,61%,1.64,37%,2.68,73%,1.38,3.46,26,No,Registro ESPN/SofaScore,1 - 0,Acertado
 01:30,Peru: Primera División,Universitario,Sport Huancayo,60%,1.66,44%,2.28,77%,1.30,3.10,30,No,Registro ESPN/SofaScore,,
-13:00,Switzerland: Challenge League,Rapperswil,Neuchatel Xamax FC,60%,1.67,41%,2.45,78%,1.28,3.29,14,No,Registro ESPN/SofaScore,,
-13:00,Switzerland: Challenge League,FC WIL 1900,Étoile Carouge,60%,1.67,41%,2.45,78%,1.28,3.29,14,No,Registro ESPN/SofaScore,,
-16:00,Turkey: Süper Lig,Trabzonspor,Çorum FK,60%,1.67,37%,2.69,77%,1.30,3.50,1867,Sí,Histórico 5 años,,
-12:30,Germany: 2. Bundesliga,VfL Wolfsburg,1. FC Magdeburg,60%,1.68,36%,2.76,77%,1.29,3.44,1647,Sí,Histórico 5 años,,
-13:30,Netherlands: Eerste Divisie,Heracles,Emmen,59%,1.68,33%,3.07,74%,1.35,3.51,43,No,Registro ESPN/SofaScore,,
-13:30,Netherlands: Eerste Divisie,FC Eindhoven,Roda,59%,1.68,33%,3.07,74%,1.35,3.51,43,No,Registro ESPN/SofaScore,,
-15:45,Netherlands: Eerste Divisie,NAC Breda,FC Volendam,59%,1.68,33%,3.07,74%,1.35,3.51,43,No,Registro ESPN/SofaScore,,
-15:45,Netherlands: Eerste Divisie,Den Bosch,Jong Ajax,59%,1.68,33%,3.07,74%,1.35,3.51,43,No,Registro ESPN/SofaScore,,
-16:00,Norway: 1. Division,Kongsvinger,Stabaek,58%,1.71,34%,2.90,82%,1.22,3.33,18,No,Registro ESPN/SofaScore,,
+16:00,Turkey: Süper Lig,Trabzonspor,Çorum FK,60%,1.67,37%,2.69,77%,1.30,3.50,1867,Sí,Histórico 5 años,3 - 0,Acertado
+12:30,Germany: 2. Bundesliga,VfL Wolfsburg,1. FC Magdeburg,60%,1.68,36%,2.76,77%,1.29,3.44,1647,Sí,Histórico 5 años,0 - 3,Acertado
+16:00,Norway: 1. Division,Kongsvinger,Stabaek,59%,1.68,34%,2.95,82%,1.22,3.32,19,No,Registro ESPN/SofaScore,2 - 1,Acertado
+17:00,Costa-Rica: Liga de Ascenso,AD Sarchí,ADR Jicaral,59%,1.69,36%,2.79,77%,1.29,3.47,15,No,Registro ESPN/SofaScore,2 - 0,Acertado
+12:15,England: FA Cup,Salisbury,Blackpool,59%,1.69,36%,2.81,75%,1.34,3.48,31,No,Registro ESPN/SofaScore,0 - 3,Acertado
+14:30,England: FA Cup,AFC Fylde,Luton,59%,1.69,36%,2.81,75%,1.34,3.48,31,No,Registro ESPN/SofaScore,2 - 4,Fallado
+15:15,England: FA Cup,Crewe,Plymouth,59%,1.69,36%,2.81,75%,1.34,3.48,31,No,Registro ESPN/SofaScore,3 - 2,Fallado
+17:30,England: FA Cup,Plymouth Parkway,Barnet,59%,1.69,36%,2.81,75%,1.34,3.48,31,No,Registro ESPN/SofaScore,,
+13:30,Netherlands: Eerste Divisie,Heracles,Emmen,59%,1.69,33%,2.99,74%,1.34,3.49,47,No,Registro ESPN/SofaScore,7 - 0,Fallado
+13:30,Netherlands: Eerste Divisie,FC Eindhoven,Roda,59%,1.69,33%,2.99,74%,1.34,3.49,47,No,Registro ESPN/SofaScore,1 - 0,Acertado
+15:45,Netherlands: Eerste Divisie,NAC Breda,FC Volendam,59%,1.69,33%,2.99,74%,1.34,3.49,47,No,Registro ESPN/SofaScore,0 - 1,Acertado
+15:45,Netherlands: Eerste Divisie,Den Bosch,Jong Ajax,59%,1.69,33%,2.99,74%,1.34,3.49,47,No,Registro ESPN/SofaScore,2 - 2,Fallado
+16:00,Israel: Liga Alef,Maccabi K. Ata Bialik,Tzeirey Tamra,59%,1.70,36%,2.75,77%,1.30,3.47,43,No,Registro ESPN/SofaScore,3 - 1,Fallado
+16:15,Israel: Liga Alef,Holon Yermiyahu,Hapoel Azor,59%,1.70,36%,2.75,77%,1.30,3.47,43,No,Registro ESPN/SofaScore,1 - 5,Fallado
 19:45,France: Ligue 1,Marseille,Nice,58%,1.71,37%,2.71,76%,1.31,3.59,1786,Sí,Histórico 5 años,,
-13:30,Netherlands: Eredivisie,Ajax,Utrecht,58%,1.72,36%,2.74,76%,1.31,3.39,1656,Sí,Histórico 5 años,,
-17:00,Costa-Rica: Liga de Ascenso,AD Sarchí,ADR Jicaral,57%,1.74,34%,2.98,76%,1.32,3.57,14,No,Registro ESPN/SofaScore,,
-13:30,Netherlands: Eredivisie,GO Ahead Eagles,Twente,57%,1.75,36%,2.79,76%,1.32,3.44,1656,Sí,Histórico 5 años,,
-13:00,Switzerland: Super League,FC Basel 1893,Servette FC,57%,1.75,37%,2.71,78%,1.27,3.41,22,No,Registro ESPN/SofaScore,,
-15:30,Switzerland: Super League,Lausanne,FC Sion,57%,1.75,37%,2.71,78%,1.27,3.41,22,No,Registro ESPN/SofaScore,,
-15:30,Switzerland: Super League,FC ST. Gallen,Grasshoppers,57%,1.75,37%,2.71,78%,1.27,3.41,22,No,Registro ESPN/SofaScore,,
-11:15,Netherlands: Eredivisie,Heerenveen,Cambuur,57%,1.75,36%,2.80,76%,1.32,3.46,1656,Sí,Histórico 5 años,,
-11:00,Spain: Segunda División RFEF - Group 5,Navalcarnero,Calvo Sotelo,57%,1.76,35%,2.83,81%,1.23,3.28,29,No,Registro ESPN/SofaScore,,
-11:00,Spain: Segunda División RFEF - Group 5,Atlético Paso,Gimnástica Segoviana,57%,1.76,35%,2.83,81%,1.23,3.28,29,No,Registro ESPN/SofaScore,,
-16:00,Spain: Segunda División RFEF - Group 5,Real Ávila,Atlético Tordesillas,57%,1.76,35%,2.83,81%,1.23,3.28,29,No,Registro ESPN/SofaScore,,
-16:00,Spain: Segunda División RFEF - Group 5,CF Talavera,Guadalajara,57%,1.76,35%,2.83,81%,1.23,3.28,29,No,Registro ESPN/SofaScore,,
-17:00,Spain: Segunda División RFEF - Group 5,Conquense,SS Reyes,57%,1.76,35%,2.83,81%,1.23,3.28,29,No,Registro ESPN/SofaScore,,
-10:00,Turkey: 2. Lig,İskenderunspor,1461 Trabzon FK,52%,1.91,34%,2.98,73%,1.38,3.58,73,No,Registro ESPN/SofaScore,,
-10:00,Turkey: 2. Lig,Sebat Gençlikspor,Hatayspor,52%,1.91,34%,2.98,73%,1.38,3.58,73,No,Registro ESPN/SofaScore,,
-10:00,Turkey: 2. Lig,Muş Sport Klübü,Isparta 32 Spor,52%,1.91,34%,2.98,73%,1.38,3.58,73,No,Registro ESPN/SofaScore,,
-10:00,Turkey: 2. Lig,Güzide Gebzespor,Aliağa FAŞ,52%,1.91,34%,2.98,73%,1.38,3.58,73,No,Registro ESPN/SofaScore,,
-10:00,Turkey: 2. Lig,Ankaraspor,Arnavutköy Belediyespor,52%,1.91,34%,2.98,73%,1.38,3.58,73,No,Registro ESPN/SofaScore,,
-10:00,Turkey: 2. Lig,Ankara Demirspor,Serik Spor,52%,1.91,34%,2.98,73%,1.38,3.58,73,No,Registro ESPN/SofaScore,,
-12:00,Turkey: 2. Lig,Somaspor,Erbaaspor,52%,1.91,34%,2.98,73%,1.38,3.58,73,No,Registro ESPN/SofaScore,,
-12:00,Turkey: 2. Lig,Menemen FK,Kastamonuspor,52%,1.91,34%,2.98,73%,1.38,3.58,73,No,Registro ESPN/SofaScore,,
-12:30,Turkey: 2. Lig,Yeni Orduspor,Karacabey Belediyespor,52%,1.91,34%,2.98,73%,1.38,3.58,73,No,Registro ESPN/SofaScore,,
-12:30,Turkey: 2. Lig,24 Erzincanspor,Ankaragücü,52%,1.91,34%,2.98,73%,1.38,3.58,73,No,Registro ESPN/SofaScore,,
+13:30,Netherlands: Eredivisie,Ajax,Utrecht,58%,1.72,36%,2.74,76%,1.31,3.39,1656,Sí,Histórico 5 años,4 - 0,Fallado
+13:30,Netherlands: Eredivisie,GO Ahead Eagles,Twente,57%,1.75,36%,2.79,76%,1.32,3.44,1656,Sí,Histórico 5 años,3 - 2,Fallado
+11:15,Netherlands: Eredivisie,Heerenveen,Cambuur,57%,1.75,36%,2.80,76%,1.32,3.46,1656,Sí,Histórico 5 años,2 - 1,Acertado
+13:00,Greece: Gamma Ethniki - Group 1,Kavala,Xanthi FC,56%,1.79,32%,3.17,73%,1.37,4.00,5,No,Registro ESPN/SofaScore (muestra baja),2 - 2,Fallado
+13:00,Greece: Gamma Ethniki - Group 1,Aetos Orfani,Pontion Nea Amisos,56%,1.79,32%,3.17,73%,1.37,4.00,5,No,Registro ESPN/SofaScore (muestra baja),4 - 1,Fallado
+13:00,Switzerland: Super League,FC Basel 1893,Servette FC,55%,1.83,35%,2.84,79%,1.27,3.46,24,No,Registro ESPN/SofaScore,,
+15:30,Switzerland: Super League,Lausanne,FC Sion,55%,1.83,35%,2.84,79%,1.27,3.46,24,No,Registro ESPN/SofaScore,2 - 2,Fallado
+15:30,Switzerland: Super League,FC ST. Gallen,Grasshoppers,55%,1.83,35%,2.84,79%,1.27,3.46,24,No,Registro ESPN/SofaScore,3 - 1,Fallado
 15:45,Netherlands: Eredivisie,ADO Den Haag,Excelsior,52%,1.94,31%,3.21,71%,1.42,3.90,1656,Sí,Histórico 5 años,,
-16:30,Germany: Bundesliga,SV Elversberg,VfB Stuttgart,48%,2.09,28%,3.51,67%,1.49,4.14,1629,Sí,Histórico 5 años,,
-15:00,Luxembourg: National Division,Victoria Rosport,Atert Bissen,48%,2.10,22%,4.47,67%,1.49,4.29,17,No,Registro ESPN/SofaScore,,
-15:00,Luxembourg: National Division,US Hostert,Racing FC Union Luxembourg,48%,2.10,22%,4.47,67%,1.49,4.29,17,No,Registro ESPN/SofaScore,,
-15:00,Luxembourg: National Division,UN Kaerjeng 97,Wiltz,48%,2.10,22%,4.47,67%,1.49,4.29,17,No,Registro ESPN/SofaScore,,
-15:00,Luxembourg: National Division,Swift Hesperange,US Mondorf-les-bains,48%,2.10,22%,4.47,67%,1.49,4.29,17,No,Registro ESPN/SofaScore,,
-15:00,Luxembourg: National Division,FC Differdange 03,UNA Strassen,48%,2.10,22%,4.47,67%,1.49,4.29,17,No,Registro ESPN/SofaScore,,
-15:00,Luxembourg: National Division,F91 Dudelange,Progres Niederkorn,48%,2.10,22%,4.47,67%,1.49,4.29,17,No,Registro ESPN/SofaScore,,
-15:00,Luxembourg: National Division,Etzella Ettelbruck,US Rumelange,48%,2.10,22%,4.47,67%,1.49,4.29,17,No,Registro ESPN/SofaScore,,
-15:00,Luxembourg: National Division,AS Jeunesse Esch,Résidence Walferdange,48%,2.10,22%,4.47,67%,1.49,4.29,17,No,Registro ESPN/SofaScore,,
-13:30,Norway: Eliteserien,Sarpsborg 08 FF,Brann,37%,2.69,21%,4.79,55%,1.82,4.67,33,No,Registro ESPN/SofaScore,,
-16:00,Norway: Eliteserien,Tromso,Start,37%,2.69,21%,4.79,55%,1.82,4.67,33,No,Registro ESPN/SofaScore,,
-16:00,Norway: Eliteserien,Kristiansund BK,Lillestrom,37%,2.69,21%,4.79,55%,1.82,4.67,33,No,Registro ESPN/SofaScore,,
-18:15,Norway: Eliteserien,Ham-Kam,Sandefjord,37%,2.69,21%,4.79,55%,1.82,4.67,33,No,Registro ESPN/SofaScore,,
+10:00,Turkey: 2. Lig,İskenderunspor,1461 Trabzon FK,51%,1.96,32%,3.10,72%,1.39,3.63,83,No,Registro ESPN/SofaScore,0 - 3,Acertado
+10:00,Turkey: 2. Lig,Sebat Gençlikspor,Hatayspor,51%,1.96,32%,3.10,72%,1.39,3.63,83,No,Registro ESPN/SofaScore,6 - 0,Fallado
+10:00,Turkey: 2. Lig,Muş Sport Klübü,Isparta 32 Spor,51%,1.96,32%,3.10,72%,1.39,3.63,83,No,Registro ESPN/SofaScore,7 - 1,Fallado
+10:00,Turkey: 2. Lig,Güzide Gebzespor,Aliağa FAŞ,51%,1.96,32%,3.10,72%,1.39,3.63,83,No,Registro ESPN/SofaScore,4 - 0,Fallado
+10:00,Turkey: 2. Lig,Ankaraspor,Arnavutköy Belediyespor,51%,1.96,32%,3.10,72%,1.39,3.63,83,No,Registro ESPN/SofaScore,3 - 1,Fallado
+10:00,Turkey: 2. Lig,Ankara Demirspor,Serik Spor,51%,1.96,32%,3.10,72%,1.39,3.63,83,No,Registro ESPN/SofaScore,1 - 0,Acertado
+12:00,Turkey: 2. Lig,Somaspor,Erbaaspor,51%,1.96,32%,3.10,72%,1.39,3.63,83,No,Registro ESPN/SofaScore,2 - 2,Fallado
+12:00,Turkey: 2. Lig,Menemen FK,Kastamonuspor,51%,1.96,32%,3.10,72%,1.39,3.63,83,No,Registro ESPN/SofaScore,3 - 2,Fallado
+12:30,Turkey: 2. Lig,Yeni Orduspor,Karacabey Belediyespor,51%,1.96,32%,3.10,72%,1.39,3.63,83,No,Registro ESPN/SofaScore,1 - 1,Acertado
+12:30,Turkey: 2. Lig,24 Erzincanspor,Ankaragücü,51%,1.96,32%,3.10,72%,1.39,3.63,83,No,Registro ESPN/SofaScore,1 - 2,Acertado
+16:30,Germany: Bundesliga,SV Elversberg,VfB Stuttgart,48%,2.09,28%,3.51,67%,1.49,4.14,1629,Sí,Histórico 5 años,5 - 2,Fallado
+15:00,Luxembourg: National Division,Victoria Rosport,Atert Bissen,45%,2.22,22%,4.47,66%,1.53,4.32,25,No,Registro ESPN/SofaScore,2 - 3,Fallado
+15:00,Luxembourg: National Division,US Hostert,Racing FC Union Luxembourg,45%,2.22,22%,4.47,66%,1.53,4.32,25,No,Registro ESPN/SofaScore,3 - 6,Fallado
+15:00,Luxembourg: National Division,UN Kaerjeng 97,Wiltz,45%,2.22,22%,4.47,66%,1.53,4.32,25,No,Registro ESPN/SofaScore,7 - 0,Fallado
+15:00,Luxembourg: National Division,Swift Hesperange,US Mondorf-les-bains,45%,2.22,22%,4.47,66%,1.53,4.32,25,No,Registro ESPN/SofaScore,0 - 4,Fallado
+15:00,Luxembourg: National Division,FC Differdange 03,UNA Strassen,45%,2.22,22%,4.47,66%,1.53,4.32,25,No,Registro ESPN/SofaScore,2 - 0,Acertado
+15:00,Luxembourg: National Division,F91 Dudelange,Progres Niederkorn,45%,2.22,22%,4.47,66%,1.53,4.32,25,No,Registro ESPN/SofaScore,1 - 0,Acertado
+15:00,Luxembourg: National Division,Etzella Ettelbruck,US Rumelange,45%,2.22,22%,4.47,66%,1.53,4.32,25,No,Registro ESPN/SofaScore,2 - 1,Acertado
+15:00,Luxembourg: National Division,AS Jeunesse Esch,Résidence Walferdange,45%,2.22,22%,4.47,66%,1.53,4.32,25,No,Registro ESPN/SofaScore,3 - 1,Fallado
+13:30,Norway: Eliteserien,Sarpsborg 08 FF,Brann,36%,2.81,20%,5.02,54%,1.85,4.67,36,No,Registro ESPN/SofaScore,3 - 2,Fallado
+16:00,Norway: Eliteserien,Tromso,Start,36%,2.81,20%,5.02,54%,1.85,4.67,36,No,Registro ESPN/SofaScore,5 - 0,Fallado
+16:00,Norway: Eliteserien,Kristiansund BK,Lillestrom,36%,2.81,20%,5.02,54%,1.85,4.67,36,No,Registro ESPN/SofaScore,4 - 0,Fallado
+18:15,Norway: Eliteserien,Ham-Kam,Sandefjord,36%,2.81,20%,5.02,54%,1.85,4.67,36,No,Registro ESPN/SofaScore,,
