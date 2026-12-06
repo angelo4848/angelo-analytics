@@ -1,24 +1,23 @@
 {
- "fecha": "2026-12-05",
- "cuota": 1.6,
- "avisado": true,
+ "fecha": "2026-12-06",
+ "cuota": 1.61,
+ "avisado": false,
  "legs": [
   {
-   "Fecha": "2026-12-05",
-   "Local": "Manchester United",
-   "Visitante": "Coventry",
-   "Liga": "England: Premier League",
-   "Pronóstico": "Manchester United o empate + más de 1,5 goles",
-   "Cuota": "1.26"
+   "Fecha": "2026-12-06",
+   "Local": "Go Ahead Eagles",
+   "Visitante": "FC Twente",
+   "Liga": "Netherlands: Eredivisie",
+   "Pronóstico": "FC Twente o empate + más de 1,5 goles",
+   "Cuota": "1.25"
   },
   {
-   "Fecha": "2026-12-05",
-   "Local": "Leeds United",
-   "Visitante": "Ipswich",
-   "Liga": "England: Premier League",
-   "Pronóstico": "Leeds United o empate + más de 1,5 goles",
-   "Cuota": "1.27"
+   "Fecha": "2026-12-06",
+   "Local": "Atletico Madrid",
+   "Visitante": "Real Betis",
+   "Liga": "Spain: La Liga",
+   "Pronóstico": "Atletico Madrid o empate + más de 1,5 goles",
+   "Cuota": "1.29"
   }
- ],
- "estado": "ganada"
+ ]
 }
