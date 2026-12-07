@@ -3,14 +3,14 @@
 Stake fijo de 1 unidad · cuota de apuesta = Bet365 (cierre) · cuota justa = Pinnacle sin margen.
 ROI > 0 = la estrategia gana dinero a largo plazo.
 
-## Fútbol (35793 partidos, temporadas 2122, 2223, 2324, 2425, 2526, 2627)
+## Fútbol (35794 partidos, temporadas 2122, 2223, 2324, 2425, 2526, 2627)
 
 ### F1 · Favorito ≤ 1,50 (estrategia actual)
 | | Apuestas | Acierto | Cuota media | ROI | Beneficio (u) | Peor caída (u) | Peor racha |
 |---|---|---|---|---|---|---|---|
-| 1,21-1,35 | 1731 | 77.7% | 1.28 | **-0.37%** | -6.4 | 23.4 | 7 |
-| todos | 5657 | 74.9% | 1.34 | **-0.79%** | -44.5 | 92.9 | 5 |
-| 1,36-1,50 | 2901 | 69.1% | 1.43 | **-1.03%** | -29.9 | 72.8 | 5 |
+| 1,21-1,35 | 1731 | 77.7% | 1.28 | **-0.37%** | -6.4 | 23.2 | 7 |
+| todos | 5657 | 74.9% | 1.34 | **-0.79%** | -44.5 | 92.8 | 5 |
+| 1,36-1,50 | 2901 | 69.1% | 1.43 | **-1.03%** | -29.9 | 72.7 | 5 |
 | ≤1,20 | 1025 | 86.3% | 1.15 | **-0.8%** | -8.2 | 14.4 | 2 |
 
 ### F2 · Valor 1X2 (Bet365 > cuota justa Pinnacle + margen)
@@ -74,7 +74,7 @@ ROI > 0 = la estrategia gana dinero a largo plazo.
 | Francia 1 | 27.8% | 1786 |
 | Turquía 1 | 26.8% | 1836 |
 | Alemania 2 | 26.8% | 1647 |
-| Inglaterra 1 | 26.7% | 2029 |
+| Inglaterra 1 | 26.7% | 2030 |
 | Bélgica 1 | 26.5% | 1659 |
 | Escocia 1 | 25.5% | 1235 |
 | Holanda 1 | 24.5% | 1656 |
