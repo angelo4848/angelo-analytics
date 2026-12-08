@@ -1,7 +1,7 @@
 {
  "fecha": "2026-12-08",
  "cuota": 1.88,
- "avisado": false,
+ "avisado": true,
  "legs": [
   {
    "Fecha": "2026-12-08",
@@ -27,5 +27,6 @@
    "Pronóstico": "AS Roma o empate + más de 1,5 goles",
    "Cuota": "1.32"
   }
- ]
+ ],
+ "estado": "perdida"
 }
