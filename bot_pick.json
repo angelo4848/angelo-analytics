@@ -1,32 +1,5 @@
 {
- "fecha": "2026-12-08",
- "cuota": 1.88,
- "avisado": true,
- "legs": [
-  {
-   "Fecha": "2026-12-08",
-   "Local": "Villarreal",
-   "Visitante": "Sabah FA",
-   "Liga": "UEFA Champions League",
-   "Pronóstico": "Victoria Villarreal + menos de 5,5 goles",
-   "Cuota": "1.19"
-  },
-  {
-   "Fecha": "2026-12-08",
-   "Local": "Bayern München",
-   "Visitante": "Slavia Praha",
-   "Liga": "UEFA Champions League",
-   "Pronóstico": "Victoria Bayern München + menos de 5,5 goles",
-   "Cuota": "1.20"
-  },
-  {
-   "Fecha": "2026-12-08",
-   "Local": "AS Roma",
-   "Visitante": "Sporting CP",
-   "Liga": "UEFA Champions League",
-   "Pronóstico": "AS Roma o empate + más de 1,5 goles",
-   "Cuota": "1.32"
-  }
- ],
- "estado": "perdida"
+ "fecha": "2026-12-09",
+ "legs": [],
+ "avisado": true
 }
