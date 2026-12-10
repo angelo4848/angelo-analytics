@@ -40293,6 +40293,7 @@ fecha,temporada,liga,local,visitante,gl,gv,htl,htv,cl,cv,tl,tv,pl,pv,p1,px,p2
 2026-10-10,2627,Spain: La Liga,Alaves,Ath Madrid,1,2,1,1,0,10,8,22,3,7,4.23,3.69,1.80
 2026-10-10,2627,Spain: La Liga,Barcelona,Getafe,3,0,2,0,9,2,23,4,8,1,1.08,11.73,23.81
 2026-10-10,2627,Spain: La Liga,Real Madrid,Villarreal,1,0,0,0,9,3,11,15,4,4,1.36,5.61,6.69
+2026-10-10,2627,Spain: La Liga,Vallecano,Ath Bilbao,0,5,0,2,3,7,15,9,6,6,2.70,3.34,2.55
 2026-10-10,2627,Spain: Segunda División,Celta B,Sociedad B,4,1,3,0,1,10,13,23,8,5,2.22,3.40,2.89
 2026-10-10,2627,Spain: Segunda División,Ceuta,Sabadell,1,2,1,1,2,3,17,11,4,3,3.09,3.19,2.20
 2026-10-10,2627,Spain: Segunda División,Eldense,Cordoba,2,1,0,1,6,4,14,12,4,6,2.30,3.56,2.64
@@ -41673,3 +41674,203 @@ fecha,temporada,liga,local,visitante,gl,gv,htl,htv,cl,cv,tl,tv,pl,pv,p1,px,p2
 2026-12-02,2627,Spain: La Liga,Barcelona,Ath Madrid,2,1,1,0,5,7,13,10,7,5,1.38,5.43,6.24
 2026-12-02,2627,Spain: La Liga,Sociedad,Real Madrid,0,4,0,0,4,12,8,16,3,9,5.81,5.19,1.43
 2026-12-03,2627,England: Premier League,Tottenham,Fulham,1,1,0,1,5,1,12,9,1,2,1.71,3.79,4.50
+2026-12-04,2627,England: Championship,Sheffield United,West Ham,1,1,1,0,1,7,6,16,3,3,2.94,3.33,2.35
+2026-12-04,2627,England: National League,Wealdstone,Woking,2,1,1,1,9,0,11,4,3,4,2.28,3.44,2.68
+2026-12-04,2627,France: Ligue 1,Toulouse,Paris SG,0,2,0,2,5,8,8,18,2,5,6.41,5.06,1.40
+2026-12-04,2627,France: Ligue 2,Annecy,Laval,3,3,1,1,3,5,7,9,5,4,2.21,3.31,2.95
+2026-12-04,2627,France: Ligue 2,Boulogne,Pau FC,4,3,3,2,3,2,14,8,6,3,2.24,3.03,3.11
+2026-12-04,2627,France: Ligue 2,Clermont,Metz,0,3,0,1,3,4,12,6,1,4,3.02,3.26,2.20
+2026-12-04,2627,France: Ligue 2,Dijon,Sochaux,0,0,0,0,11,0,11,4,2,3,1.82,3.55,3.81
+2026-12-04,2627,France: Ligue 2,Grenoble,Guingamp,1,2,1,2,5,6,16,13,5,4,3.36,3.26,2.03
+2026-12-04,2627,France: Ligue 2,Montpellier,Nantes,1,1,0,1,10,1,17,8,8,3,2.53,3.17,2.59
+2026-12-04,2627,Germany: 2. Bundesliga,Bielefeld,Dresden,0,0,0,0,8,1,14,3,2,1,1.80,3.65,3.86
+2026-12-04,2627,Germany: 2. Bundesliga,Cottbus,Osnabruck,2,1,1,1,5,9,20,17,9,5,2.45,3.51,2.53
+2026-12-04,2627,Germany: Bundesliga,Bayern Munich,Paderborn,1,0,1,0,7,4,23,18,8,6,1.15,8.94,12.66
+2026-12-04,2627,Italy: Serie A,Bologna,Roma,1,0,1,0,3,10,13,21,7,4,4.55,3.70,1.75
+2026-12-04,2627,Italy: Serie B,Pisa,Sampdoria,2,0,0,0,13,6,21,10,10,2,1.89,3.33,3.83
+2026-12-04,2627,Netherlands: Eredivisie,Telstar,Groningen,1,1,0,1,3,5,7,21,3,8,2.99,3.69,2.13
+2026-12-04,2627,Portugal: Primeira Liga,Sp Lisbon,Maritimo,3,2,1,2,6,5,23,12,7,2,1.15,7.37,14.78
+2026-12-04,2627,Scotland: Championship,Livingston,Raith Rvs,3,1,0,1,4,1,14,5,4,1,1.88,3.28,3.78
+2026-12-04,2627,Scotland: League Two,Dumbarton,Stranraer,0,2,0,1,3,5,5,9,2,4,3.37,3.70,1.84
+2026-12-04,2627,Spain: La Liga,Alaves,Espanol,2,2,1,1,9,7,19,15,5,5,1.93,3.38,3.98
+2026-12-04,2627,Turkey: Süper Lig,Galatasaray,Rizespor,3,2,2,0,7,5,14,13,5,7,1.41,4.76,5.92
+2026-12-05,2627,England: Championship,Bolton,Blackburn,3,1,3,0,6,4,15,7,6,2,2.31,3.56,2.84
+2026-12-05,2627,England: Championship,Bristol City,Swansea,2,4,1,2,4,7,7,17,4,6,2.63,3.38,2.56
+2026-12-05,2627,England: Championship,Cardiff,Lincoln,3,2,3,0,2,9,13,17,5,4,1.72,4.16,4.07
+2026-12-05,2627,England: Championship,Charlton,Birmingham,2,1,1,1,6,3,14,20,7,5,3.87,3.52,1.90
+2026-12-05,2627,England: Championship,Middlesbrough,Derby,1,1,0,1,4,0,16,6,3,4,1.23,6.20,10.27
+2026-12-05,2627,England: Championship,Norwich,Wrexham,1,1,0,0,3,3,12,3,6,1,1.76,3.75,4.26
+2026-12-05,2627,England: Championship,Portsmouth,West Brom,0,2,0,1,6,5,10,10,2,4,3.13,3.26,2.26
+2026-12-05,2627,England: Championship,Stoke,QPR,1,0,1,0,4,6,17,15,5,4,2.50,3.04,2.93
+2026-12-05,2627,England: Championship,Watford,Millwall,1,2,1,0,5,3,8,10,1,5,2.89,3.43,2.32
+2026-12-05,2627,England: Championship,Wolves,Southampton,4,1,2,0,6,6,19,10,10,1,1.81,3.78,3.97
+2026-12-05,2627,England: League One,Peterboro,Oxford,1,1,0,1,2,3,12,12,3,5,2.75,3.61,2.30
+2026-12-05,2627,England: League Two,Tranmere,Salford,2,1,1,0,10,6,17,14,6,3,2.99,3.44,2.19
+2026-12-05,2627,England: League Two,Walsall,Crawley Town,0,2,0,1,16,8,30,12,7,3,1.55,4.22,4.99
+2026-12-05,2627,England: National League,Aldershot,Forest Green,2,5,2,3,5,10,7,18,4,9,3.42,3.77,1.83
+2026-12-05,2627,England: National League,Gateshead,Hornchurch,3,2,0,1,7,0,10,8,5,6,3.09,3.43,2.05
+2026-12-05,2627,England: National League,Solihull,Eastleigh,2,1,1,0,4,3,11,7,7,6,1.70,3.77,4.06
+2026-12-05,2627,England: National League,Southend,Harrogate,1,1,1,1,4,6,7,8,4,4,2.14,3.54,2.84
+2026-12-05,2627,England: National League,Tamworth,Altrincham,1,1,1,0,3,3,5,7,3,3,2.36,3.47,2.57
+2026-12-05,2627,England: National League,Worthing,Boston Utd,2,0,1,0,5,7,7,9,5,3,1.74,3.92,3.67
+2026-12-05,2627,England: National League,Yeovil,Hartlepool,0,3,0,1,10,5,13,18,4,8,1.95,3.60,3.24
+2026-12-05,2627,England: Premier League,Aston Villa,Crystal Palace,3,3,0,3,12,0,22,5,7,4,1.67,4.09,4.58
+2026-12-05,2627,England: Premier League,Bournemouth,Hull,0,2,0,1,13,2,24,6,8,4,1.38,4.92,7.28
+2026-12-05,2627,England: Premier League,Brentford,Man City,1,1,0,1,7,4,14,17,4,7,3.28,3.87,2.00
+2026-12-05,2627,England: Premier League,Chelsea,Liverpool,3,0,1,0,7,3,23,9,10,2,3.26,3.79,2.03
+2026-12-05,2627,England: Premier League,Leeds,Ipswich,2,1,1,0,3,2,10,6,3,1,1.44,4.62,6.57
+2026-12-05,2627,England: Premier League,Man United,Coventry,3,1,3,0,4,5,25,10,10,6,1.52,4.53,5.48
+2026-12-05,2627,England: Premier League,Nott'm Forest,Brighton,0,0,0,0,5,4,14,16,2,1,2.86,3.38,2.39
+2026-12-05,2627,France: Ligue 1,Lens,Le Havre,0,1,0,1,9,4,25,9,5,3,1.31,5.43,8.13
+2026-12-05,2627,France: Ligue 1,Lille,Auxerre,1,1,0,1,9,3,32,8,5,3,1.45,4.33,6.65
+2026-12-05,2627,France: Ligue 1,Monaco,Angers,2,1,1,1,9,1,11,9,4,3,1.25,5.95,9.97
+2026-12-05,2627,France: Ligue 1,Paris FC,Le Mans,0,0,0,0,5,1,18,2,9,0,1.44,4.61,6.31
+2026-12-05,2627,France: Ligue 1,Strasbourg,Lorient,0,2,0,0,10,3,20,10,5,5,2.03,3.36,3.58
+2026-12-05,2627,France: Ligue 2,Dunkerque,Red Star,3,2,0,2,1,5,11,10,4,4,2.68,3.35,2.36
+2026-12-05,2627,France: Ligue 2,St Etienne,Nancy,0,0,0,0,5,2,8,11,2,3,1.75,3.44,4.31
+2026-12-05,2627,Germany: 2. Bundesliga,Hannover,Hertha,3,3,0,2,6,2,20,20,6,8,2.83,3.50,2.22
+2026-12-05,2627,Germany: 2. Bundesliga,Kaiserslautern,Greuther Furth,3,2,1,1,10,6,24,16,10,8,1.89,3.59,3.55
+2026-12-05,2627,Germany: 2. Bundesliga,Karlsruhe,Holstein Kiel,0,1,0,1,6,4,11,21,2,5,2.57,3.53,2.41
+2026-12-05,2627,Germany: 2. Bundesliga,Nurnberg,Bochum,1,3,0,2,8,2,16,18,8,7,2.06,3.51,3.13
+2026-12-05,2627,Germany: Bundesliga,Augsburg,FC Koln,2,0,0,0,7,2,17,7,7,3,2.00,3.90,3.21
+2026-12-05,2627,Germany: Bundesliga,Ein Frankfurt,Werder Bremen,2,1,1,1,13,1,27,12,4,4,2.04,3.87,3.12
+2026-12-05,2627,Germany: Bundesliga,Freiburg,Hoffenheim,1,1,1,1,3,5,14,12,7,2,1.82,3.93,3.78
+2026-12-05,2627,Germany: Bundesliga,Leverkusen,M'gladbach,3,1,0,1,14,2,27,11,10,5,1.29,6.13,7.95
+2026-12-05,2627,Germany: Bundesliga,RB Leipzig,Mainz,1,3,1,1,6,6,18,16,6,7,1.51,4.77,5.08
+2026-12-05,2627,Germany: Bundesliga,Union Berlin,Hamburg,1,2,1,1,3,4,22,14,4,6,2.42,3.37,2.79
+2026-12-05,2627,Italy: Serie A,Frosinone,Inter,4,4,4,1,5,7,19,30,9,11,5.16,5.04,1.49
+2026-12-05,2627,Italy: Serie A,Monza,Como,2,0,1,0,1,5,11,14,4,3,7.02,4.92,1.39
+2026-12-05,2627,Italy: Serie A,Napoli,Lecce,0,1,0,1,12,3,24,5,4,3,1.33,5.28,8.08
+2026-12-05,2627,Italy: Serie B,Cesena,Carrarese,0,2,0,2,7,4,14,15,3,7,2.32,3.05,3.02
+2026-12-05,2627,Italy: Serie B,Juve Stabia,Benevento,2,1,0,0,5,3,18,14,7,4,3.17,3.24,2.15
+2026-12-05,2627,Italy: Serie B,Mantova,Ascoli,2,2,2,2,8,4,24,5,6,2,1.96,3.56,3.36
+2026-12-05,2627,Italy: Serie B,Modena,Arezzo,3,0,1,0,7,3,16,12,8,2,1.38,4.46,7.05
+2026-12-05,2627,Italy: Serie B,Padova,Vicenza,1,1,0,1,4,5,22,14,2,4,2.30,3.18,2.93
+2026-12-05,2627,Netherlands: Eredivisie,AZ Alkmaar,PSV Eindhoven,1,2,0,1,6,5,15,7,7,2,2.76,3.81,2.21
+2026-12-05,2627,Netherlands: Eredivisie,For Sittard,Zwolle,0,0,0,0,6,8,15,13,3,5,2.13,3.53,3.10
+2026-12-05,2627,Netherlands: Eredivisie,Sparta Rotterdam,Nijmegen,0,3,0,3,3,5,5,15,3,7,3.10,3.87,2.02
+2026-12-05,2627,Netherlands: Eredivisie,Willem II,Feyenoord,1,0,1,0,2,7,18,18,6,5,11.28,7.18,1.18
+2026-12-05,2627,Portugal: Primeira Liga,Nacional,Benfica,0,4,0,2,2,4,9,16,3,8,14.19,7.80,1.14
+2026-12-05,2627,Portugal: Primeira Liga,Santa Clara,Porto,2,2,0,0,5,12,13,16,3,4,7.34,4.24,1.42
+2026-12-05,2627,Portugal: Primeira Liga,Sp Braga,Arouca,3,2,2,1,7,3,17,15,6,3,1.55,3.91,5.55
+2026-12-05,2627,Scotland: Championship,Morton,Inverness C,1,2,0,0,4,7,8,12,3,5,4.55,3.73,1.63
+2026-12-05,2627,Scotland: Championship,Partick,Dunfermline,1,1,0,1,1,2,7,10,5,4,2.06,3.29,3.18
+2026-12-05,2627,Scotland: Championship,Queens Park,Arbroath,1,3,0,3,4,6,8,10,6,6,2.82,3.08,2.37
+2026-12-05,2627,Scotland: Championship,Stenhousemuir,Ayr,1,0,1,0,2,5,3,13,1,4,2.52,3.14,2.57
+2026-12-05,2627,Scotland: League One,Airdrie Utd,Peterhead,3,0,3,0,4,5,8,6,4,4,1.67,3.75,4.11
+2026-12-05,2627,Scotland: League One,Alloa,Cove Rangers,1,3,0,2,4,2,5,16,3,9,2.35,3.31,2.62
+2026-12-05,2627,Scotland: League One,Hamilton,East Kilbride,1,1,0,0,3,7,9,5,4,2,1.99,3.57,3.08
+2026-12-05,2627,Scotland: League One,Queen of Sth,Montrose,1,1,1,0,8,3,9,6,5,3,2.47,3.52,2.39
+2026-12-05,2627,Scotland: League One,Ross County,East Fife,2,0,1,0,10,3,10,4,6,2,1.19,6.03,9.95
+2026-12-05,2627,Scotland: League Two,Elgin,Annan Athletic,1,0,0,0,4,3,13,3,5,1,1.69,3.75,4.00
+2026-12-05,2627,Scotland: League Two,Forfar,Clyde,1,4,1,3,6,10,8,18,5,9,3.84,3.80,1.71
+2026-12-05,2627,Scotland: League Two,Kelty Hearts,Spartans,2,1,0,0,6,10,11,12,6,6,2.59,3.40,2.34
+2026-12-05,2627,Scotland: League Two,Stirling,Edinburgh City,1,2,1,2,3,4,6,11,6,7,2.23,3.50,2.66
+2026-12-05,2627,Scotland: Premiership,Aberdeen,Dundee United,1,2,1,0,8,9,25,19,5,8,2.21,3.66,2.84
+2026-12-05,2627,Scotland: Premiership,Celtic,St Johnstone,5,1,0,0,12,2,26,5,10,2,1.18,7.18,11.34
+2026-12-05,2627,Scotland: Premiership,Dundee,Falkirk,1,0,0,0,6,6,21,9,3,4,2.69,3.45,2.41
+2026-12-05,2627,Scotland: Premiership,Motherwell,Kilmarnock,0,1,0,1,5,1,12,16,4,5,1.82,3.86,3.73
+2026-12-05,2627,Scotland: Premiership,St Mirren,Hearts,0,5,0,1,4,5,10,16,3,6,4.26,4.12,1.68
+2026-12-05,2627,Spain: La Liga,Barcelona,Celta,4,1,1,0,2,3,21,8,6,5,1.15,8.47,13.31
+2026-12-05,2627,Spain: La Liga,Santander,La Coruna,1,2,1,1,7,11,21,13,6,5,2.30,3.71,2.77
+2026-12-05,2627,Spain: La Liga,Vallecano,Levante,2,1,1,0,10,6,24,14,7,4,1.77,3.77,4.26
+2026-12-05,2627,Spain: La Liga,Villarreal,Sociedad,3,1,0,0,8,6,19,12,7,2,1.77,4.18,3.83
+2026-12-05,2627,Spain: Segunda División,Andorra,Oviedo,1,0,1,0,7,8,18,9,8,2,2.12,3.29,3.16
+2026-12-05,2627,Spain: Segunda División,Sabadell,Eibar,0,0,0,0,10,3,14,7,2,2,2.62,3.09,2.58
+2026-12-05,2627,Spain: Segunda División,Sociedad B,Leganes,2,0,2,0,5,4,15,6,4,0,2.20,3.35,2.96
+2026-12-05,2627,Spain: Segunda División,Tenerife,Eldense,1,1,1,1,5,5,13,12,4,2,2.05,3.03,3.59
+2026-12-05,2627,Turkey: Süper Lig,Amedspor,Alanyaspor,1,1,0,1,9,2,13,7,2,4,1.50,4.10,5.70
+2026-12-05,2627,Turkey: Süper Lig,Buyuksehyr,Fenerbahce,2,2,1,0,5,9,14,29,7,10,3.43,3.91,1.86
+2026-12-05,2627,Turkey: Süper Lig,Konyaspor,Gaziantep,2,0,0,0,3,8,14,17,3,2,1.87,3.51,3.75
+2026-12-06,2627,England: Championship,Burnley,Preston,1,1,1,0,5,5,22,12,6,3,1.67,3.97,4.55
+2026-12-06,2627,England: Premier League,Everton,Fulham,2,2,1,1,11,5,20,15,6,6,2.31,3.31,3.02
+2026-12-06,2627,England: Premier League,Newcastle,Sunderland,0,1,0,1,16,0,20,5,4,3,1.76,3.74,4.35
+2026-12-06,2627,England: Premier League,Tottenham,Arsenal,1,1,1,0,3,3,13,10,4,4,3.83,3.46,1.94
+2026-12-06,2627,France: Ligue 1,Marseille,Nice,1,0,0,0,4,7,19,12,5,4,1.96,3.78,3.39
+2026-12-06,2627,France: Ligue 1,Rennes,Brest,4,3,2,1,4,3,18,11,8,3,2.00,3.61,3.41
+2026-12-06,2627,France: Ligue 1,Troyes,Lyon,1,2,0,1,7,1,16,9,5,4,3.67,3.55,1.94
+2026-12-06,2627,Germany: 2. Bundesliga,Darmstadt,Braunschweig,1,0,1,0,2,7,15,16,2,5,2.36,3.48,2.65
+2026-12-06,2627,Germany: 2. Bundesliga,St Pauli,Heidenheim,2,1,0,1,12,7,23,11,6,2,2.09,3.59,3.02
+2026-12-06,2627,Germany: 2. Bundesliga,Wolfsburg,Magdeburg,0,3,0,2,6,7,23,19,4,6,1.72,3.98,3.87
+2026-12-06,2627,Germany: Bundesliga,Elversberg,Stuttgart,5,2,3,0,6,7,24,21,11,4,3.50,4.20,1.84
+2026-12-06,2627,Germany: Bundesliga,Schalke 04,Dortmund,0,1,0,1,2,4,15,15,3,2,4.80,4.19,1.61
+2026-12-06,2627,Greece: Super League 1,Asteras Tripolis,Kifisia,1,4,1,2,5,4,8,11,1,7,2.23,3.09,3.06
+2026-12-06,2627,Greece: Super League 1,Kalamata,Levadeiakos,3,1,1,0,2,9,12,11,5,3,2.32,3.14,2.86
+2026-12-06,2627,Greece: Super League 1,OFI Crete,Iraklis,2,0,2,0,3,5,13,16,3,4,1.89,3.33,3.75
+2026-12-06,2627,Greece: Super League 1,PAOK,Volos NFC,2,0,1,0,7,2,13,8,7,1,1.18,6.41,11.18
+2026-12-06,2627,Greece: Super League 1,Panathinaikos,Aris,2,0,1,0,7,5,22,5,9,0,1.36,4.63,6.75
+2026-12-06,2627,Italy: Serie A,Genoa,Torino,2,2,1,1,5,2,12,15,3,4,2.23,3.11,3.41
+2026-12-06,2627,Italy: Serie A,Juventus,Udinese,4,0,1,0,10,0,16,4,6,0,1.42,4.49,7.11
+2026-12-06,2627,Italy: Serie A,Lazio,Atalanta,2,2,1,2,8,3,15,14,5,8,1.97,3.83,3.37
+2026-12-06,2627,Italy: Serie A,Milan,Parma,1,0,0,0,11,0,19,4,4,0,1.21,6.55,12.38
+2026-12-06,2627,Italy: Serie B,Avellino,Sudtirol,1,1,0,0,3,2,17,11,5,1,1.78,3.48,4.16
+2026-12-06,2627,Italy: Serie B,Cremonese,Catanzaro,1,1,0,0,3,6,21,10,4,3,1.71,3.63,4.34
+2026-12-06,2627,Italy: Serie B,Verona,Palermo,2,2,0,1,4,2,19,10,6,3,2.19,3.38,2.94
+2026-12-06,2627,Italy: Serie B,Virtus Entella,Empoli,1,1,0,0,7,1,12,7,3,3,2.06,3.23,3.38
+2026-12-06,2627,Netherlands: Eredivisie,Ajax,Utrecht,4,0,2,0,11,3,26,6,12,3,1.31,5.69,7.27
+2026-12-06,2627,Netherlands: Eredivisie,Go Ahead Eagles,Twente,3,2,1,0,7,4,13,18,5,5,4.71,4.44,1.56
+2026-12-06,2627,Netherlands: Eredivisie,Heerenveen,Cambuur,2,1,0,0,8,9,19,16,8,4,1.54,4.55,4.83
+2026-12-06,2627,Portugal: Primeira Liga,Estoril,Guimaraes,0,0,0,0,5,7,9,15,2,0,3.32,3.45,2.04
+2026-12-06,2627,Portugal: Primeira Liga,Estrela,Gil Vicente,1,0,1,0,1,7,8,21,2,4,2.76,3.21,2.46
+2026-12-06,2627,Portugal: Primeira Liga,Famalicao,Academico Viseu,3,1,1,0,4,2,14,13,7,3,2.00,3.26,3.71
+2026-12-06,2627,Portugal: Primeira Liga,Rio Ave,Casa Pia,2,2,2,1,0,4,9,14,5,4,2.20,3.26,3.15
+2026-12-06,2627,Spain: La Liga,Ath Bilbao,Real Madrid,1,1,0,0,8,4,18,9,5,3,5.03,4.51,1.54
+2026-12-06,2627,Spain: La Liga,Ath Madrid,Betis,5,6,2,1,8,3,15,13,7,9,1.60,4.31,4.77
+2026-12-06,2627,Spain: La Liga,Getafe,Valencia,0,3,0,0,6,1,19,5,4,3,2.44,2.90,3.16
+2026-12-06,2627,Spain: La Liga,Osasuna,Elche,2,0,1,0,1,11,11,15,4,4,2.01,3.41,3.63
+2026-12-06,2627,Spain: Segunda División,Castellon,Almeria,2,0,0,0,5,4,14,3,6,2,1.69,3.70,4.36
+2026-12-06,2627,Spain: Segunda División,Celta B,Mallorca,0,1,0,0,2,7,5,15,1,2,4.03,3.60,1.76
+2026-12-06,2627,Spain: Segunda División,Ceuta,Albacete,0,0,0,0,5,2,7,13,1,7,2.76,3.38,2.29
+2026-12-06,2627,Spain: Segunda División,Girona,Valladolid,2,0,0,0,8,10,12,9,2,2,1.68,3.70,4.37
+2026-12-06,2627,Spain: Segunda División,Sp Gijon,Granada,0,0,0,0,9,2,19,4,6,0,2.23,3.17,3.02
+2026-12-06,2627,Turkey: Süper Lig,Besiktas,Samsunspor,6,2,1,0,11,2,26,7,14,4,1.22,6.02,9.58
+2026-12-06,2627,Turkey: Süper Lig,Erzurumspor,Kocaelispor,2,2,0,0,5,6,10,15,6,8,2.54,3.02,2.76
+2026-12-06,2627,Turkey: Süper Lig,Genclerbirligi,Eyupspor,0,0,0,0,10,4,17,9,3,2,1.41,4.30,6.81
+2026-12-06,2627,Turkey: Süper Lig,Trabzonspor,Corum,3,0,2,0,3,3,16,19,4,5,1.38,4.82,6.44
+2026-12-07,2627,France: Ligue 2,Rodez,Reims,0,1,0,1,6,6,11,19,4,7,2.89,3.44,2.16
+2026-12-07,2627,Greece: Super League 1,Panetolikos,Atromitos,2,1,2,1,4,4,9,8,5,3,3.29,3.15,2.09
+2026-12-07,2627,Italy: Serie A,Fiorentina,Cagliari,3,1,2,1,8,3,27,5,11,3,1.65,3.96,4.85
+2026-12-07,2627,Italy: Serie A,Venezia,Sassuolo,2,1,0,1,8,3,30,10,8,3,2.17,3.44,3.16
+2026-12-07,2627,Portugal: Primeira Liga,Alverca,Moreirense,4,2,2,0,0,4,12,12,6,4,1.91,3.34,3.89
+2026-12-07,2627,Scotland: Premiership,Hibernian,Rangers,1,2,0,1,6,6,11,19,3,3,4.56,4.04,1.63
+2026-12-07,2627,Spain: La Liga,Sevilla,Malaga,6,1,2,1,5,4,17,9,9,1,1.42,4.51,6.98
+2026-12-07,2627,Spain: Segunda División,Burgos,Cadiz,4,3,1,2,6,3,19,13,7,5,1.77,3.41,4.17
+2026-12-07,2627,Spain: Segunda División,Cordoba,Las Palmas,4,1,0,0,3,3,19,12,7,5,1.71,3.86,3.93
+2026-12-07,2627,Turkey: Süper Lig,Kasimpasa,Goztep,1,1,0,0,2,5,9,12,4,3,2.49,3.35,2.58
+2026-12-08,2627,England: Championship,Birmingham,Watford,3,3,2,0,0,3,14,18,5,6,1.43,4.57,6.61
+2026-12-08,2627,England: Championship,Blackburn,Norwich,2,2,0,1,6,1,7,9,4,3,3.30,3.62,2.05
+2026-12-08,2627,England: Championship,Millwall,Sheffield United,2,2,1,0,5,8,7,16,2,7,2.46,3.33,2.79
+2026-12-08,2627,England: Championship,QPR,Wolves,0,1,0,0,7,5,12,12,4,4,3.19,3.43,2.16
+2026-12-08,2627,England: Championship,Swansea,Bolton,1,2,0,1,14,3,15,14,2,6,1.59,4.20,4.94
+2026-12-08,2627,England: Championship,West Brom,Cardiff,1,1,1,0,6,9,18,17,7,2,1.60,4.29,4.82
+2026-12-08,2627,England: Championship,West Ham,Middlesbrough,0,2,0,1,6,2,18,15,3,8,2.23,3.49,2.99
+2026-12-08,2627,England: Championship,Wrexham,Charlton,2,0,0,0,7,3,12,3,5,1,1.74,3.61,4.66
+2026-12-08,2627,England: National League,Aldershot,Altrincham,1,0,1,0,8,4,7,7,6,1,2.75,3.53,2.19
+2026-12-08,2627,England: National League,Boreham Wood,Sutton,2,2,1,0,7,5,9,10,8,6,1.29,5.11,7.50
+2026-12-08,2627,England: National League,Eastleigh,Hornchurch,1,0,1,0,5,4,8,5,4,3,2.22,3.36,2.83
+2026-12-08,2627,England: National League,Harrogate,Woking,1,2,1,0,2,4,7,7,2,4,1.54,4.11,4.83
+2026-12-08,2627,England: National League,Hartlepool,Forest Green,1,1,0,1,7,6,6,7,5,4,2.82,3.55,2.15
+2026-12-08,2627,England: National League,Kidderminster,Carlisle,1,3,1,0,6,6,4,12,2,9,4.11,3.67,1.71
+2026-12-08,2627,England: National League,Solihull,Worthing,4,2,1,2,8,3,11,9,7,6,2.23,3.62,2.64
+2026-12-08,2627,England: National League,Southend,Boston Utd,3,2,0,1,10,2,9,6,6,4,1.42,4.68,5.53
+2026-12-08,2627,Italy: Serie B,Ascoli,Juve Stabia,3,3,1,1,9,3,21,18,10,10,1.79,3.43,4.17
+2026-12-08,2627,Italy: Serie B,Benevento,Padova,3,1,1,1,6,5,25,6,7,3,1.50,3.99,5.73
+2026-12-08,2627,Italy: Serie B,Carrarese,Pisa,2,0,0,0,6,4,14,11,3,2,2.69,3.02,2.55
+2026-12-08,2627,Italy: Serie B,Sampdoria,Modena,1,0,0,0,6,6,22,9,5,2,3.40,3.06,2.13
+2026-12-08,2627,Italy: Serie B,Vicenza,Mantova,1,4,0,4,4,6,12,16,4,11,3.33,3.34,2.04
+2026-12-09,2627,England: Championship,Derby,Bristol City,3,0,1,0,8,3,14,15,7,4,2.49,3.32,2.73
+2026-12-09,2627,England: Championship,Lincoln,Stoke,2,0,2,0,2,9,15,11,8,3,3.08,3.24,2.30
+2026-12-09,2627,England: Championship,Preston,Portsmouth,0,1,0,0,8,5,6,17,1,3,2.93,3.20,2.41
+2026-12-09,2627,England: Championship,Southampton,Burnley,1,1,0,0,8,3,22,15,4,6,1.64,4.24,4.52
+2026-12-09,2627,England: National League,Barrow,Tamworth,3,0,2,0,6,4,11,4,6,2,1.73,3.76,3.86
+2026-12-09,2627,England: National League,Gateshead,Halifax,1,1,1,0,2,13,4,16,2,9,4.74,4.04,1.55
+2026-12-09,2627,England: National League,Scunthorpe,Fylde,4,5,1,1,2,5,13,11,7,6,2.51,3.87,2.24
+2026-12-09,2627,England: National League,Yeovil,Wealdstone,1,1,1,0,4,10,5,6,2,3,1.72,3.87,3.84
+2026-12-09,2627,Italy: Serie B,Arezzo,Cesena,2,1,1,1,9,4,16,12,10,5,2.88,3.13,2.37
+2026-12-09,2627,Italy: Serie B,Catanzaro,Virtus Entella,3,1,0,0,3,1,13,5,6,1,2.11,3.15,3.35
+2026-12-09,2627,Italy: Serie B,Empoli,Sudtirol,0,2,0,0,9,2,15,9,1,5,2.42,3.12,2.81
+2026-12-09,2627,Italy: Serie B,Palermo,Cremonese,2,2,1,1,2,4,20,12,8,5,1.82,3.60,3.81
+2026-12-09,2627,Italy: Serie B,Verona,Avellino,1,0,1,0,8,7,21,17,7,4,1.72,3.64,4.29
+2026-12-09,2627,Spain: Segunda División,Andorra,Mallorca,1,0,1,0,5,4,20,5,7,0,2.43,3.22,2.72
+2026-12-09,2627,Spain: Segunda División,Castellon,Eibar,2,0,2,0,4,2,11,7,4,2,1.56,4.06,4.86
+2026-12-09,2627,Spain: Segunda División,Granada,Tenerife,0,2,0,1,5,6,20,13,5,6,1.89,3.24,3.90
