@@ -1,3 +1,13 @@
 Tipo,Hora,Liga,Partido,Pronóstico,Prob.,Cuota justa,Cuota aprox. 22Bet,Favorito gana,Resultado,Acierto
-Modelo BC,17:45,UEFA Champions League,Slovan Bratislava vs Shakhtar Donetsk,Shakhtar Donetsk ou empate,80%,1.24,1.17,58%,0 - 3,Acertado
-Modelo BC,20:00,UEFA Champions League,Liverpool vs FC Porto,"Liverpool/empate e +1,5 golos",67%,1.49,1.33,63%,1 - 2,Fallado
+Modelo BC,17:45,UEFA Europa League,Jagiellonia vs Crystal Palace,Crystal Palace ou empate,80%,1.25,1.18,58%,,
+Modelo BC,17:45,UEFA Europa Conference League,Getafe vs Inter Club d'Escaldes,"Getafe/empate e +1,5 golos",75%,1.34,1.19,79%,,
+Modelo BC,17:45,UEFA Europa League,Hapoel Beer Sheva vs Juventus,"Juventus/empate e +1,5 golos",73%,1.37,1.22,74%,,
+Modelo BC,17:45,UEFA Europa League,AZ Alkmaar vs Sturm Graz,"AZ Alkmaar/empate e +1,5 golos",69%,1.44,1.28,67%,,
+Modelo BC,17:45,UEFA Europa League,Ararat-Armenia vs NEC Nijmegen,"NEC Nijmegen/empate e +1,5 golos",69%,1.46,1.30,66%,,
+Modelo BC,17:45,UEFA Europa League,Celje vs Olympiakos Piraeus,"Olympiakos Piraeus/empate e +1,5 golos",67%,1.49,1.33,63%,,
+Modelo BC,17:45,UEFA Europa Conference League,FC Iberia 1999 vs FK Crvena Zvezda,"FK Crvena Zvezda/empate e +1,5 golos",67%,1.49,1.33,63%,,
+Modelo BC,20:00,UEFA Europa League,Benfica vs OFI,"Benfica vence e -5,5 golos",76%,1.32,1.18,84%,,
+Modelo BC,20:00,UEFA Europa League,Bournemouth vs Plzen,"Bournemouth/empate e +1,5 golos",73%,1.37,1.22,75%,,
+Modelo BC,20:00,UEFA Europa Conference League,Heart Of Midlothian vs Borac Banja Luka,"Heart Of Midlothian/empate e +1,5 golos",69%,1.46,1.30,66%,,
+Modelo BC,20:00,UEFA Europa Conference League,Brighton vs Monaco,"Brighton/empate e +1,5 golos",68%,1.47,1.31,65%,,
+Modelo BC,20:00,UEFA Europa League,Bayer Leverkusen vs Beşiktaş,"Bayer Leverkusen/empate e +1,5 golos",68%,1.48,1.32,64%,,
