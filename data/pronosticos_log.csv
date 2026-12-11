@@ -1,14 +1,14 @@
 Fecha,Hora,Liga,Local,Visitante,Mercado,Probabilidad,Cuota justa,Muestra,Resultado,Acierto,Ganado (1/0),Tipo,Cuota casa,Beneficio 10€
-2026-12-10,20:00,UEFA Europa League,Benfica,OFI,"Benfica vence e -5,5 golos",76%,1.32,,,,,Modelo Bet Consulting,1.18,
-2026-12-10,20:00,UEFA Europa League,Bournemouth,Plzen,"Bournemouth/empate e +1,5 golos",73%,1.37,,,,,Modelo Bet Consulting,1.22,
-2026-12-10,20:00,UEFA Europa Conference League,Heart Of Midlothian,Borac Banja Luka,"Heart Of Midlothian/empate e +1,5 golos",69%,1.46,,,,,Modelo Bet Consulting,1.30,
-2026-12-10,20:00,UEFA Europa Conference League,Brighton,Monaco,"Brighton/empate e +1,5 golos",68%,1.47,,,,,Modelo Bet Consulting,1.31,
-2026-12-10,20:00,UEFA Europa League,Bayer Leverkusen,Beşiktaş,"Bayer Leverkusen/empate e +1,5 golos",68%,1.48,,,,,Modelo Bet Consulting,1.32,
-2026-12-10,17:45,UEFA Europa League,Jagiellonia,Crystal Palace,Crystal Palace ou empate,80%,1.25,,,,,Modelo Bet Consulting,1.18,
-2026-12-10,17:45,UEFA Europa Conference League,Getafe,Inter Club d'Escaldes,"Getafe/empate e +1,5 golos",75%,1.34,,,,,Modelo Bet Consulting,1.19,
+2026-12-10,20:00,UEFA Europa League,Benfica,OFI,"Benfica vence e -5,5 golos",76%,1.32,,6 - 1,Fallado,0,Modelo Bet Consulting,1.18,-10.00
+2026-12-10,20:00,UEFA Europa League,Bournemouth,Plzen,"Bournemouth/empate e +1,5 golos",73%,1.37,,2 - 3,Fallado,0,Modelo Bet Consulting,1.22,-10.00
+2026-12-10,20:00,UEFA Europa Conference League,Heart Of Midlothian,Borac Banja Luka,"Heart Of Midlothian/empate e +1,5 golos",69%,1.46,,1 - 0,Fallado,0,Modelo Bet Consulting,1.30,-10.00
+2026-12-10,20:00,UEFA Europa Conference League,Brighton,Monaco,"Brighton/empate e +1,5 golos",68%,1.47,,2 - 2,Acertado,1,Modelo Bet Consulting,1.31,3.10
+2026-12-10,20:00,UEFA Europa League,Bayer Leverkusen,Beşiktaş,"Bayer Leverkusen/empate e +1,5 golos",68%,1.48,,4 - 0,Acertado,1,Modelo Bet Consulting,1.32,3.20
+2026-12-10,17:45,UEFA Europa League,Jagiellonia,Crystal Palace,Crystal Palace ou empate,80%,1.25,,2 - 2,Acertado,1,Modelo Bet Consulting,1.18,1.80
+2026-12-10,17:45,UEFA Europa Conference League,Getafe,Inter Club d'Escaldes,"Getafe/empate e +1,5 golos",75%,1.34,,4 - 1,Acertado,1,Modelo Bet Consulting,1.19,1.90
 2026-12-10,17:45,UEFA Europa League,Hapoel Beer Sheva,Juventus,"Juventus/empate e +1,5 golos",73%,1.37,,,,,Modelo Bet Consulting,1.22,
-2026-12-10,17:45,UEFA Europa League,AZ Alkmaar,Sturm Graz,"AZ Alkmaar/empate e +1,5 golos",69%,1.44,,,,,Modelo Bet Consulting,1.28,
-2026-12-10,17:45,UEFA Europa League,Ararat-Armenia,NEC Nijmegen,"NEC Nijmegen/empate e +1,5 golos",69%,1.46,,,,,Modelo Bet Consulting,1.30,
+2026-12-10,17:45,UEFA Europa League,AZ Alkmaar,Sturm Graz,"AZ Alkmaar/empate e +1,5 golos",69%,1.44,,1 - 0,Fallado,0,Modelo Bet Consulting,1.28,-10.00
+2026-12-10,17:45,UEFA Europa League,Ararat-Armenia,NEC Nijmegen,"NEC Nijmegen/empate e +1,5 golos",69%,1.46,,2 - 3,Acertado,1,Modelo Bet Consulting,1.30,3.00
 2026-12-10,17:45,UEFA Europa League,Celje,Olympiakos Piraeus,"Olympiakos Piraeus/empate e +1,5 golos",67%,1.49,,,,,Modelo Bet Consulting,1.33,
 2026-12-10,17:45,UEFA Europa Conference League,FC Iberia 1999,FK Crvena Zvezda,"FK Crvena Zvezda/empate e +1,5 golos",67%,1.49,,,,,Modelo Bet Consulting,1.33,
 2026-12-09,20:00,UEFA Champions League,Liverpool,FC Porto,"Liverpool/empate e +1,5 golos",67%,1.49,,1 - 2,Fallado,0,Modelo Bet Consulting,1.33,-10.00
@@ -21,7 +21,7 @@ Fecha,Hora,Liga,Local,Visitante,Mercado,Probabilidad,Cuota justa,Muestra,Resulta
 2026-12-06,20:00,Spain: La Liga,Ath Madrid,Betis,"Atletico Madrid/empate e +1,5 golos",69%,1.45,,5 - 6,Fallado,0,Modelo Bet Consulting,1.29,-10.00
 2026-12-06,19:45,Italy: Serie A,Milan,Parma,"AC Milan/empate e +1,5 golos",78%,1.28,,1 - 0,Fallado,0,Modelo Bet Consulting,1.14,-10.00
 2026-12-06,17:00,Italy: Serie A,Juventus,Udinese,"Juventus/empate e +1,5 golos",68%,1.46,,4 - 0,Acertado,1,Modelo Bet Consulting,1.30,3.00
-2026-12-06,15:15,Spain: La Liga,Ath Bilbao,Real Madrid,"Real Madrid/empate e +1,5 golos",71%,1.42,,,,,Modelo Bet Consulting,1.26,
+2026-12-06,15:15,Spain: La Liga,Ath Bilbao,Real Madrid,"Real Madrid/empate e +1,5 golos",71%,1.42,,1 - 1,Acertado,1,Modelo Bet Consulting,1.26,2.60
 2026-12-06,14:30,Germany: Bundesliga,Schalke 04,Dortmund,Borussia Dortmund ou empate,81%,1.24,,0 - 1,Acertado,1,Modelo Bet Consulting,1.16,1.60
 2026-12-06,13:30,Netherlands: Eredivisie,Ajax,Utrecht,"Ajax/empate e +1,5 golos",79%,1.26,,4 - 0,Acertado,1,Modelo Bet Consulting,1.12,1.20
 2026-12-06,13:30,Netherlands: Eredivisie,Go Ahead Eagles,Twente,"FC Twente/empate e +1,5 golos",71%,1.41,,3 - 2,Fallado,0,Modelo Bet Consulting,1.25,-10.00
@@ -35,7 +35,7 @@ Fecha,Hora,Liga,Local,Visitante,Mercado,Probabilidad,Cuota justa,Muestra,Resulta
 2026-12-05,17:00,Italy: Serie A,Frosinone,Inter,"Inter Milan/empate e +1,5 golos",76%,1.31,,4 - 4,Acertado,1,Modelo Bet Consulting,1.17,1.70
 2026-12-05,16:15,France: Ligue 1,Lille,Auxerre,"Lille/empate e +1,5 golos",68%,1.47,,1 - 1,Acertado,1,Modelo Bet Consulting,1.30,3.00
 2026-12-05,15:30,Portugal: Primeira Liga,Nacional,Benfica,"Benfica vence e +1,5 golos",75%,1.33,,0 - 4,Acertado,1,Modelo Bet Consulting,1.18,1.80
-2026-12-05,15:30,Netherlands: Eredivisie,Willem II,Feyenoord,"Feyenoord vence e +1,5 golos",73%,1.37,,,,,Modelo Bet Consulting,1.22,
+2026-12-05,15:30,Netherlands: Eredivisie,Willem II,Feyenoord,"Feyenoord vence e +1,5 golos",73%,1.37,,1 - 0,Fallado,0,Modelo Bet Consulting,1.22,-10.00
 2026-12-05,15:00,England: Premier League,Aston Villa,Crystal Palace,Aston Villa ou empate,80%,1.26,,3 - 3,Acertado,1,Modelo Bet Consulting,1.18,1.80
 2026-12-05,15:00,England: Premier League,Bournemouth,Hull,"Bournemouth/empate e +1,5 golos",72%,1.38,,0 - 2,Fallado,0,Modelo Bet Consulting,1.23,-10.00
 2026-12-05,15:00,England: Premier League,Man United,Coventry,"Manchester United/empate e +1,5 golos",71%,1.42,,3 - 1,Acertado,1,Modelo Bet Consulting,1.26,2.60
@@ -43,7 +43,7 @@ Fecha,Hora,Liga,Local,Visitante,Mercado,Probabilidad,Cuota justa,Muestra,Resulta
 2026-12-05,14:30,Germany: Bundesliga,RB Leipzig,Mainz,"RB Leipzig/empate e +1,5 golos",74%,1.35,,1 - 3,Fallado,0,Modelo Bet Consulting,1.20,-10.00
 2026-12-05,14:30,Germany: Bundesliga,Leverkusen,M'gladbach,"Bayer Leverkusen vence e +1,5 golos",69%,1.45,,3 - 1,Acertado,1,Modelo Bet Consulting,1.29,2.90
 2026-12-05,14:00,Italy: Serie A,Monza,Como,"Como/empate e +1,5 golos",75%,1.34,,2 - 0,Fallado,0,Modelo Bet Consulting,1.19,-10.00
-2026-12-04,20:15,Portugal: Primeira Liga,Sp Lisbon,Maritimo,"Sporting CP vence e +1,5 golos",75%,1.34,,,,,Modelo Bet Consulting,1.19,
+2026-12-04,20:15,Portugal: Primeira Liga,Sp Lisbon,Maritimo,"Sporting CP vence e +1,5 golos",75%,1.34,,3 - 2,Acertado,1,Modelo Bet Consulting,1.19,1.90
 2026-12-04,19:45,France: Ligue 1,Toulouse,Paris SG,"Paris Saint-Germain/empate e +1,5 golos",76%,1.32,,0 - 2,Acertado,1,Modelo Bet Consulting,1.17,1.70
 2026-12-04,19:30,Germany: Bundesliga,Bayern Munich,Paderborn,"Bayern Munich vence e +1,5 golos",81%,1.24,,1 - 0,Fallado,0,Modelo Bet Consulting,1.10,-10.00
 2026-12-03,20:00,England: Premier League,Tottenham,Fulham,Tottenham Hotspur ou empate,80%,1.25,,1 - 1,Acertado,1,Modelo Bet Consulting,1.18,1.80

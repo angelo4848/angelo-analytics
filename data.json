@@ -1029,7 +1029,7 @@
   {
    "fecha": "2026-12-10",
    "titulo": "Combinada del día",
-   "estado": "pendiente",
+   "estado": "perdida",
    "cuota_total": 1.61,
    "patas": [
     {
@@ -1038,12 +1038,13 @@
      "partido": "Bournemouth vs Plzen",
      "mercado": "Bournemouth o empate + más de 1,5 goles",
      "cuota": 1.22,
-     "estado": "pendiente",
+     "estado": "perdida",
      "analisis": [
       "Favorito claro de liga grande · probabilidad estimada 73%",
       "Cuota aproximada 1,22 · revisa la cuota en tu casa",
       "Elegido por el pick automático: la combinación más segura del día"
-     ]
+     ],
+     "resultado": "2 - 3"
     },
     {
      "liga": "UEFA Europa League",
@@ -1051,12 +1052,13 @@
      "partido": "Bayer Leverkusen vs Beşiktaş",
      "mercado": "Bayer Leverkusen o empate + más de 1,5 goles",
      "cuota": 1.32,
-     "estado": "pendiente",
+     "estado": "ganada",
      "analisis": [
       "Favorito claro de liga grande · probabilidad estimada 68%",
       "Cuota aproximada 1,32 · revisa la cuota en tu casa",
       "Elegido por el pick automático: la combinación más segura del día"
-     ]
+     ],
+     "resultado": "4 - 0"
     }
    ]
   }
