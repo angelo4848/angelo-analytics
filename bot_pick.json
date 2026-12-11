@@ -1,24 +1,5 @@
 {
- "fecha": "2026-12-10",
- "cuota": 1.61,
- "avisado": true,
- "legs": [
-  {
-   "Fecha": "2026-12-10",
-   "Local": "Bournemouth",
-   "Visitante": "Plzen",
-   "Liga": "UEFA Europa League",
-   "Pronóstico": "Bournemouth o empate + más de 1,5 goles",
-   "Cuota": "1.22"
-  },
-  {
-   "Fecha": "2026-12-10",
-   "Local": "Bayer Leverkusen",
-   "Visitante": "Beşiktaş",
-   "Liga": "UEFA Europa League",
-   "Pronóstico": "Bayer Leverkusen o empate + más de 1,5 goles",
-   "Cuota": "1.32"
-  }
- ],
- "estado": "perdida"
+ "fecha": "2026-12-11",
+ "legs": [],
+ "avisado": true
 }
