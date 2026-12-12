@@ -2871,27 +2871,29 @@
    "liga": "Australia: A-League",
    "local": "Central Coast Mariners",
    "visitante": "Brisbane Roar",
-   "tendencia": "★★★ Brisbane Roar o empate · cuota ~1,32",
+   "tendencia": "★★★ Brisbane Roar o empate · cuota ~1,32 · ✓ acertado",
    "cuotas": [
     3.4,
     3.65,
     2.07
    ],
    "tipo": "AWAY DC",
-   "inicio": "2026-12-12T06:00:00+00:00"
+   "inicio": "2026-12-12T06:00:00+00:00",
+   "resultado": "0 - 1"
   },
   {
    "liga": "Australia: A-League",
    "local": "Melbourne Victory",
    "visitante": "Newcastle Jets",
-   "tendencia": "★★★ Melbourne Victory o empate · cuota ~1,31",
+   "tendencia": "★★★ Melbourne Victory o empate · cuota ~1,31 · ✓ acertado",
    "cuotas": [
     1.95,
     4.0,
     3.3
    ],
    "tipo": "HOME DC",
-   "inicio": "2026-12-12T08:40:00+00:00"
+   "inicio": "2026-12-12T08:40:00+00:00",
+   "resultado": "2 - 1"
   },
   {
    "liga": "Austria: Bundesliga",
@@ -3495,14 +3497,15 @@
    "liga": "Indonesia: Liga 1",
    "local": "Persepam Madura Utd",
    "visitante": "Isenmulang Kalteng",
-   "tendencia": "★★★ Gana Persepam Madura Utd · cuota 1,52",
+   "tendencia": "★★★ Gana Persepam Madura Utd · cuota 1,52 · ✗ fallado",
    "cuotas": [
     1.52,
     4.1,
     5.3
    ],
    "tipo": "HOME WIN",
-   "inicio": "2026-12-12T08:30:00+00:00"
+   "inicio": "2026-12-12T08:30:00+00:00",
+   "resultado": "0 - 1"
   },
   {
    "liga": "Indonesia: Liga 1",
@@ -3625,14 +3628,15 @@
    "liga": "Japan: J1 League",
    "local": "Gamba Osaka",
    "visitante": "Tokyo Verdy",
-   "tendencia": "★★★ Gamba Osaka o empate · cuota ~1,19",
+   "tendencia": "★★★ Gamba Osaka o empate · cuota ~1,19 · ✓ acertado",
    "cuotas": [
     1.72,
     3.86,
     4.88
    ],
    "tipo": "HOME DC",
-   "inicio": "2026-12-12T07:00:00+00:00"
+   "inicio": "2026-12-12T07:00:00+00:00",
+   "resultado": "1 - 0"
   },
   {
    "liga": "Kenya: FKF Premier League",
@@ -3703,14 +3707,15 @@
    "liga": "Malaysia: Super League",
    "local": "Penang",
    "visitante": "Johor Darul Takzim FC",
-   "tendencia": "★★★ Gana Johor Darul Takzim FC · cuota 1,05",
+   "tendencia": "★★★ Gana Johor Darul Takzim FC · cuota 1,05 · ✓ acertado",
    "cuotas": [
     21.0,
     17.0,
     1.05
    ],
    "tipo": "AWAY WIN",
-   "inicio": "2026-12-12T08:45:00+00:00"
+   "inicio": "2026-12-12T08:45:00+00:00",
+   "resultado": "0 - 1"
   },
   {
    "liga": "Malaysia: Super League",
@@ -5458,14 +5463,15 @@
    "liga": "Japan: J2 League",
    "local": "Iwaki",
    "visitante": "Tokushima Vortis",
-   "tendencia": "★★★ Iwaki o empate · cuota ~1,24",
+   "tendencia": "★★★ Iwaki o empate · cuota ~1,24 · ✓ acertado",
    "cuotas": [
     1.95,
     3.4,
     3.7
    ],
    "tipo": "HOME DC",
-   "inicio": "2026-12-12T06:00:00+00:00"
+   "inicio": "2026-12-12T06:00:00+00:00",
+   "resultado": "0 - 0"
   },
   {
    "liga": "Japan: J3 League",
@@ -5523,14 +5529,15 @@
    "liga": "Japan: J3 League",
    "local": "FC Ryukyu",
    "visitante": "Nara Club",
-   "tendencia": "★★★ FC Ryukyu o empate · cuota ~1,36",
+   "tendencia": "★★★ FC Ryukyu o empate · cuota ~1,36 · ✓ acertado",
    "cuotas": [
     2.23,
     3.5,
     2.58
    ],
    "tipo": "HOME DC",
-   "inicio": "2026-12-12T06:00:00+00:00"
+   "inicio": "2026-12-12T06:00:00+00:00",
+   "resultado": "3 - 2"
   },
   {
    "liga": "Jordan: League",
@@ -5809,40 +5816,43 @@
    "liga": "Romania: Liga II",
    "local": "Chindia Targoviste",
    "visitante": "Dumbrăviţa",
-   "tendencia": "★★★ Gana Chindia Targoviste · cuota 1,17",
+   "tendencia": "★★★ Gana Chindia Targoviste · cuota 1,17 · ✓ acertado",
    "cuotas": [
     1.17,
     6.0,
     11.0
    ],
    "tipo": "HOME WIN",
-   "inicio": "2026-12-12T09:00:00+00:00"
+   "inicio": "2026-12-12T09:00:00+00:00",
+   "resultado": "4 - 1"
   },
   {
    "liga": "Romania: Liga II",
    "local": "ASA Targu Mures",
    "visitante": "Popești-Leordeni",
-   "tendencia": "★★★ ASA Targu Mures o empate · cuota ~1,33",
+   "tendencia": "★★★ ASA Targu Mures o empate · cuota ~1,33 · ✓ acertado",
    "cuotas": [
     2.15,
     3.5,
     2.75
    ],
    "tipo": "HOME DC",
-   "inicio": "2026-12-12T09:00:00+00:00"
+   "inicio": "2026-12-12T09:00:00+00:00",
+   "resultado": "1 - 2"
   },
   {
    "liga": "Romania: Liga II",
    "local": "Viitorul Şelimbăr",
    "visitante": "FC Bacau",
-   "tendencia": "★★★ FC Bacau o empate · cuota ~1,15",
+   "tendencia": "★★★ FC Bacau o empate · cuota ~1,15 · ✓ acertado",
    "cuotas": [
     4.65,
     3.75,
     1.65
    ],
    "tipo": "AWAY DC",
-   "inicio": "2026-12-12T09:00:00+00:00"
+   "inicio": "2026-12-12T09:00:00+00:00",
+   "resultado": "0 - 1"
   },
   {
    "liga": "Romania: Liga II",
@@ -5861,14 +5871,15 @@
    "liga": "Romania: Liga II",
    "local": "Metaloglobus",
    "visitante": "Gloria Bistriţa",
-   "tendencia": "★★★ Metaloglobus o empate · cuota ~1,28",
+   "tendencia": "★★★ Metaloglobus o empate · cuota ~1,28 · ✗ fallado",
    "cuotas": [
     2.12,
     3.25,
     3.3
    ],
    "tipo": "HOME DC",
-   "inicio": "2026-12-12T09:00:00+00:00"
+   "inicio": "2026-12-12T09:00:00+00:00",
+   "resultado": "1 - 2"
   },
   {
    "liga": "Romania: Liga II",
