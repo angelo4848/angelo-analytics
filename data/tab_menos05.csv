@@ -48,7 +48,7 @@ Hora,Liga,Local,Visitante,Prob 0-0 descanso,"Cuota justa −0,5","Prob −1,5 1.
 16:15,Italy: Serie B,Cesena,Palermo,32%,3.10,69%,1.44,1.04,2060,Sí,Histórico 5 años,,
 15:00,Scotland: Championship,Inverness CT,Queen's Park,32%,3.11,69%,1.45,1.10,983,Sí,Histórico 5 años,,
 12:00,Germany: 2. Bundesliga,Hertha BSC,SV Darmstadt 98,32%,3.11,68%,1.47,1.03,1656,Sí,Histórico 5 años,,
-14:00,Italy: Serie B,Juve Stabia,Padova,32%,3.12,69%,1.45,1.05,2060,Sí,Histórico 5 años,,
+14:00,Italy: Serie B,Juve Stabia,Padova,32%,3.12,69%,1.45,1.05,2060,Sí,Histórico 5 años,1 - 1,2 - 1
 15:00,England: Championship,Blackburn,Derby,32%,3.13,69%,1.46,1.11,3000,Sí,Histórico 5 años,,
 15:00,Scotland: League One,Cove Rangers,Queen of the South,32%,3.15,68%,1.46,1.08,984,Sí,Histórico 5 años,,
 06:00,Japan: J3 League,Osaka,Sagamihara,32%,3.17,68%,1.47,1.00,9,No,Registro ESPN/SofaScore (muestra baja),,
@@ -94,7 +94,7 @@ Hora,Liga,Local,Visitante,Prob 0-0 descanso,"Cuota justa −0,5","Prob −1,5 1.
 15:00,England: League Two,Bristol Rovers,Accrington ST,30%,3.33,66%,1.51,1.23,2973,Sí,Histórico 5 años,,
 06:00,Australia: A-League,Central Coast Mariners,Brisbane Roar,30%,3.33,66%,1.51,1.05,20,No,Registro ESPN/SofaScore,0 - 1,0 - 1
 08:40,Australia: A-League,Melbourne Victory,Newcastle Jets,30%,3.33,66%,1.51,1.05,20,No,Registro ESPN/SofaScore,1 - 0,2 - 1
-14:00,Italy: Serie B,Mantova,Benevento,30%,3.37,66%,1.51,1.17,2060,Sí,Histórico 5 años,,
+14:00,Italy: Serie B,Mantova,Benevento,30%,3.37,66%,1.51,1.17,2060,Sí,Histórico 5 años,0 - 0,1 - 1
 12:00,Germany: 2. Bundesliga,Eintracht Braunschweig,Karlsruher SC,30%,3.38,65%,1.53,1.15,1656,Sí,Histórico 5 años,4 - 1,4 - 2
 12:30,Romania: Liga I,Csikszereda,Farul Constanta,29%,3.40,65%,1.53,1.00,7,No,Registro ESPN/SofaScore (muestra baja),,
 13:45,Poland: Ekstraklasa,Wieczysta Kraków,Radomiak Radom,29%,3.40,65%,1.53,1.14,7,No,Registro ESPN/SofaScore (muestra baja),,
@@ -147,6 +147,7 @@ Hora,Liga,Local,Visitante,Prob 0-0 descanso,"Cuota justa −0,5","Prob −1,5 1.
 19:45,France: Ligue 1,Angers,Strasbourg,26%,3.83,62%,1.62,1.38,1795,Sí,Histórico 5 años,,
 15:15,Spain: La Liga,Villarreal,Rayo Vallecano,26%,3.84,60%,1.67,1.59,2052,Sí,Histórico 5 años,,
 15:00,Scotland: League Two,Spartans,Stirling Albion,26%,3.85,60%,1.67,1.46,979,Sí,Histórico 5 años,,
+14:00,India: Indian Super League,Inter Kashi,NorthEast United,26%,3.88,61%,1.65,1.38,21,No,Registro ESPN/SofaScore,0 - 0,0 - 4
 15:00,England: League Two,Barnet,Northampton,26%,3.89,60%,1.66,1.51,2973,Sí,Histórico 5 años,,
 15:00,Scotland: League Two,Clyde,Elgin City,25%,3.94,59%,1.69,1.51,979,Sí,Histórico 5 años,,
 15:00,England: League One,Luton,Wigan,25%,3.94,60%,1.65,1.44,2964,Sí,Histórico 5 años,,
@@ -166,7 +167,7 @@ Hora,Liga,Local,Visitante,Prob 0-0 descanso,"Cuota justa −0,5","Prob −1,5 1.
 16:00,Austria: Bundesliga,WSG Wattens,SCR Altach,25%,4.00,60%,1.68,1.83,18,No,Registro ESPN/SofaScore,,
 18:30,Austria: Bundesliga,Rapid Vienna,Ried,25%,4.00,60%,1.68,1.83,18,No,Registro ESPN/SofaScore,,
 15:00,England: Championship,Sheffield Utd,Burnley,25%,4.04,59%,1.70,1.58,3000,Sí,Histórico 5 años,,
-14:00,Italy: Serie B,Pisa,Ascoli,25%,4.04,59%,1.69,1.51,2060,Sí,Histórico 5 años,,
+14:00,Italy: Serie B,Pisa,Ascoli,25%,4.04,59%,1.69,1.51,2060,Sí,Histórico 5 años,1 - 1,1 - 1
 15:00,England: League One,Doncaster,Bromley,25%,4.06,59%,1.70,1.52,2964,Sí,Histórico 5 años,,
 17:45,Netherlands: Eredivisie,Heerenveen,GO Ahead Eagles,25%,4.06,58%,1.72,1.41,1664,Sí,Histórico 5 años,,
 15:00,England: National League - North,Macclesfield,Worksop Town,24%,4.10,58%,1.72,2.00,11,No,Registro ESPN/SofaScore (muestra baja),,
@@ -179,7 +180,6 @@ Hora,Liga,Local,Visitante,Prob 0-0 descanso,"Cuota justa −0,5","Prob −1,5 1.
 17:45,Spain: Primera División RFEF - Group 1,Unionistas de Salamanca,Ponferradina,24%,4.12,58%,1.74,1.14,7,No,Registro ESPN/SofaScore (muestra baja),,
 17:45,Spain: Primera División RFEF - Group 1,Real Unión,Pontevedra,24%,4.12,58%,1.74,1.14,7,No,Registro ESPN/SofaScore (muestra baja),,
 17:45,Spain: Primera División RFEF - Group 1,CD Coria,UD Logroñés,24%,4.12,58%,1.74,1.14,7,No,Registro ESPN/SofaScore (muestra baja),,
-14:00,India: Indian Super League,Inter Kashi,NorthEast United,24%,4.14,57%,1.75,1.45,20,No,Registro ESPN/SofaScore,,
 20:00,Spain: La Liga,Real Betis,Racing Santander,24%,4.14,55%,1.80,1.84,2052,Sí,Histórico 5 años,,
 14:30,Germany: Bundesliga,1. FC Köln,RB Leipzig,24%,4.16,57%,1.76,1.45,1637,Sí,Histórico 5 años,,
 12:30,England: League Two,Chesterfield,Grimsby,24%,4.18,56%,1.80,1.75,2973,Sí,Histórico 5 años,0 - 0,1 - 0

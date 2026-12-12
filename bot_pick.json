@@ -1,5 +1,31 @@
 {
- "fecha": "2026-12-11",
- "legs": [],
- "avisado": true
+ "fecha": "2026-12-12",
+ "cuota": 1.64,
+ "avisado": false,
+ "legs": [
+  {
+   "Fecha": "2026-12-12",
+   "Local": "Malaga",
+   "Visitante": "Barcelona",
+   "Liga": "Spain: La Liga",
+   "Pronóstico": "Más de 2,5 goles",
+   "Cuota": "1.17"
+  },
+  {
+   "Fecha": "2026-12-12",
+   "Local": "Heerenveen",
+   "Visitante": "Go Ahead Eagles",
+   "Liga": "Netherlands: Eredivisie",
+   "Pronóstico": "Heerenveen o empate",
+   "Cuota": "1.21"
+  },
+  {
+   "Fecha": "2026-12-12",
+   "Local": "Gil Vicente",
+   "Visitante": "Sporting CP",
+   "Liga": "Portugal: Primeira Liga",
+   "Pronóstico": "Sporting CP o empate",
+   "Cuota": "1.16"
+  }
+ ]
 }
