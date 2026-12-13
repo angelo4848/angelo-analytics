@@ -1,7 +1,7 @@
 {
  "fecha": "2026-12-12",
  "cuota": 1.64,
- "avisado": false,
+ "avisado": true,
  "legs": [
   {
    "Fecha": "2026-12-12",
@@ -27,5 +27,6 @@
    "Pronóstico": "Sporting CP o empate",
    "Cuota": "1.16"
   }
- ]
+ ],
+ "estado": "ganada"
 }

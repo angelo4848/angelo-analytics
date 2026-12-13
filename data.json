@@ -1065,7 +1065,7 @@
   {
    "fecha": "2026-12-12",
    "titulo": "Combinada del día",
-   "estado": "pendiente",
+   "estado": "ganada",
    "cuota_total": 1.64,
    "patas": [
     {
@@ -1074,12 +1074,13 @@
      "partido": "Malaga vs Barcelona",
      "mercado": "Más de 2,5 goles",
      "cuota": 1.17,
-     "estado": "pendiente",
+     "estado": "ganada",
      "analisis": [
       "Favorito claro de liga grande · probabilidad estimada 81%",
       "Cuota aproximada 1,17 · revisa la cuota en tu casa",
       "Elegido por el pick automático: la combinación más segura del día"
-     ]
+     ],
+     "resultado": "0 - 6"
     },
     {
      "liga": "Netherlands: Eredivisie",
@@ -1087,12 +1088,13 @@
      "partido": "Heerenveen vs Go Ahead Eagles",
      "mercado": "Heerenveen o empate",
      "cuota": 1.21,
-     "estado": "pendiente",
+     "estado": "ganada",
      "analisis": [
       "Favorito claro de liga grande · probabilidad estimada 77%",
       "Cuota aproximada 1,21 · revisa la cuota en tu casa",
       "Elegido por el pick automático: la combinación más segura del día"
-     ]
+     ],
+     "resultado": "3 - 0"
     },
     {
      "liga": "Portugal: Primeira Liga",
@@ -1100,12 +1102,13 @@
      "partido": "Gil Vicente vs Sporting CP",
      "mercado": "Sporting CP o empate",
      "cuota": 1.16,
-     "estado": "pendiente",
+     "estado": "ganada",
      "analisis": [
       "Favorito claro de liga grande · probabilidad estimada 81%",
       "Cuota aproximada 1,16 · revisa la cuota en tu casa",
       "Elegido por el pick automático: la combinación más segura del día"
-     ]
+     ],
+     "resultado": "0 - 4"
     }
    ]
   }
