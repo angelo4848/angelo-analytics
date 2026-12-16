@@ -1170,27 +1170,29 @@
    "liga": "Indonesia: Liga 1",
    "local": "Persija",
    "visitante": "Persepam Madura Utd",
-   "tendencia": "★★★ Gana Persija · cuota 1,27",
+   "tendencia": "★★★ Gana Persija · cuota 1,27 · ✓ acertado",
    "cuotas": [
     1.27,
     5.2,
     9.2
    ],
    "tipo": "HOME WIN",
-   "inicio": "2026-12-16T08:30:00+00:00"
+   "inicio": "2026-12-16T08:30:00+00:00",
+   "resultado": "1 - 0"
   },
   {
    "liga": "Japan: J1 League",
    "local": "Gamba Osaka",
    "visitante": "Kashiwa Reysol",
-   "tendencia": "★★★ Kashiwa Reysol o empate · cuota ~1,27",
+   "tendencia": "★★★ Kashiwa Reysol o empate · cuota ~1,27 · ✗ fallado",
    "cuotas": [
     3.6,
     3.8,
     1.9
    ],
    "tipo": "AWAY DC",
-   "inicio": "2026-12-16T10:00:00+00:00"
+   "inicio": "2026-12-16T10:00:00+00:00",
+   "resultado": "1 - 0"
   },
   {
    "liga": "Poland: Ekstraklasa",
@@ -1274,27 +1276,29 @@
    "liga": "Iran: Azadegan League",
    "local": "Be'sat Kermanshah",
    "visitante": "Naft Masjed Soleyman",
-   "tendencia": "★★★ Be'sat Kermanshah o empate · cuota ~1,31",
+   "tendencia": "★★★ Be'sat Kermanshah o empate · cuota ~1,31 · ✓ acertado",
    "cuotas": [
     2.31,
     3.0,
     2.91
    ],
    "tipo": "HOME DC",
-   "inicio": "2026-12-16T10:30:00+00:00"
+   "inicio": "2026-12-16T10:30:00+00:00",
+   "resultado": "1 - 1"
   },
   {
    "liga": "Iran: Azadegan League",
    "local": "Havadar",
    "visitante": "Naft Gachsaran",
-   "tendencia": "★★★ Naft Gachsaran o empate · cuota ~1,21",
+   "tendencia": "★★★ Naft Gachsaran o empate · cuota ~1,21 · ✓ acertado",
    "cuotas": [
     3.52,
     2.96,
     2.05
    ],
    "tipo": "AWAY DC",
-   "inicio": "2026-12-16T10:30:00+00:00"
+   "inicio": "2026-12-16T10:30:00+00:00",
+   "resultado": "1 - 1"
   },
   {
    "liga": "Italy: Coppa Italia",
