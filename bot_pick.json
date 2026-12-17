@@ -1,5 +1,23 @@
 {
- "fecha": "2026-12-16",
- "legs": [],
- "avisado": true
+ "fecha": "2026-12-17",
+ "cuota": 1.66,
+ "avisado": false,
+ "legs": [
+  {
+   "Fecha": "2026-12-17",
+   "Local": "FK Jablonec",
+   "Visitante": "FC Iberia 1999",
+   "Liga": "UEFA Europa Conference League",
+   "Pronóstico": "FK Jablonec o empate + más de 1,5 goles",
+   "Cuota": "1.28"
+  },
+  {
+   "Fecha": "2026-12-17",
+   "Local": "Ajax",
+   "Visitante": "Getafe",
+   "Liga": "UEFA Europa Conference League",
+   "Pronóstico": "Ajax o empate + más de 1,5 goles",
+   "Cuota": "1.30"
+  }
+ ]
 }
