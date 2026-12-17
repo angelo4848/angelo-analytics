@@ -1,7 +1,7 @@
 {
  "fecha": "2026-12-17",
  "cuota": 1.66,
- "avisado": false,
+ "avisado": true,
  "legs": [
   {
    "Fecha": "2026-12-17",
@@ -19,5 +19,6 @@
    "Pronóstico": "Ajax o empate + más de 1,5 goles",
    "Cuota": "1.30"
   }
- ]
+ ],
+ "estado": "perdida"
 }

@@ -1115,7 +1115,7 @@
   {
    "fecha": "2026-12-17",
    "titulo": "Combinada del día",
-   "estado": "pendiente",
+   "estado": "perdida",
    "cuota_total": 1.66,
    "patas": [
     {
@@ -1124,12 +1124,13 @@
      "partido": "FK Jablonec vs FC Iberia 1999",
      "mercado": "FK Jablonec o empate + más de 1,5 goles",
      "cuota": 1.28,
-     "estado": "pendiente",
+     "estado": "perdida",
      "analisis": [
       "Favorito claro de liga grande · probabilidad estimada 70%",
       "Cuota aproximada 1,28 · revisa la cuota en tu casa",
       "Elegido por el pick automático: la combinación más segura del día"
-     ]
+     ],
+     "resultado": "1 - 0"
     },
     {
      "liga": "UEFA Europa Conference League",
@@ -1137,12 +1138,13 @@
      "partido": "Ajax vs Getafe",
      "mercado": "Ajax o empate + más de 1,5 goles",
      "cuota": 1.3,
-     "estado": "pendiente",
+     "estado": "perdida",
      "analisis": [
       "Favorito claro de liga grande · probabilidad estimada 68%",
       "Cuota aproximada 1,30 · revisa la cuota en tu casa",
       "Elegido por el pick automático: la combinación más segura del día"
-     ]
+     ],
+     "resultado": "1 - 2"
     }
    ]
   }
@@ -1165,118 +1167,127 @@
    "liga": "UEFA Europa Conference League",
    "local": "Atalanta",
    "visitante": "Mjallby AIF",
-   "tendencia": "★★★ Gana Atalanta · cuota 1,18",
+   "tendencia": "★★★ Gana Atalanta · cuota 1,18 · ✓ acertado",
    "cuotas": [
     1.18,
     6.8,
     12.0
    ],
    "tipo": "HOME WIN",
-   "inicio": "2026-12-17T20:00:00+00:00"
+   "inicio": "2026-12-17T20:00:00+00:00",
+   "resultado": "4 - 0"
   },
   {
    "liga": "UEFA Europa Conference League",
    "local": "Inter Club d'Escaldes",
    "visitante": "Aarhus",
-   "tendencia": "★★★ Gana Aarhus · cuota 1,52",
+   "tendencia": "★★★ Gana Aarhus · cuota 1,52 · ✗ fallado",
    "cuotas": [
     5.2,
     4.4,
     1.52
    ],
    "tipo": "AWAY WIN",
-   "inicio": "2026-12-17T20:00:00+00:00"
+   "inicio": "2026-12-17T20:00:00+00:00",
+   "resultado": "0 - 0"
   },
   {
    "liga": "UEFA Europa Conference League",
    "local": "Borac Banja Luka",
    "visitante": "Riga",
-   "tendencia": "★★★ Borac Banja Luka o empate · cuota ~1,25",
+   "tendencia": "★★★ Borac Banja Luka o empate · cuota ~1,25 · ✗ fallado",
    "cuotas": [
     1.9,
     3.65,
     3.6
    ],
    "tipo": "HOME DC",
-   "inicio": "2026-12-17T20:00:00+00:00"
+   "inicio": "2026-12-17T20:00:00+00:00",
+   "resultado": "0 - 6"
   },
   {
    "liga": "UEFA Europa Conference League",
    "local": "CSKA Sofia",
    "visitante": "FC Thun",
-   "tendencia": "★★★ Gana CSKA Sofia · cuota 1,66",
+   "tendencia": "★★★ Gana CSKA Sofia · cuota 1,66 · ✓ acertado",
    "cuotas": [
     1.66,
     4.0,
     4.5
    ],
    "tipo": "HOME WIN",
-   "inicio": "2026-12-17T20:00:00+00:00"
+   "inicio": "2026-12-17T20:00:00+00:00",
+   "resultado": "4 - 1"
   },
   {
    "liga": "UEFA Europa Conference League",
    "local": "FK Jablonec",
    "visitante": "FC Iberia 1999",
-   "tendencia": "★★★ Gana FK Jablonec · cuota 1,40",
+   "tendencia": "★★★ Gana FK Jablonec · cuota 1,40 · ✓ acertado",
    "cuotas": [
     1.4,
     5.0,
     7.0
    ],
    "tipo": "HOME WIN",
-   "inicio": "2026-12-17T20:00:00+00:00"
+   "inicio": "2026-12-17T20:00:00+00:00",
+   "resultado": "1 - 0"
   },
   {
    "liga": "UEFA Europa Conference League",
    "local": "Ajax",
    "visitante": "Getafe",
-   "tendencia": "★★★ Gana Ajax · cuota 1,42",
+   "tendencia": "★★★ Gana Ajax · cuota 1,42 · ✗ fallado",
    "cuotas": [
     1.42,
     4.6,
     6.4
    ],
    "tipo": "HOME WIN",
-   "inicio": "2026-12-17T20:00:00+00:00"
+   "inicio": "2026-12-17T20:00:00+00:00",
+   "resultado": "1 - 2"
   },
   {
    "liga": "UEFA Europa Conference League",
    "local": "SC Braga",
    "visitante": "Egnatia Rrogozhinë",
-   "tendencia": "★★★ Gana SC Braga · cuota 1,22",
+   "tendencia": "★★★ Gana SC Braga · cuota 1,22 · ✓ acertado",
    "cuotas": [
     1.22,
     6.5,
     11.0
    ],
    "tipo": "HOME WIN",
-   "inicio": "2026-12-17T20:00:00+00:00"
+   "inicio": "2026-12-17T20:00:00+00:00",
+   "resultado": "4 - 2"
   },
   {
    "liga": "UEFA Europa Conference League",
    "local": "Gent",
    "visitante": "Brann",
-   "tendencia": "★★★ Gana Gent · cuota 1,65",
+   "tendencia": "★★★ Gana Gent · cuota 1,65 · ✓ acertado",
    "cuotas": [
     1.65,
     4.1,
     4.5
    ],
    "tipo": "HOME WIN",
-   "inicio": "2026-12-17T20:00:00+00:00"
+   "inicio": "2026-12-17T20:00:00+00:00",
+   "resultado": "2 - 0"
   },
   {
    "liga": "UEFA Europa Conference League",
    "local": "Kauno Žalgiris",
    "visitante": "SC Freiburg",
-   "tendencia": "★★★ Gana SC Freiburg · cuota 1,22",
+   "tendencia": "★★★ Gana SC Freiburg · cuota 1,22 · ✓ acertado",
    "cuotas": [
     11.0,
     6.0,
     1.22
    ],
    "tipo": "AWAY WIN",
-   "inicio": "2026-12-17T20:00:00+00:00"
+   "inicio": "2026-12-17T20:00:00+00:00",
+   "resultado": "0 - 3"
   },
   {
    "liga": "Azerbaijan: Premyer Liqa",
@@ -1323,14 +1334,15 @@
    "liga": "England: League Two",
    "local": "Crewe",
    "visitante": "Salford City",
-   "tendencia": "★★★ Salford City o empate · cuota ~1,33",
+   "tendencia": "★★★ Salford City o empate · cuota ~1,33 · ✓ acertado",
    "cuotas": [
     3.2,
     3.6,
     2.1
    ],
    "tipo": "AWAY DC",
-   "inicio": "2026-12-17T20:00:00+00:00"
+   "inicio": "2026-12-17T20:00:00+00:00",
+   "resultado": "1 - 1"
   },
   {
    "liga": "Honduras: Liga Nacional",
@@ -1447,14 +1459,15 @@
    "liga": "Poland: Ekstraklasa",
    "local": "Wisla Plock",
    "visitante": "Lech Poznan",
-   "tendencia": "★★★ Lech Poznan o empate · cuota ~1,24",
+   "tendencia": "★★★ Lech Poznan o empate · cuota ~1,24 · ✓ acertado",
    "cuotas": [
     3.8,
     3.85,
     1.84
    ],
    "tipo": "AWAY DC",
-   "inicio": "2026-12-17T19:00:00+00:00"
+   "inicio": "2026-12-17T19:00:00+00:00",
+   "resultado": "1 - 1"
   },
   {
    "liga": "Colombia: Primera A",
@@ -1528,14 +1541,15 @@
    "liga": "England: League Cup",
    "local": "Fleetwood Town",
    "visitante": "Everton",
-   "tendencia": "★★★ Gana Everton · cuota 1,26",
+   "tendencia": "★★★ Gana Everton · cuota 1,26 · ✓ acertado",
    "cuotas": [
     11.0,
     5.6,
     1.26
    ],
    "tipo": "AWAY WIN",
-   "inicio": "2026-12-17T20:00:00+00:00"
+   "inicio": "2026-12-17T20:00:00+00:00",
+   "resultado": "0 - 4"
   },
   {
    "liga": "Netherlands: KNVB Beker",
@@ -1555,27 +1569,29 @@
    "liga": "Portugal: Taça de Portugal",
    "local": "União de Leiria",
    "visitante": "FC Porto",
-   "tendencia": "★★★ Gana FC Porto · cuota 1,31",
+   "tendencia": "★★★ Gana FC Porto · cuota 1,31 · ✓ acertado",
    "cuotas": [
     9.2,
     5.2,
     1.31
    ],
    "tipo": "AWAY WIN",
-   "inicio": "2026-12-17T19:00:00+00:00"
+   "inicio": "2026-12-17T19:00:00+00:00",
+   "resultado": "0 - 2"
   },
   {
    "liga": "Portugal: Taça de Portugal",
    "local": "Benfica",
    "visitante": "Tondela",
-   "tendencia": "★★★ Gana Benfica · cuota 1,12",
+   "tendencia": "★★★ Gana Benfica · cuota 1,12 · ✓ acertado",
    "cuotas": [
     1.12,
     6.8,
     19.0
    ],
    "tipo": "HOME WIN",
-   "inicio": "2026-12-17T20:45:00+00:00"
+   "inicio": "2026-12-17T20:45:00+00:00",
+   "resultado": "3 - 1"
   },
   {
    "liga": "Saudi-Arabia: Pro League",
@@ -1637,118 +1653,127 @@
    "liga": "UEFA Europa Conference League",
    "local": "FC Midtjylland",
    "visitante": "HNK Hajduk Split",
-   "tendencia": "★★★ Gana FC Midtjylland · cuota 1,53",
+   "tendencia": "★★★ Gana FC Midtjylland · cuota 1,53 · ✗ fallado",
    "cuotas": [
     1.53,
     4.2,
     5.75
    ],
    "tipo": "HOME WIN",
-   "inicio": "2026-12-17T20:00:00+00:00"
+   "inicio": "2026-12-17T20:00:00+00:00",
+   "resultado": "0 - 0"
   },
   {
    "liga": "UEFA Europa Conference League",
    "local": "Pafos",
    "visitante": "Heart Of Midlothian",
-   "tendencia": "★★★ Pafos o empate · cuota ~1,44",
+   "tendencia": "★★★ Pafos o empate · cuota ~1,44 · ✓ acertado",
    "cuotas": [
     2.34,
     3.75,
     2.64
    ],
    "tipo": "HOME DC",
-   "inicio": "2026-12-17T20:00:00+00:00"
+   "inicio": "2026-12-17T20:00:00+00:00",
+   "resultado": "0 - 2"
   },
   {
    "liga": "UEFA Europa Conference League",
    "local": "Universitatea Craiova",
    "visitante": "FC Copenhagen",
-   "tendencia": "★★★ Universitatea Craiova o empate · cuota ~1,44",
+   "tendencia": "★★★ Universitatea Craiova o empate · cuota ~1,44 · ✗ fallado",
    "cuotas": [
     2.48,
     3.42,
     2.94
    ],
    "tipo": "HOME DC",
-   "inicio": "2026-12-17T20:00:00+00:00"
+   "inicio": "2026-12-17T20:00:00+00:00",
+   "resultado": "0 - 3"
   },
   {
    "liga": "UEFA Europa Conference League",
    "local": "Monaco",
    "visitante": "Lincoln Red Imps FC",
-   "tendencia": "★★★ Gana Monaco · cuota 1,05",
+   "tendencia": "★★★ Gana Monaco · cuota 1,05 · ✓ acertado",
    "cuotas": [
     1.05,
     10.0,
     40.0
    ],
    "tipo": "HOME WIN",
-   "inicio": "2026-12-17T20:00:00+00:00"
+   "inicio": "2026-12-17T20:00:00+00:00",
+   "resultado": "6 - 0"
   },
   {
    "liga": "UEFA Europa Conference League",
    "local": "Panathinaikos",
    "visitante": "Brighton",
-   "tendencia": "★★★ Brighton o empate · cuota ~1,25",
+   "tendencia": "★★★ Brighton o empate · cuota ~1,25 · ✓ acertado",
    "cuotas": [
     4.22,
     3.78,
     1.87
    ],
    "tipo": "AWAY DC",
-   "inicio": "2026-12-17T20:00:00+00:00"
+   "inicio": "2026-12-17T20:00:00+00:00",
+   "resultado": "1 - 1"
   },
   {
    "liga": "UEFA Europa Conference League",
    "local": "FK Crvena Zvezda",
    "visitante": "Trabzonspor",
-   "tendencia": "★★★ FK Crvena Zvezda o empate · cuota ~1,44",
+   "tendencia": "★★★ FK Crvena Zvezda o empate · cuota ~1,44 · ✓ acertado",
    "cuotas": [
     2.45,
     3.5,
     2.82
    ],
    "tipo": "HOME DC",
-   "inicio": "2026-12-17T20:00:00+00:00"
+   "inicio": "2026-12-17T20:00:00+00:00",
+   "resultado": "2 - 1"
   },
   {
    "liga": "UEFA Europa Conference League",
    "local": "FC Lugano",
    "visitante": "St. Truiden",
-   "tendencia": "★★★ FC Lugano o empate · cuota ~1,34",
+   "tendencia": "★★★ FC Lugano o empate · cuota ~1,34 · ✓ acertado",
    "cuotas": [
     2.1,
     3.7,
     3.0
    ],
    "tipo": "HOME DC",
-   "inicio": "2026-12-17T20:00:00+00:00"
+   "inicio": "2026-12-17T20:00:00+00:00",
+   "resultado": "2 - 0"
   },
   {
    "liga": "UEFA Europa Conference League",
    "local": "FC Nordsjaelland",
    "visitante": "KuPS",
-   "tendencia": "★★★ Gana FC Nordsjaelland · cuota 1,12",
+   "tendencia": "★★★ Gana FC Nordsjaelland · cuota 1,12 · ✓ acertado",
    "cuotas": [
     1.12,
     8.0,
     19.0
    ],
    "tipo": "HOME WIN",
-   "inicio": "2026-12-17T20:00:00+00:00"
+   "inicio": "2026-12-17T20:00:00+00:00",
+   "resultado": "5 - 1"
   },
   {
    "liga": "UEFA Europa Conference League",
    "local": "Twente",
    "visitante": "Kairat Almaty",
-   "tendencia": "★★★ Gana Twente · cuota 1,16",
+   "tendencia": "★★★ Gana Twente · cuota 1,16 · ✓ acertado",
    "cuotas": [
     1.16,
     7.0,
     15.0
    ],
    "tipo": "HOME WIN",
-   "inicio": "2026-12-17T20:00:00+00:00"
+   "inicio": "2026-12-17T20:00:00+00:00",
+   "resultado": "1 - 0"
   },
   {
    "liga": "Kenya: FKF Premier League",
@@ -1849,14 +1874,15 @@
    "liga": "Guatemala: Liga Nacional",
    "local": "Xelajú",
    "visitante": "Municipal",
-   "tendencia": "★★★ Xelajú o empate · cuota ~1,28",
+   "tendencia": "★★★ Xelajú o empate · cuota ~1,28 · ✓ acertado",
    "cuotas": [
     2.12,
     3.25,
     3.15
    ],
    "tipo": "HOME DC",
-   "inicio": "2026-12-17T21:00:00+00:00"
+   "inicio": "2026-12-17T21:00:00+00:00",
+   "resultado": "2 - 1"
   },
   {
    "liga": "Indonesia: Liga Nusantara",
@@ -2044,27 +2070,29 @@
    "liga": "Spain: Copa del Rey",
    "local": "Real Ávila",
    "visitante": "Real Madrid",
-   "tendencia": "★★★ Gana Real Madrid · cuota 1,04",
+   "tendencia": "★★★ Gana Real Madrid · cuota 1,04 · ✓ acertado",
    "cuotas": [
     46.0,
     19.5,
     1.04
    ],
    "tipo": "AWAY WIN",
-   "inicio": "2026-12-17T20:00:00+00:00"
+   "inicio": "2026-12-17T20:00:00+00:00",
+   "resultado": "1 - 3"
   },
   {
    "liga": "Spain: Copa del Rey",
    "local": "Granada CF",
    "visitante": "Athletic Club",
-   "tendencia": "★★★ Athletic Club o empate · cuota ~1,17",
+   "tendencia": "★★★ Athletic Club o empate · cuota ~1,17 · ✓ acertado",
    "cuotas": [
     4.8,
     3.8,
     1.7
    ],
    "tipo": "AWAY DC",
-   "inicio": "2026-12-17T20:00:00+00:00"
+   "inicio": "2026-12-17T20:00:00+00:00",
+   "resultado": "0 - 6"
   },
   {
    "liga": "Syria: Premier League",
