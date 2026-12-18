@@ -1232,14 +1232,15 @@
    "liga": "Australia: A-League",
    "local": "Sydney",
    "visitante": "Perth Glory",
-   "tendencia": "★★★ Gana Sydney · cuota 1,69",
+   "tendencia": "★★★ Gana Sydney · cuota 1,69 · ✓ acertado",
    "cuotas": [
     1.69,
     3.85,
     4.5
    ],
    "tipo": "HOME WIN",
-   "inicio": "2026-12-18T08:40:00+00:00"
+   "inicio": "2026-12-18T08:40:00+00:00",
+   "resultado": "2 - 1"
   },
   {
    "liga": "Belgium: Jupiler Pro League",
@@ -1297,27 +1298,29 @@
    "liga": "Indonesia: Liga 1",
    "local": "PSS Sleman",
    "visitante": "Persijap",
-   "tendencia": "★★★ PSS Sleman o empate · cuota ~1,17",
+   "tendencia": "★★★ PSS Sleman o empate · cuota ~1,17 · ✓ acertado",
    "cuotas": [
     1.71,
     3.75,
     4.3
    ],
    "tipo": "HOME DC",
-   "inicio": "2026-12-18T08:30:00+00:00"
+   "inicio": "2026-12-18T08:30:00+00:00",
+   "resultado": "2 - 1"
   },
   {
    "liga": "Indonesia: Liga 1",
    "local": "Persik Kediri",
    "visitante": "Java United",
-   "tendencia": "★★★ Persik Kediri o empate · cuota ~1,40",
+   "tendencia": "★★★ Persik Kediri o empate · cuota ~1,40 · ✓ acertado",
    "cuotas": [
     2.34,
     3.5,
     2.66
    ],
    "tipo": "HOME DC",
-   "inicio": "2026-12-18T08:30:00+00:00"
+   "inicio": "2026-12-18T08:30:00+00:00",
+   "resultado": "2 - 1"
   },
   {
    "liga": "Indonesia: Liga 1",
@@ -2324,14 +2327,15 @@
    "liga": "Malaysia: Super League",
    "local": "Johor Darul Takzim FC",
    "visitante": "Sabah FA",
-   "tendencia": "★★★ Gana Johor Darul Takzim FC · cuota 1,01",
+   "tendencia": "★★★ Gana Johor Darul Takzim FC · cuota 1,01 · ✓ acertado",
    "cuotas": [
     1.01,
     11.0,
     80.0
    ],
    "tipo": "HOME WIN",
-   "inicio": "2026-12-18T09:30:00+00:00"
+   "inicio": "2026-12-18T09:30:00+00:00",
+   "resultado": "4 - 0"
   },
   {
    "liga": "Malaysia: Super League",
@@ -2454,27 +2458,29 @@
    "liga": "Bangladesh: Premier League",
    "local": "Fortis",
    "visitante": "PWD Sports Club",
-   "tendencia": "★★★ Gana Fortis · cuota 1,25",
+   "tendencia": "★★★ Gana Fortis · cuota 1,25 · ✓ acertado",
    "cuotas": [
     1.25,
     5.25,
     8.0
    ],
    "tipo": "HOME WIN",
-   "inicio": "2026-12-18T08:30:00+00:00"
+   "inicio": "2026-12-18T08:30:00+00:00",
+   "resultado": "2 - 0"
   },
   {
    "liga": "Bangladesh: Premier League",
    "local": "Brothers Union",
    "visitante": "Bashundhara Kings",
-   "tendencia": "★★★ Gana Bashundhara Kings · cuota 1,25",
+   "tendencia": "★★★ Gana Bashundhara Kings · cuota 1,25 · ✓ acertado",
    "cuotas": [
     8.0,
     5.5,
     1.25
    ],
    "tipo": "AWAY WIN",
-   "inicio": "2026-12-18T08:30:00+00:00"
+   "inicio": "2026-12-18T08:30:00+00:00",
+   "resultado": "1 - 8"
   },
   {
    "liga": "Burkina-Faso: Ligue 1",
@@ -2532,14 +2538,15 @@
    "liga": "Indonesia: Liga 2",
    "local": "RANS Nusantara",
    "visitante": "Persis Solo",
-   "tendencia": "★★★ RANS Nusantara o empate · cuota ~1,15",
+   "tendencia": "★★★ RANS Nusantara o empate · cuota ~1,15 · ✓ acertado",
    "cuotas": [
     1.65,
     3.84,
     4.14
    ],
    "tipo": "HOME DC",
-   "inicio": "2026-12-18T08:30:00+00:00"
+   "inicio": "2026-12-18T08:30:00+00:00",
+   "resultado": "3 - 1"
   },
   {
    "liga": "Indonesia: Liga 2",
@@ -2558,105 +2565,113 @@
    "liga": "Israel: Liga Alef",
    "local": "FC Jerusalem",
    "visitante": "Holon Yermiyahu",
-   "tendencia": "★★★ Holon Yermiyahu o empate · cuota ~1,41",
+   "tendencia": "★★★ Holon Yermiyahu o empate · cuota ~1,41 · ✗ fallado",
    "cuotas": [
     2.45,
     3.5,
     2.35
    ],
    "tipo": "AWAY DC",
-   "inicio": "2026-12-18T10:10:00+00:00"
+   "inicio": "2026-12-18T10:10:00+00:00",
+   "resultado": "2 - 0"
   },
   {
    "liga": "Israel: Liga Alef",
    "local": "Ironi Beit Shemesh",
    "visitante": "Hapoel Hadera",
-   "tendencia": "★★★ Hapoel Hadera o empate · cuota ~1,28",
+   "tendencia": "★★★ Hapoel Hadera o empate · cuota ~1,28 · ✓ acertado",
    "cuotas": [
     2.9,
     3.4,
     2.05
    ],
    "tipo": "AWAY DC",
-   "inicio": "2026-12-18T10:15:00+00:00"
+   "inicio": "2026-12-18T10:15:00+00:00",
+   "resultado": "2 - 2"
   },
   {
    "liga": "Israel: Liga Alef",
    "local": "Beitar Nahariya",
    "visitante": "Tira",
-   "tendencia": "★★★ Beitar Nahariya o empate · cuota ~1,31",
+   "tendencia": "★★★ Beitar Nahariya o empate · cuota ~1,31 · ✓ acertado",
    "cuotas": [
     2.16,
     3.3,
     2.92
    ],
    "tipo": "HOME DC",
-   "inicio": "2026-12-18T10:15:00+00:00"
+   "inicio": "2026-12-18T10:15:00+00:00",
+   "resultado": "2 - 2"
   },
   {
    "liga": "Israel: Liga Alef",
    "local": "Hapoel Sderot",
    "visitante": "Maccabi Ashdod",
-   "tendencia": "★★★ Hapoel Sderot o empate · cuota ~1,22",
+   "tendencia": "★★★ Hapoel Sderot o empate · cuota ~1,22 · ✗ fallado",
    "cuotas": [
     1.9,
     3.4,
     3.4
    ],
    "tipo": "HOME DC",
-   "inicio": "2026-12-18T10:15:00+00:00"
+   "inicio": "2026-12-18T10:15:00+00:00",
+   "resultado": "0 - 3"
   },
   {
    "liga": "Israel: Liga Alef",
    "local": "Dimona",
    "visitante": "Shimshon Tel Aviv",
-   "tendencia": "★★★ Dimona o empate · cuota ~1,13",
+   "tendencia": "★★★ Dimona o empate · cuota ~1,13 · ✓ acertado",
    "cuotas": [
     1.66,
     3.52,
     4.51
    ],
    "tipo": "HOME DC",
-   "inicio": "2026-12-18T10:20:00+00:00"
+   "inicio": "2026-12-18T10:20:00+00:00",
+   "resultado": "1 - 0"
   },
   {
    "liga": "Israel: Liga Alef",
    "local": "Ironi Baka El Garbiya",
    "visitante": "Hapoel Ironi Arraba",
-   "tendencia": "★★★ Gana Ironi Baka El Garbiya · cuota 1,14",
+   "tendencia": "★★★ Gana Ironi Baka El Garbiya · cuota 1,14 · ✗ fallado",
    "cuotas": [
     1.14,
     8.0,
     12.0
    ],
    "tipo": "HOME WIN",
-   "inicio": "2026-12-18T11:00:00+00:00"
+   "inicio": "2026-12-18T11:00:00+00:00",
+   "resultado": "0 - 0"
   },
   {
    "liga": "Israel: Liga Alef",
    "local": "Maccabi Kiryat Malachi",
    "visitante": "Maccabi Yavne",
-   "tendencia": "★★★ Maccabi Yavne o empate · cuota ~1,35",
+   "tendencia": "★★★ Maccabi Yavne o empate · cuota ~1,35 · ✗ fallado",
    "cuotas": [
     2.62,
     3.4,
     2.25
    ],
    "tipo": "AWAY DC",
-   "inicio": "2026-12-18T11:00:00+00:00"
+   "inicio": "2026-12-18T11:00:00+00:00",
+   "resultado": "2 - 1"
   },
   {
    "liga": "Israel: Liga Alef",
    "local": "Hapoel Ironi Karmiel",
    "visitante": "Maccabi K. Ata Bialik",
-   "tendencia": "★★★ Hapoel Ironi Karmiel o empate · cuota ~1,22",
+   "tendencia": "★★★ Hapoel Ironi Karmiel o empate · cuota ~1,22 · ✓ acertado",
    "cuotas": [
     1.85,
     3.6,
     3.3
    ],
    "tipo": "HOME DC",
-   "inicio": "2026-12-18T11:00:00+00:00"
+   "inicio": "2026-12-18T11:00:00+00:00",
+   "resultado": "1 - 0"
   },
   {
    "liga": "Israel: Liga Leumit",
@@ -2922,40 +2937,43 @@
    "liga": "Vietnam: V.League 2",
    "local": "Lam Dong",
    "visitante": "Thai Nguyen",
-   "tendencia": "★★★ Gana Thai Nguyen · cuota 1,65",
+   "tendencia": "★★★ Gana Thai Nguyen · cuota 1,65 · ✗ fallado",
    "cuotas": [
     5.0,
     3.45,
     1.65
    ],
    "tipo": "AWAY WIN",
-   "inicio": "2026-12-18T08:30:00+00:00"
+   "inicio": "2026-12-18T08:30:00+00:00",
+   "resultado": "0 - 0"
   },
   {
    "liga": "Vietnam: V.League 2",
    "local": "Dong Thap",
    "visitante": "Pho Hien",
-   "tendencia": "★★★ Pho Hien o empate · cuota ~1,19",
+   "tendencia": "★★★ Pho Hien o empate · cuota ~1,19 · ✓ acertado",
    "cuotas": [
     3.82,
     3.25,
     1.87
    ],
    "tipo": "AWAY DC",
-   "inicio": "2026-12-18T10:00:00+00:00"
+   "inicio": "2026-12-18T10:00:00+00:00",
+   "resultado": "1 - 1"
   },
   {
    "liga": "Vietnam: V.League 2",
    "local": "Binh Dinh",
    "visitante": "Xuan Thien Phu Tho",
-   "tendencia": "★★★ Binh Dinh o empate · cuota ~1,34",
+   "tendencia": "★★★ Binh Dinh o empate · cuota ~1,34 · ✗ fallado",
    "cuotas": [
     2.2,
     3.4,
     2.75
    ],
    "tipo": "HOME DC",
-   "inicio": "2026-12-18T11:00:00+00:00"
+   "inicio": "2026-12-18T11:00:00+00:00",
+   "resultado": "0 - 1"
   },
   {
    "liga": "UAE-Qatar - Super Cup",
