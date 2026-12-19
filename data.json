@@ -1448,27 +1448,29 @@
    "liga": "Australia: A-League",
    "local": "Brisbane Roar",
    "visitante": "Western Sydney Wanderers",
-   "tendencia": "★★★ Western Sydney Wanderers o empate · cuota ~1,38",
+   "tendencia": "★★★ Western Sydney Wanderers o empate · cuota ~1,38 · ✓ acertado",
    "cuotas": [
     2.84,
     3.6,
     2.24
    ],
    "tipo": "AWAY DC",
-   "inicio": "2026-12-19T06:00:00+00:00"
+   "inicio": "2026-12-19T06:00:00+00:00",
+   "resultado": "0 - 3"
   },
   {
    "liga": "Azerbaijan: Premyer Liqa",
    "local": "Araz",
    "visitante": "Şamaxı FK",
-   "tendencia": "★★★ Şamaxı FK o empate · cuota ~1,28",
+   "tendencia": "★★★ Şamaxı FK o empate · cuota ~1,28 · ✓ acertado",
    "cuotas": [
     3.03,
     3.16,
     2.16
    ],
    "tipo": "AWAY DC",
-   "inicio": "2026-12-19T10:00:00+00:00"
+   "inicio": "2026-12-19T10:00:00+00:00",
+   "resultado": "1 - 1"
   },
   {
    "liga": "Belgium: Jupiler Pro League",
@@ -1526,14 +1528,15 @@
    "liga": "Croatia: HNL",
    "local": "Rudes",
    "visitante": "HNK Gorica",
-   "tendencia": "★★★ Rudes o empate · cuota ~1,40",
+   "tendencia": "★★★ Rudes o empate · cuota ~1,40 · ✗ fallado",
    "cuotas": [
     2.48,
     3.2,
     2.72
    ],
    "tipo": "HOME DC",
-   "inicio": "2026-12-19T11:30:00+00:00"
+   "inicio": "2026-12-19T11:30:00+00:00",
+   "resultado": "1 - 2"
   },
   {
    "liga": "Croatia: HNL",
@@ -2124,66 +2127,71 @@
    "liga": "Japan: J1 League",
    "local": "Vissel Kobe",
    "visitante": "Yokohama F. Marinos",
-   "tendencia": "★★★ Vissel Kobe o empate · cuota ~1,25",
+   "tendencia": "★★★ Vissel Kobe o empate · cuota ~1,25 · ✓ acertado",
    "cuotas": [
     1.93,
     3.55,
     3.6
    ],
    "tipo": "HOME DC",
-   "inicio": "2026-12-19T06:00:00+00:00"
+   "inicio": "2026-12-19T06:00:00+00:00",
+   "resultado": "2 - 1"
   },
   {
    "liga": "Japan: J1 League",
    "local": "Kashima",
    "visitante": "Tokyo Verdy",
-   "tendencia": "★★★ Gana Kashima · cuota 1,58",
+   "tendencia": "★★★ Gana Kashima · cuota 1,58 · ✓ acertado",
    "cuotas": [
     1.58,
     3.85,
     5.4
    ],
    "tipo": "HOME WIN",
-   "inicio": "2026-12-19T06:00:00+00:00"
+   "inicio": "2026-12-19T06:00:00+00:00",
+   "resultado": "2 - 1"
   },
   {
    "liga": "Japan: J1 League",
    "local": "Kawasaki Frontale",
    "visitante": "Kashiwa Reysol",
-   "tendencia": "★★★ Kashiwa Reysol o empate · cuota ~1,35",
+   "tendencia": "★★★ Kashiwa Reysol o empate · cuota ~1,35 · ✗ fallado",
    "cuotas": [
     3.0,
     3.6,
     2.16
    ],
    "tipo": "AWAY DC",
-   "inicio": "2026-12-19T07:00:00+00:00"
+   "inicio": "2026-12-19T07:00:00+00:00",
+   "resultado": "4 - 0"
   },
   {
    "liga": "Japan: J1 League",
    "local": "Gamba Osaka",
    "visitante": "Machida Zelvia",
-   "tendencia": "★★★ Machida Zelvia o empate · cuota ~1,28",
+   "tendencia": "★★★ Machida Zelvia o empate · cuota ~1,28 · ✗ fallado",
    "cuotas": [
     3.4,
     3.4,
     2.06
    ],
    "tipo": "AWAY DC",
-   "inicio": "2026-12-19T07:00:00+00:00"
+   "inicio": "2026-12-19T07:00:00+00:00",
+   "resultado": "1 - 0"
   },
   {
    "liga": "Malaysia: Super League",
    "local": "Penang",
    "visitante": "Negeri Sembilan",
-   "tendencia": "★★★ Penang o empate · cuota ~1,33",
+   "tendencia": "★★★ Penang o empate · cuota ~1,33 · ✗ fallado",
    "cuotas": [
     2.12,
     3.6,
     2.88
    ],
    "tipo": "HOME DC",
-   "inicio": "2026-12-19T08:30:00+00:00"
+   "inicio": "2026-12-19T08:30:00+00:00",
+   "resultado": "0 - 3"
   },
   {
    "liga": "Malaysia: Super League",
@@ -2319,14 +2327,15 @@
    "liga": "Romania: Liga I",
    "local": "Sepsi OSK Sfantu Gheorghe",
    "visitante": "Csikszereda",
-   "tendencia": "★★★ Sepsi OSK Sfantu Gheorghe o empate · cuota ~1,18",
+   "tendencia": "★★★ Sepsi OSK Sfantu Gheorghe o empate · cuota ~1,18 · ✓ acertado",
    "cuotas": [
     1.79,
     3.5,
     4.2
    ],
    "tipo": "HOME DC",
-   "inicio": "2026-12-19T11:30:00+00:00"
+   "inicio": "2026-12-19T11:30:00+00:00",
+   "resultado": "4 - 1"
   },
   {
    "liga": "Romania: Liga I",
@@ -2605,14 +2614,15 @@
    "liga": "Turkey: Süper Lig",
    "local": "Konyaspor",
    "visitante": "Eyüpspor",
-   "tendencia": "★★★ Gana Konyaspor · cuota 1,33",
+   "tendencia": "★★★ Gana Konyaspor · cuota 1,33 · ✓ acertado",
    "cuotas": [
     1.33,
     4.7,
     9.0
    ],
    "tipo": "HOME WIN",
-   "inicio": "2026-12-19T10:30:00+00:00"
+   "inicio": "2026-12-19T10:30:00+00:00",
+   "resultado": "1 - 0"
   },
   {
    "liga": "Turkey: Süper Lig",
@@ -3853,14 +3863,15 @@
    "liga": "Portugal: Liga 3",
    "local": "CF Os Belenenses",
    "visitante": "Vitória de Sernache",
-   "tendencia": "★★★ Gana CF Os Belenenses · cuota 1,45",
+   "tendencia": "★★★ Gana CF Os Belenenses · cuota 1,45 · ✓ acertado",
    "cuotas": [
     1.45,
     3.9,
     5.75
    ],
    "tipo": "HOME WIN",
-   "inicio": "2026-12-19T11:00:00+00:00"
+   "inicio": "2026-12-19T11:00:00+00:00",
+   "resultado": "2 - 1"
   },
   {
    "liga": "Portugal: Liga 3",
@@ -4191,14 +4202,15 @@
    "liga": "Spain: Segunda División RFEF - Group 3",
    "local": "Ucam Murcia",
    "visitante": "Deportiva Minera",
-   "tendencia": "★★★ Ucam Murcia o empate · cuota ~1,19",
+   "tendencia": "★★★ Ucam Murcia o empate · cuota ~1,19 · ✗ fallado",
    "cuotas": [
     1.8,
     3.5,
     3.6
    ],
    "tipo": "HOME DC",
-   "inicio": "2026-12-19T11:00:00+00:00"
+   "inicio": "2026-12-19T11:00:00+00:00",
+   "resultado": "0 - 1"
   },
   {
    "liga": "Spain: Segunda División RFEF - Group 3",
@@ -4217,14 +4229,15 @@
    "liga": "Spain: Segunda División RFEF - Group 4",
    "local": "Puente Genil",
    "visitante": "Sanluqueño",
-   "tendencia": "★★★ Puente Genil o empate · cuota ~1,25",
+   "tendencia": "★★★ Puente Genil o empate · cuota ~1,25 · ✓ acertado",
    "cuotas": [
     2.1,
     3.1,
     3.35
    ],
    "tipo": "HOME DC",
-   "inicio": "2026-12-19T11:30:00+00:00"
+   "inicio": "2026-12-19T11:30:00+00:00",
+   "resultado": "1 - 0"
   },
   {
    "liga": "Spain: Segunda División RFEF - Group 5",
@@ -4477,14 +4490,15 @@
    "liga": "Spain: Tercera División RFEF - Group 6",
    "local": "Eldense B",
    "visitante": "SC Torrevieja",
-   "tendencia": "★★★ Eldense B o empate · cuota ~1,25",
+   "tendencia": "★★★ Eldense B o empate · cuota ~1,25 · ✓ acertado",
    "cuotas": [
     2.07,
     3.14,
     3.24
    ],
    "tipo": "HOME DC",
-   "inicio": "2026-12-19T10:30:00+00:00"
+   "inicio": "2026-12-19T10:30:00+00:00",
+   "resultado": "2 - 1"
   },
   {
    "liga": "Spain: Tercera División RFEF - Group 6",
@@ -4581,27 +4595,29 @@
    "liga": "Thailand: Thai League 2",
    "local": "Nong Bua Pitchaya",
    "visitante": "Songkhla",
-   "tendencia": "★★★ Gana Nong Bua Pitchaya · cuota 1,57",
+   "tendencia": "★★★ Gana Nong Bua Pitchaya · cuota 1,57 · ✓ acertado",
    "cuotas": [
     1.57,
     4.0,
     4.7
    ],
    "tipo": "HOME WIN",
-   "inicio": "2026-12-19T11:00:00+00:00"
+   "inicio": "2026-12-19T11:00:00+00:00",
+   "resultado": "1 - 0"
   },
   {
    "liga": "Thailand: Thai League 2",
    "local": "Chiangmai United",
    "visitante": "Muang Loei United",
-   "tendencia": "★★★ Chiangmai United o empate · cuota ~1,33",
+   "tendencia": "★★★ Chiangmai United o empate · cuota ~1,33 · ✓ acertado",
    "cuotas": [
     2.18,
     3.4,
     2.9
    ],
    "tipo": "HOME DC",
-   "inicio": "2026-12-19T11:30:00+00:00"
+   "inicio": "2026-12-19T11:30:00+00:00",
+   "resultado": "1 - 0"
   },
   {
    "liga": "Thailand: Thai League 2",
@@ -4633,14 +4649,15 @@
    "liga": "Turkey: 1. Lig",
    "local": "Batman Petrolspor",
    "visitante": "Antalyaspor",
-   "tendencia": "★★★ Batman Petrolspor o empate · cuota ~1,27",
+   "tendencia": "★★★ Batman Petrolspor o empate · cuota ~1,27 · ✓ acertado",
    "cuotas": [
     1.99,
     3.5,
     3.35
    ],
    "tipo": "HOME DC",
-   "inicio": "2026-12-19T10:30:00+00:00"
+   "inicio": "2026-12-19T10:30:00+00:00",
+   "resultado": "3 - 2"
   },
   {
    "liga": "Turkey: 1. Lig",
@@ -4685,14 +4702,15 @@
    "liga": "Turkey: 2. Lig",
    "local": "68 Aksaray Belediyespor",
    "visitante": "Menemen FK",
-   "tendencia": "★★★ Gana 68 Aksaray Belediyespor · cuota 1,55",
+   "tendencia": "★★★ Gana 68 Aksaray Belediyespor · cuota 1,55 · ✓ acertado",
    "cuotas": [
     1.55,
     4.0,
     4.33
    ],
    "tipo": "HOME WIN",
-   "inicio": "2026-12-19T10:00:00+00:00"
+   "inicio": "2026-12-19T10:00:00+00:00",
+   "resultado": "5 - 1"
   },
   {
    "liga": "Turkey: 2. Lig",
@@ -4880,14 +4898,15 @@
    "liga": "Hong-Kong: Premier League",
    "local": "Eastern",
    "visitante": "Warriors",
-   "tendencia": "★★★ Gana Warriors · cuota 1,55",
+   "tendencia": "★★★ Gana Warriors · cuota 1,55 · ✗ fallado",
    "cuotas": [
     4.1,
     4.2,
     1.55
    ],
    "tipo": "AWAY WIN",
-   "inicio": "2026-12-19T07:00:00+00:00"
+   "inicio": "2026-12-19T07:00:00+00:00",
+   "resultado": "2 - 1"
   },
   {
    "liga": "Morocco: Botola Pro",
@@ -4932,27 +4951,29 @@
    "liga": "Thailand: Thai League 1",
    "local": "Rayong FC",
    "visitante": "Bangkok United",
-   "tendencia": "★★★ Bangkok United o empate · cuota ~1,14",
+   "tendencia": "★★★ Bangkok United o empate · cuota ~1,14 · ✗ fallado",
    "cuotas": [
     4.3,
     3.64,
     1.66
    ],
    "tipo": "AWAY DC",
-   "inicio": "2026-12-19T11:00:00+00:00"
+   "inicio": "2026-12-19T11:00:00+00:00",
+   "resultado": "2 - 1"
   },
   {
    "liga": "Thailand: Thai League 1",
    "local": "Chiangrai United",
    "visitante": "Rasi Salai United",
-   "tendencia": "★★★ Gana Chiangrai United · cuota 1,25",
+   "tendencia": "★★★ Gana Chiangrai United · cuota 1,25 · ✗ fallado",
    "cuotas": [
     1.25,
     5.6,
     9.0
    ],
    "tipo": "HOME WIN",
-   "inicio": "2026-12-19T11:30:00+00:00"
+   "inicio": "2026-12-19T11:30:00+00:00",
+   "resultado": "0 - 1"
   },
   {
    "liga": "Thailand: Thai League 1",
@@ -5140,14 +5161,15 @@
    "liga": "Bangladesh: Premier League",
    "local": "City Club",
    "visitante": "Dhaka Wanderers",
-   "tendencia": "★★★ Gana City Club · cuota 1,10",
+   "tendencia": "★★★ Gana City Club · cuota 1,10 · ✓ acertado",
    "cuotas": [
     1.1,
     9.5,
     15.0
    ],
    "tipo": "HOME WIN",
-   "inicio": "2026-12-19T08:30:00+00:00"
+   "inicio": "2026-12-19T08:30:00+00:00",
+   "resultado": "3 - 1"
   },
   {
    "liga": "Belgium: Second Amateur Division - ACFF",
@@ -5218,27 +5240,29 @@
    "liga": "Cambodia: C-League",
    "local": "NagaWorld",
    "visitante": "Phnom Penh Crown",
-   "tendencia": "★★★ Phnom Penh Crown o empate · cuota ~1,36",
+   "tendencia": "★★★ Phnom Penh Crown o empate · cuota ~1,36 · ✓ acertado",
    "cuotas": [
     2.78,
     3.35,
     2.28
    ],
    "tipo": "AWAY DC",
-   "inicio": "2026-12-19T11:00:00+00:00"
+   "inicio": "2026-12-19T11:00:00+00:00",
+   "resultado": "0 - 0"
   },
   {
    "liga": "Cambodia: C-League",
    "local": "Kompong Dewa",
    "visitante": "Angkor Tiger",
-   "tendencia": "★★★ Angkor Tiger o empate · cuota ~1,42",
+   "tendencia": "★★★ Angkor Tiger o empate · cuota ~1,42 · ✗ fallado",
    "cuotas": [
     2.45,
     3.6,
     2.35
    ],
    "tipo": "AWAY DC",
-   "inicio": "2026-12-19T11:00:00+00:00"
+   "inicio": "2026-12-19T11:00:00+00:00",
+   "resultado": "1 - 3"
   },
   {
    "liga": "Colombia: Copa Colombia",
@@ -5465,14 +5489,15 @@
    "liga": "Indonesia: Liga 2",
    "local": "Dejan",
    "visitante": "Persela Lamongan",
-   "tendencia": "★★★ Dejan o empate · cuota ~1,27",
+   "tendencia": "★★★ Dejan o empate · cuota ~1,27 · ✓ acertado",
    "cuotas": [
     2.1,
     3.2,
     3.0
    ],
    "tipo": "HOME DC",
-   "inicio": "2026-12-19T08:30:00+00:00"
+   "inicio": "2026-12-19T08:30:00+00:00",
+   "resultado": "0 - 0"
   },
   {
    "liga": "Indonesia: Liga 2",
@@ -5582,14 +5607,15 @@
    "liga": "Kenya: Super League",
    "local": "Kibera Soccer",
    "visitante": "MOFA",
-   "tendencia": "★★★ MOFA o empate · cuota ~1,25",
+   "tendencia": "★★★ MOFA o empate · cuota ~1,25 · ✗ fallado",
    "cuotas": [
     3.25,
     3.0,
     2.15
    ],
    "tipo": "AWAY DC",
-   "inicio": "2026-12-19T11:00:00+00:00"
+   "inicio": "2026-12-19T11:00:00+00:00",
+   "resultado": "1 - 0"
   },
   {
    "liga": "Kenya: Super League",
@@ -6167,53 +6193,57 @@
    "liga": "Turkey: 2. Lig",
    "local": "Muş Sport Klübü",
    "visitante": "Şanlıurfaspor",
-   "tendencia": "★★★ Gana Muş Sport Klübü · cuota 1,53",
+   "tendencia": "★★★ Gana Muş Sport Klübü · cuota 1,53 · ✗ fallado",
    "cuotas": [
     1.53,
     4.1,
     5.0
    ],
    "tipo": "HOME WIN",
-   "inicio": "2026-12-19T10:00:00+00:00"
+   "inicio": "2026-12-19T10:00:00+00:00",
+   "resultado": "0 - 0"
   },
   {
    "liga": "Turkey: 2. Lig",
    "local": "24 Erzincanspor",
    "visitante": "1461 Trabzon FK",
-   "tendencia": "★★★ 24 Erzincanspor o empate · cuota ~1,27",
+   "tendencia": "★★★ 24 Erzincanspor o empate · cuota ~1,27 · ✓ acertado",
    "cuotas": [
     2.0,
     3.5,
     3.1
    ],
    "tipo": "HOME DC",
-   "inicio": "2026-12-19T10:00:00+00:00"
+   "inicio": "2026-12-19T10:00:00+00:00",
+   "resultado": "3 - 2"
   },
   {
    "liga": "Turkey: 3. Lig - Group 1",
    "local": "Küçükçekmece Sinopspor",
    "visitante": "Orduspor 1967",
-   "tendencia": "★★★ Gana Küçükçekmece Sinopspor · cuota 1,62",
+   "tendencia": "★★★ Gana Küçükçekmece Sinopspor · cuota 1,62 · ✓ acertado",
    "cuotas": [
     1.62,
     3.58,
     4.72
    ],
    "tipo": "HOME WIN",
-   "inicio": "2026-12-19T10:00:00+00:00"
+   "inicio": "2026-12-19T10:00:00+00:00",
+   "resultado": "1 - 1"
   },
   {
    "liga": "Turkey: 3. Lig - Group 1",
    "local": "Pazarspor",
    "visitante": "Beykoz Anadolu",
-   "tendencia": "★★★ Pazarspor o empate · cuota ~1,15",
+   "tendencia": "★★★ Pazarspor o empate · cuota ~1,15 · ✓ acertado",
    "cuotas": [
     1.73,
     3.4,
     4.1
    ],
    "tipo": "HOME DC",
-   "inicio": "2026-12-19T10:00:00+00:00"
+   "inicio": "2026-12-19T10:00:00+00:00",
+   "resultado": "3 - 2"
   },
   {
    "liga": "Uganda: Premier League",
@@ -6271,53 +6301,57 @@
    "liga": "Vietnam: V.League 2",
    "local": "Long An",
    "visitante": "Binh Duong",
-   "tendencia": "★★★ Gana Binh Duong · cuota 1,65",
+   "tendencia": "★★★ Gana Binh Duong · cuota 1,65 · ✓ acertado",
    "cuotas": [
     4.33,
     3.5,
     1.65
    ],
    "tipo": "AWAY WIN",
-   "inicio": "2026-12-19T08:30:00+00:00"
+   "inicio": "2026-12-19T08:30:00+00:00",
+   "resultado": "0 - 4"
   },
   {
    "liga": "Vietnam: V.League 2",
    "local": "Sanna Khanh Hoa",
    "visitante": "Văn Hiến",
-   "tendencia": "★★★ Sanna Khanh Hoa o empate · cuota ~1,22",
+   "tendencia": "★★★ Sanna Khanh Hoa o empate · cuota ~1,22 · ✓ acertado",
    "cuotas": [
     1.96,
     3.2,
     3.65
    ],
    "tipo": "HOME DC",
-   "inicio": "2026-12-19T10:00:00+00:00"
+   "inicio": "2026-12-19T10:00:00+00:00",
+   "resultado": "0 - 0"
   },
   {
    "liga": "Vietnam: V.League 2",
    "local": "Than Quang Ninh",
    "visitante": "Bóng đá Huế",
-   "tendencia": "★★★ Gana Than Quang Ninh · cuota 1,28",
+   "tendencia": "★★★ Gana Than Quang Ninh · cuota 1,28 · ✗ fallado",
    "cuotas": [
     1.28,
     4.75,
     8.0
    ],
    "tipo": "HOME WIN",
-   "inicio": "2026-12-19T11:00:00+00:00"
+   "inicio": "2026-12-19T11:00:00+00:00",
+   "resultado": "2 - 2"
   },
   {
    "liga": "Vietnam: V.League 2",
    "local": "Hung Yen",
    "visitante": "Ho Chi Minh",
-   "tendencia": "★★★ Gana Hung Yen · cuota 1,33",
+   "tendencia": "★★★ Gana Hung Yen · cuota 1,33 · ✓ acertado",
    "cuotas": [
     1.33,
     4.5,
     7.0
    ],
    "tipo": "HOME WIN",
-   "inicio": "2026-12-19T11:00:00+00:00"
+   "inicio": "2026-12-19T11:00:00+00:00",
+   "resultado": "2 - 0"
   },
   {
    "liga": "Friendlies Clubs",
