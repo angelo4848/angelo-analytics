@@ -1147,6 +1147,40 @@
      "resultado": "1 - 2"
     }
    ]
+  },
+  {
+   "fecha": "2026-12-19",
+   "titulo": "Combinada del día",
+   "estado": "pendiente",
+   "cuota_total": 1.63,
+   "patas": [
+    {
+     "liga": "Germany: Bundesliga",
+     "hora": "14:30",
+     "partido": "Augsburg vs Paderborn",
+     "mercado": "Augsburg o empate + más de 1,5 goles",
+     "cuota": 1.26,
+     "estado": "pendiente",
+     "analisis": [
+      "Favorito claro de liga grande · probabilidad estimada 71%",
+      "Cuota aproximada 1,26 · revisa la cuota en tu casa",
+      "Elegido por el pick automático: la combinación más segura del día"
+     ]
+    },
+    {
+     "liga": "England: Premier League",
+     "hora": "15:00",
+     "partido": "Manchester City vs Hull",
+     "mercado": "Victoria Manchester City + más de 1,5 goles",
+     "cuota": 1.29,
+     "estado": "pendiente",
+     "analisis": [
+      "Favorito claro de liga grande · probabilidad estimada 69%",
+      "Cuota aproximada 1,29 · revisa la cuota en tu casa",
+      "Elegido por el pick automático: la combinación más segura del día"
+     ]
+    }
+   ]
   }
  ],
  "partidos": [
@@ -9339,6 +9373,136 @@
    ],
    "tipo": "HOME WIN",
    "inicio": "2026-12-20T12:45:00+00:00"
+  },
+  {
+   "liga": "Algeria: Ligue 2",
+   "local": "IRB Nezla",
+   "visitante": "US Chaouia",
+   "tendencia": "★★★ US Chaouia o empate · cuota ~1,19",
+   "cuotas": [
+    3.75,
+    2.94,
+    1.99
+   ],
+   "tipo": "AWAY DC",
+   "inicio": "2026-12-19T13:00:00+00:00"
+  },
+  {
+   "liga": "Algeria: Ligue 2",
+   "local": "Taghit",
+   "visitante": "Sidi Benali",
+   "tendencia": "★★★ Gana Sidi Benali · cuota 1,60",
+   "cuotas": [
+    4.77,
+    3.64,
+    1.6
+   ],
+   "tipo": "AWAY WIN",
+   "inicio": "2026-12-19T13:00:00+00:00"
+  },
+  {
+   "liga": "Algeria: Ligue 2",
+   "local": "Usm El Harrach",
+   "visitante": "Mostaganem",
+   "tendencia": "★★★ Usm El Harrach o empate · cuota ~1,16",
+   "cuotas": [
+    1.99,
+    2.81,
+    3.98
+   ],
+   "tipo": "HOME DC",
+   "inicio": "2026-12-19T13:00:00+00:00"
+  },
+  {
+   "liga": "Algeria: Ligue 2",
+   "local": "MC Saida",
+   "visitante": "WA Tlemcen",
+   "tendencia": "★★★ Gana MC Saida · cuota 1,46",
+   "cuotas": [
+    1.46,
+    3.34,
+    8.0
+   ],
+   "tipo": "HOME WIN",
+   "inicio": "2026-12-19T13:00:00+00:00"
+  },
+  {
+   "liga": "Gambia: GFA League",
+   "local": "Real de Banjul",
+   "visitante": "Team Rhino",
+   "tendencia": "★★★ Real de Banjul o empate · cuota ~1,17",
+   "cuotas": [
+    1.97,
+    2.88,
+    4.1
+   ],
+   "tipo": "HOME DC",
+   "inicio": "2026-12-19T16:30:00+00:00"
+  },
+  {
+   "liga": "Ivory-Coast: Ligue 1",
+   "local": "Stella",
+   "visitante": "Mouna",
+   "tendencia": "★★★ Stella o empate · cuota ~1,18",
+   "cuotas": [
+    2.0,
+    2.88,
+    3.7
+   ],
+   "tipo": "HOME DC",
+   "inicio": "2026-12-19T15:30:00+00:00"
+  },
+  {
+   "liga": "Scotland: Football League - Highland League",
+   "local": "Formartine United",
+   "visitante": "Turriff United",
+   "tendencia": "★★★ Gana Formartine United · cuota 1,25",
+   "cuotas": [
+    1.25,
+    5.1,
+    8.9
+   ],
+   "tipo": "HOME WIN",
+   "inicio": "2026-12-19T15:00:00+00:00"
+  },
+  {
+   "liga": "Scotland: Football League - Highland League",
+   "local": "Inverurie Loco Works",
+   "visitante": "Banks O' Dee",
+   "tendencia": "★★★ Banks O' Dee o empate · cuota ~1,40",
+   "cuotas": [
+    2.47,
+    3.48,
+    2.33
+   ],
+   "tipo": "AWAY DC",
+   "inicio": "2026-12-19T15:00:00+00:00"
+  },
+  {
+   "liga": "Scotland: Football League - Highland League",
+   "local": "Wick Academy",
+   "visitante": "Brora Rangers",
+   "tendencia": "★★★ Gana Brora Rangers · cuota 1,12",
+   "cuotas": [
+    16.0,
+    7.2,
+    1.12
+   ],
+   "tipo": "AWAY WIN",
+   "inicio": "2026-12-19T15:00:00+00:00"
+  },
+  {
+   "liga": "Scotland: Football League - Highland League",
+   "local": "Keith",
+   "visitante": "Fraserburgh",
+   "tendencia": "★★★ Gana Fraserburgh · cuota 1,39",
+   "cuotas": [
+    6.0,
+    4.8,
+    1.39
+   ],
+   "tipo": "AWAY WIN",
+   "inicio": "2026-12-19T15:00:00+00:00"
   }
  ],
  "historial_pronosticos": [

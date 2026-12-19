@@ -1,5 +1,23 @@
 {
- "fecha": "2026-12-18",
- "legs": [],
- "avisado": true
+ "fecha": "2026-12-19",
+ "cuota": 1.63,
+ "avisado": false,
+ "legs": [
+  {
+   "Fecha": "2026-12-19",
+   "Local": "Augsburg",
+   "Visitante": "Paderborn",
+   "Liga": "Germany: Bundesliga",
+   "Pronóstico": "Augsburg o empate + más de 1,5 goles",
+   "Cuota": "1.26"
+  },
+  {
+   "Fecha": "2026-12-19",
+   "Local": "Manchester City",
+   "Visitante": "Hull",
+   "Liga": "England: Premier League",
+   "Pronóstico": "Victoria Manchester City + más de 1,5 goles",
+   "Cuota": "1.29"
+  }
+ ]
 }
