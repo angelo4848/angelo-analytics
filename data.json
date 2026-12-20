@@ -1187,7 +1187,7 @@
   {
    "fecha": "2026-12-20",
    "titulo": "Combinada del día",
-   "estado": "pendiente",
+   "estado": "ganada",
    "cuota_total": 1.62,
    "patas": [
     {
@@ -1210,12 +1210,13 @@
      "partido": "La Coruna vs Real Madrid",
      "mercado": "Victoria Real Madrid + más de 1,5 goles",
      "cuota": 1.23,
-     "estado": "pendiente",
+     "estado": "ganada",
      "analisis": [
       "Favorito claro de liga grande · probabilidad estimada 73%",
       "Cuota aproximada 1,23 · revisa la cuota en tu casa",
       "Elegido por el pick automático: la combinación más segura del día"
-     ]
+     ],
+     "resultado": "0 - 3"
     }
    ]
   }
@@ -1386,14 +1387,15 @@
    "liga": "Germany: Bundesliga",
    "local": "FC Schalke 04",
    "visitante": "Borussia Mönchengladbach",
-   "tendencia": "★★★ FC Schalke 04 o empate · cuota ~1,36",
+   "tendencia": "★★★ FC Schalke 04 o empate · cuota ~1,36 · ✓ acertado",
    "cuotas": [
     2.14,
     3.7,
     3.05
    ],
    "tipo": "HOME DC",
-   "inicio": "2026-12-20T18:30:00+00:00"
+   "inicio": "2026-12-20T18:30:00+00:00",
+   "resultado": "2 - 1"
   },
   {
    "liga": "Italy: Serie A",
@@ -1497,14 +1499,15 @@
    "liga": "Spain: La Liga",
    "local": "Deportivo La Coruna",
    "visitante": "Real Madrid",
-   "tendencia": "★★★ Gana Real Madrid · cuota 1,21",
+   "tendencia": "★★★ Gana Real Madrid · cuota 1,21 · ✓ acertado",
    "cuotas": [
     11.0,
     7.0,
     1.21
    ],
    "tipo": "AWAY WIN",
-   "inicio": "2026-12-20T20:00:00+00:00"
+   "inicio": "2026-12-20T20:00:00+00:00",
+   "resultado": "0 - 3"
   },
   {
    "liga": "Albania: Superliga",
@@ -1929,14 +1932,15 @@
    "liga": "Netherlands: Eredivisie",
    "local": "PSV Eindhoven",
    "visitante": "PEC Zwolle",
-   "tendencia": "★★★ Gana PSV Eindhoven · cuota 1,12",
+   "tendencia": "★★★ Gana PSV Eindhoven · cuota 1,12 · ✓ acertado",
    "cuotas": [
     1.12,
     8.8,
     14.0
    ],
    "tipo": "HOME WIN",
-   "inicio": "2026-12-20T19:00:00+00:00"
+   "inicio": "2026-12-20T19:00:00+00:00",
+   "resultado": "1 - 0"
   },
   {
    "liga": "Portugal: Primeira Liga",
@@ -2164,14 +2168,15 @@
    "liga": "Argentina: Primera B Metropolitana",
    "local": "Arsenal Sarandi",
    "visitante": "Deportivo Camioneros",
-   "tendencia": "★★★ Arsenal Sarandi o empate · cuota ~1,15",
+   "tendencia": "★★★ Arsenal Sarandi o empate · cuota ~1,15 · ✗ fallado",
    "cuotas": [
     1.83,
     3.1,
     4.1
    ],
    "tipo": "HOME DC",
-   "inicio": "2026-12-20T20:00:00+00:00"
+   "inicio": "2026-12-20T20:00:00+00:00",
+   "resultado": "0 - 1"
   },
   {
    "liga": "Belgium: Challenger Pro League",
@@ -2316,14 +2321,15 @@
    "liga": "Germany: 3. Liga",
    "local": "Fortuna Düsseldorf",
    "visitante": "Rot-Weiß Essen",
-   "tendencia": "★★★ Rot-Weiß Essen o empate · cuota ~1,33",
+   "tendencia": "★★★ Rot-Weiß Essen o empate · cuota ~1,33 · ✗ fallado",
    "cuotas": [
     2.96,
     3.6,
     2.12
    ],
    "tipo": "AWAY DC",
-   "inicio": "2026-12-20T18:30:00+00:00"
+   "inicio": "2026-12-20T18:30:00+00:00",
+   "resultado": "2 - 1"
   },
   {
    "liga": "Greece: Gamma Ethniki - Group 4",
@@ -3641,14 +3647,15 @@
    "liga": "Spain: Segunda División",
    "local": "Castellón",
    "visitante": "Granada CF",
-   "tendencia": "★★★ Gana Castellón · cuota 1,42",
+   "tendencia": "★★★ Gana Castellón · cuota 1,42 · ✓ acertado",
    "cuotas": [
     1.42,
     4.5,
     6.8
    ],
    "tipo": "HOME WIN",
-   "inicio": "2026-12-20T20:00:00+00:00"
+   "inicio": "2026-12-20T20:00:00+00:00",
+   "resultado": "1 - 0"
   },
   {
    "liga": "Spain: Segunda División RFEF - Group 1",
@@ -4462,14 +4469,15 @@
    "liga": "CAF Confederation Cup",
    "local": "USM Alger",
    "visitante": "CS Sfaxien",
-   "tendencia": "★★★ Gana USM Alger · cuota 1,76",
+   "tendencia": "★★★ Gana USM Alger · cuota 1,76 · ✓ acertado",
    "cuotas": [
     1.76,
     3.05,
     4.9
    ],
    "tipo": "HOME WIN",
-   "inicio": "2026-12-20T19:00:00+00:00"
+   "inicio": "2026-12-20T19:00:00+00:00",
+   "resultado": "2 - 2"
   },
   {
    "liga": "Friendlies Clubs",
@@ -4822,14 +4830,15 @@
    "liga": "Bolivia: Primera División",
    "local": "ABB",
    "visitante": "Mineros Potosi",
-   "tendencia": "★★★ Gana ABB · cuota 1,40",
+   "tendencia": "★★★ Gana ABB · cuota 1,40 · ✓ acertado",
    "cuotas": [
     1.4,
     4.5,
     6.25
    ],
    "tipo": "HOME WIN",
-   "inicio": "2026-12-20T19:00:00+00:00"
+   "inicio": "2026-12-20T19:00:00+00:00",
+   "resultado": "3 - 0"
   },
   {
    "liga": "Burkina-Faso: Ligue 1",
@@ -5713,40 +5722,43 @@
    "liga": "Jamaica: Premier League",
    "local": "Humble Lions",
    "visitante": "Tivoli Gardens",
-   "tendencia": "★★★ Gana Tivoli Gardens · cuota 1,20",
+   "tendencia": "★★★ Gana Tivoli Gardens · cuota 1,20 · ✓ acertado",
    "cuotas": [
     10.6,
     5.5,
     1.2
    ],
    "tipo": "AWAY WIN",
-   "inicio": "2026-12-20T20:00:00+00:00"
+   "inicio": "2026-12-20T20:00:00+00:00",
+   "resultado": "0 - 1"
   },
   {
    "liga": "Jamaica: Premier League",
    "local": "Mount Pleasant Academy",
    "visitante": "Tru-Juice",
-   "tendencia": "★★★ Mount Pleasant Academy o empate · cuota ~1,26",
+   "tendencia": "★★★ Mount Pleasant Academy o empate · cuota ~1,26 · ✓ acertado",
    "cuotas": [
     1.95,
     3.6,
     3.0
    ],
    "tipo": "HOME DC",
-   "inicio": "2026-12-20T20:00:00+00:00"
+   "inicio": "2026-12-20T20:00:00+00:00",
+   "resultado": "1 - 0"
   },
   {
    "liga": "Jamaica: Premier League",
    "local": "Cavalier",
    "visitante": "Dunbeholden",
-   "tendencia": "★★★ Cavalier o empate · cuota ~1,16",
+   "tendencia": "★★★ Cavalier o empate · cuota ~1,16 · ✗ fallado",
    "cuotas": [
     1.67,
     3.8,
     4.2
    ],
    "tipo": "HOME DC",
-   "inicio": "2026-12-20T20:00:00+00:00"
+   "inicio": "2026-12-20T20:00:00+00:00",
+   "resultado": "2 - 3"
   },
   {
    "liga": "Jamaica: Premier League",

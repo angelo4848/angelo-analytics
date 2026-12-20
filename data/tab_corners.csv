@@ -16,9 +16,9 @@ Hora,Liga,Local,Visitante,Córners esperados,"Prob menos 9,5","Prob menos 10,5",
 13:30,Italy: Serie D - Girone A,Biellese,Sanremese,8.0,70%,81%,57%,43%,6,No,Registro ESPN/SofaScore (muestra baja),1 - 0
 13:30,Italy: Serie D - Girone A,Asti,Chisola,8.0,70%,81%,57%,43%,6,No,Registro ESPN/SofaScore (muestra baja),0 - 1
 13:30,Italy: Serie D - Girone A,Alessandria,Bra,8.0,70%,81%,57%,43%,6,No,Registro ESPN/SofaScore (muestra baja),2 - 0
-20:00,Jamaica: Premier League,Mount Pleasant Academy,Tru-Juice,8.0,77%,89%,60%,40%,5,No,Registro ESPN/SofaScore (muestra baja),
-20:00,Jamaica: Premier League,Humble Lions,Tivoli Gardens,8.0,77%,89%,60%,40%,5,No,Registro ESPN/SofaScore (muestra baja),
-20:00,Jamaica: Premier League,Cavalier,Dunbeholden,8.0,77%,89%,60%,40%,5,No,Registro ESPN/SofaScore (muestra baja),
+20:00,Jamaica: Premier League,Mount Pleasant Academy,Tru-Juice,8.0,77%,89%,60%,40%,5,No,Registro ESPN/SofaScore (muestra baja),1 - 0
+20:00,Jamaica: Premier League,Humble Lions,Tivoli Gardens,8.0,77%,89%,60%,40%,5,No,Registro ESPN/SofaScore (muestra baja),0 - 1
+20:00,Jamaica: Premier League,Cavalier,Dunbeholden,8.0,77%,89%,60%,40%,5,No,Registro ESPN/SofaScore (muestra baja),2 - 3
 23:00,Jamaica: Premier League,Waterhouse,Portmore United,8.0,77%,89%,60%,40%,5,No,Registro ESPN/SofaScore (muestra baja),
 11:30,Italy: Serie C - Girone A,Desenzano Calvina,Cittadella,8.4,67%,80%,64%,48%,8,No,Registro ESPN/SofaScore (muestra baja),0 - 1
 13:30,Italy: Serie C - Girone A,Union Brescia,Lumezzane,8.4,67%,80%,64%,48%,8,No,Registro ESPN/SofaScore (muestra baja),2 - 1
@@ -40,17 +40,17 @@ Hora,Liga,Local,Visitante,Córners esperados,"Prob menos 9,5","Prob menos 10,5",
 13:30,South-Africa: Premier Soccer League,Stellenbosch,Mamelodi Sundowns,8.6,59%,69%,62%,51%,29,No,Registro ESPN/SofaScore,
 15:15,Spain: La Liga,Celta Vigo,Atletico Madrid,8.7,57%,68%,68%,55%,2062,Sí,Histórico 5 años,0 - 2
 17:30,Spain: Segunda División,FC Andorra,Cadiz,8.7,58%,70%,67%,55%,2508,Sí,Histórico 5 años,1 - 0
-19:00,Bolivia: Primera División,ABB,Mineros Potosi,8.7,58%,68%,63%,52%,46,No,Registro ESPN/SofaScore,
+19:00,Bolivia: Primera División,ABB,Mineros Potosi,8.7,58%,68%,63%,52%,46,No,Registro ESPN/SofaScore,3 - 0
 14:00,Italy: Serie A,Venezia,Monza,8.7,57%,68%,66%,55%,2050,Sí,Histórico 5 años,1 - 2
 16:00,CAF Confederation Cup,Réal Bamako,Black Bulls Maputo,8.8,58%,69%,65%,54%,11,No,Registro ESPN/SofaScore (muestra baja),1 - 3
 16:00,CAF Confederation Cup,Al Ahly,Raja Casablanca,8.8,58%,69%,65%,54%,11,No,Registro ESPN/SofaScore (muestra baja),3 - 1
-19:00,CAF Confederation Cup,USM Alger,CS Sfaxien,8.8,58%,69%,65%,54%,11,No,Registro ESPN/SofaScore (muestra baja),
+19:00,CAF Confederation Cup,USM Alger,CS Sfaxien,8.8,58%,69%,65%,54%,11,No,Registro ESPN/SofaScore (muestra baja),2 - 2
 14:00,England: Premier League,Sunderland,Crystal Palace,8.8,52%,64%,71%,60%,2050,Sí,Histórico 5 años,2 - 2
 18:00,Portugal: Primeira Liga,Estrela,Maritimo,8.8,55%,66%,69%,58%,1655,Sí,Histórico 5 años,1 - 1
 17:30,Greece: Super League 1,Aris Thessalonikis,AEK Athens FC,8.9,59%,70%,65%,54%,1285,Sí,Histórico 5 años,0 - 0
 11:30,India: Indian Super League,SC Delhi,Churchill Brothers,9.0,58%,73%,72%,57%,26,No,Registro ESPN/SofaScore,1 - 2
 14:00,India: Indian Super League,Odisha,Kerala Blasters,9.0,58%,73%,72%,57%,26,No,Registro ESPN/SofaScore,0 - 0
-20:00,Spain: Segunda División,Castellón,Granada CF,9.0,56%,68%,69%,57%,2508,Sí,Histórico 5 años,
+20:00,Spain: Segunda División,Castellón,Granada CF,9.0,56%,68%,69%,57%,2508,Sí,Histórico 5 años,1 - 0
 17:30,Spain: La Liga,Getafe,Levante,9.0,55%,66%,69%,57%,2062,Sí,Histórico 5 años,1 - 0
 14:00,Italy: Serie B,Catanzaro,Arezzo,9.0,54%,66%,70%,58%,2070,Sí,Histórico 5 años,1 - 1
 11:00,Spain: Primera División RFEF - Group 1,Racing Ferrol,Zamora,9.0,58%,72%,72%,58%,7,No,Registro ESPN/SofaScore (muestra baja),1 - 0
@@ -75,7 +75,7 @@ Hora,Liga,Local,Visitante,Córners esperados,"Prob menos 9,5","Prob menos 10,5",
 17:30,Spain: La Liga,Alaves,Elche,9.3,52%,64%,71%,60%,2062,Sí,Histórico 5 años,2 - 0
 11:30,Italy: Serie A,Fiorentina,Bologna,9.3,52%,64%,70%,59%,2050,Sí,Histórico 5 años,1 - 3
 14:30,Germany: Bundesliga,SC Freiburg,VfB Stuttgart,9.4,50%,62%,73%,61%,1646,Sí,Histórico 5 años,2 - 1
-18:30,Germany: Bundesliga,FC Schalke 04,Borussia Mönchengladbach,9.4,50%,62%,73%,61%,1646,Sí,Histórico 5 años,
+18:30,Germany: Bundesliga,FC Schalke 04,Borussia Mönchengladbach,9.4,50%,62%,73%,61%,1646,Sí,Histórico 5 años,2 - 1
 16:00,Turkey: Süper Lig,Beşiktaş,Rizespor,9.4,51%,63%,72%,61%,1854,Sí,Histórico 5 años,3 - 0
 17:30,Spain: Segunda División,Sporting Gijon,Leganes,9.5,52%,64%,72%,60%,2508,Sí,Histórico 5 años,3 - 0
 14:00,San-Marino: Campionato,Pennarossa,Cailungo,9.6,49%,58%,67%,59%,7,No,Registro ESPN/SofaScore (muestra baja),2 - 2
@@ -90,7 +90,7 @@ Hora,Liga,Local,Visitante,Córners esperados,"Prob menos 9,5","Prob menos 10,5",
 05:00,Japan: J1 League,Nagoya Grampus,Sanfrecce Hiroshima,9.8,47%,58%,74%,64%,66,No,Registro ESPN/SofaScore,0 - 4
 05:00,Japan: J1 League,Mito Hollyhock,FC Tokyo,9.8,47%,58%,74%,64%,66,No,Registro ESPN/SofaScore,0 - 0
 05:30,Japan: J1 League,V-varen Nagasaki,Urawa,9.8,47%,58%,74%,64%,66,No,Registro ESPN/SofaScore,1 - 1
-20:30,Portugal: Primeira Liga,Santa Clara,Vitória SC,9.8,46%,57%,75%,65%,1655,No,Histórico 5 años,
+20:30,Portugal: Primeira Liga,Santa Clara,Vitória SC,9.8,46%,57%,75%,65%,1655,No,Histórico 5 años,1 - 1
 15:00,Greece: Super League 1,Olympiakos Piraeus,Panetolikos,10.0,51%,62%,72%,61%,1285,Sí,Histórico 5 años,4 - 0
 16:00,England: National League,Carlisle,Aldershot Town,10.0,45%,56%,76%,66%,255,Sí,Histórico 5 años,3 - 2
 17:30,Belgium: Jupiler Pro League,Union St. Gilloise,Club Brugge KV,10.0,45%,56%,77%,67%,1667,Sí,Histórico 5 años,2 - 2
@@ -129,14 +129,14 @@ Hora,Liga,Local,Visitante,Córners esperados,"Prob menos 9,5","Prob menos 10,5",
 15:00,Portugal: Campeonato de Portugal Prio - Group A,Brito,SC Braga B,10.7,26%,46%,96%,89%,6,No,Registro ESPN/SofaScore (muestra baja),0 - 3
 14:30,Scotland: Premiership,Rangers,Heart Of Midlothian,10.7,37%,48%,81%,73%,1245,No,Histórico 5 años,4 - 1
 12:30,Germany: 2. Bundesliga,Hannover 96,1. FC Kaiserslautern,10.7,40%,51%,81%,71%,1665,Sí,Histórico 5 años,3 - 1
-20:00,Spain: La Liga,Deportivo La Coruna,Real Madrid,10.7,43%,54%,78%,68%,2062,Sí,Histórico 5 años,
+20:00,Spain: La Liga,Deportivo La Coruna,Real Madrid,10.7,43%,54%,78%,68%,2062,Sí,Histórico 5 años,0 - 3
 12:00,Scotland: Premiership,Aberdeen,Celtic,10.7,38%,49%,81%,73%,1245,Sí,Histórico 5 años,0 - 3
 04:00,Australia: A-League,Wellington Phoenix,Auckland,10.8,35%,46%,84%,76%,25,No,Registro ESPN/SofaScore,
 08:00,Australia: A-League,Adelaide United,Newcastle Jets,10.8,35%,46%,84%,76%,25,No,Registro ESPN/SofaScore,1 - 1
 12:30,Belgium: Jupiler Pro League,Standard Liege,Anderlecht,10.9,39%,50%,81%,71%,1667,Sí,Histórico 5 años,0 - 2
 13:00,Spain: La Liga,Rayo Vallecano,Malaga,11.1,41%,52%,79%,70%,2062,Sí,Histórico 5 años,3 - 2
 16:30,Italy: Serie C - Girone B,Guidonia Montecelio 1937,Ravenna,11.2,31%,42%,86%,78%,6,No,Registro ESPN/SofaScore (muestra baja),2 - 2
-19:00,Netherlands: Eredivisie,PSV Eindhoven,PEC Zwolle,11.4,36%,46%,83%,75%,1672,Sí,Histórico 5 años,
+19:00,Netherlands: Eredivisie,PSV Eindhoven,PEC Zwolle,11.4,36%,46%,83%,75%,1672,Sí,Histórico 5 años,1 - 0
 15:45,Netherlands: Eredivisie,GO Ahead Eagles,Ajax,11.5,35%,46%,83%,75%,1672,Sí,Histórico 5 años,0 - 0
 12:30,Germany: 2. Bundesliga,SV Darmstadt 98,SpVgg Greuther Fürth,11.7,34%,45%,84%,76%,1665,Sí,Histórico 5 años,2 - 0
 13:30,Italy: Serie D - Girone E,Ternana,Terranuova Traiana,11.8,32%,40%,81%,75%,6,No,Registro ESPN/SofaScore (muestra baja),2 - 1
