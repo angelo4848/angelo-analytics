@@ -1510,14 +1510,15 @@
    "liga": "Australia: A-League",
    "local": "Adelaide United",
    "visitante": "Newcastle Jets",
-   "tendencia": "★★★ Adelaide United o empate · cuota ~1,42",
+   "tendencia": "★★★ Adelaide United o empate · cuota ~1,42 · ✓ acertado",
    "cuotas": [
     2.26,
     3.8,
     2.7
    ],
    "tipo": "HOME DC",
-   "inicio": "2026-12-20T08:00:00+00:00"
+   "inicio": "2026-12-20T08:00:00+00:00",
+   "resultado": "1 - 1"
   },
   {
    "liga": "Azerbaijan: Premyer Liqa",
@@ -1796,27 +1797,29 @@
    "liga": "Indonesia: Liga 1",
    "local": "Arema FC",
    "visitante": "Persib Bandung",
-   "tendencia": "★★★ Persib Bandung o empate · cuota ~1,19",
+   "tendencia": "★★★ Persib Bandung o empate · cuota ~1,19 · ✓ acertado",
    "cuotas": [
     4.0,
     3.7,
     1.76
    ],
    "tipo": "AWAY DC",
-   "inicio": "2026-12-20T08:30:00+00:00"
+   "inicio": "2026-12-20T08:30:00+00:00",
+   "resultado": "3 - 6"
   },
   {
    "liga": "Indonesia: Liga 1",
    "local": "Bhayangkara FC",
    "visitante": "Pusamania Borneo",
-   "tendencia": "★★★ Bhayangkara FC o empate · cuota ~1,33",
+   "tendencia": "★★★ Bhayangkara FC o empate · cuota ~1,33 · ✓ acertado",
    "cuotas": [
     2.24,
     3.25,
     3.0
    ],
    "tipo": "HOME DC",
-   "inicio": "2026-12-20T08:30:00+00:00"
+   "inicio": "2026-12-20T08:30:00+00:00",
+   "resultado": "1 - 0"
   },
   {
    "liga": "Israel: Ligat Ha'al",
@@ -1835,14 +1838,15 @@
    "liga": "Malaysia: Super League",
    "local": "Kuching FA",
    "visitante": "Selangor",
-   "tendencia": "★★★ Kuching FA o empate · cuota ~1,42",
+   "tendencia": "★★★ Kuching FA o empate · cuota ~1,42 · ✓ acertado",
    "cuotas": [
     2.36,
     3.55,
     2.54
    ],
    "tipo": "HOME DC",
-   "inicio": "2026-12-20T08:45:00+00:00"
+   "inicio": "2026-12-20T08:45:00+00:00",
+   "resultado": "0 - 2"
   },
   {
    "liga": "Netherlands: Eredivisie",
@@ -4357,27 +4361,29 @@
    "liga": "Hong-Kong: Premier League",
    "local": "BC Rangers",
    "visitante": "Wofoo Tai Po",
-   "tendencia": "★★★ Wofoo Tai Po o empate · cuota ~1,21",
+   "tendencia": "★★★ Wofoo Tai Po o empate · cuota ~1,21 · ✗ fallado",
    "cuotas": [
     3.56,
     3.85,
     1.77
    ],
    "tipo": "AWAY DC",
-   "inicio": "2026-12-20T07:00:00+00:00"
+   "inicio": "2026-12-20T07:00:00+00:00",
+   "resultado": "1 - 0"
   },
   {
    "liga": "Hong-Kong: Premier League",
    "local": "Hong Kong FC",
    "visitante": "Kitchee",
-   "tendencia": "★★★ Gana Kitchee · cuota 1,22",
+   "tendencia": "★★★ Gana Kitchee · cuota 1,22 · ✓ acertado",
    "cuotas": [
     9.0,
     6.25,
     1.22
    ],
    "tipo": "AWAY WIN",
-   "inicio": "2026-12-20T08:30:00+00:00"
+   "inicio": "2026-12-20T08:30:00+00:00",
+   "resultado": "0 - 2"
   },
   {
    "liga": "Kenya: FKF Premier League",
@@ -4942,14 +4948,15 @@
    "liga": "Indonesia: Liga 2",
    "local": "PSPS",
    "visitante": "Sumsel United",
-   "tendencia": "★★★ Gana PSPS · cuota 1,62",
+   "tendencia": "★★★ Gana PSPS · cuota 1,62 · ✓ acertado",
    "cuotas": [
     1.62,
     3.75,
     4.33
    ],
    "tipo": "HOME WIN",
-   "inicio": "2026-12-20T08:30:00+00:00"
+   "inicio": "2026-12-20T08:30:00+00:00",
+   "resultado": "1 - 0"
   },
   {
    "liga": "Indonesia: Liga 2",
@@ -4981,40 +4988,43 @@
    "liga": "Indonesia: Liga Nusantara",
    "local": "Persika Karanganyar",
    "visitante": "Persibangga Purbalingga",
-   "tendencia": "★★★ Gana Persika Karanganyar · cuota 1,36",
+   "tendencia": "★★★ Gana Persika Karanganyar · cuota 1,36 · ✗ fallado",
    "cuotas": [
     1.36,
     4.5,
     7.0
    ],
    "tipo": "HOME WIN",
-   "inicio": "2026-12-20T08:30:00+00:00"
+   "inicio": "2026-12-20T08:30:00+00:00",
+   "resultado": "2 - 2"
   },
   {
    "liga": "Indonesia: Liga Nusantara",
    "local": "Persegres Gresik United",
    "visitante": "Putra Sang Fajar",
-   "tendencia": "★★★ Gana Persegres Gresik United · cuota 1,43",
+   "tendencia": "★★★ Gana Persegres Gresik United · cuota 1,43 · ✓ acertado",
    "cuotas": [
     1.43,
     3.92,
     6.48
    ],
    "tipo": "HOME WIN",
-   "inicio": "2026-12-20T08:30:00+00:00"
+   "inicio": "2026-12-20T08:30:00+00:00",
+   "resultado": "1 - 0"
   },
   {
    "liga": "Indonesia: Liga Nusantara",
    "local": "Persiba Bantul",
    "visitante": "Persibo",
-   "tendencia": "★★★ Persibo o empate · cuota ~1,34",
+   "tendencia": "★★★ Persibo o empate · cuota ~1,34 · ✗ fallado",
    "cuotas": [
     2.7,
     3.2,
     2.3
    ],
    "tipo": "AWAY DC",
-   "inicio": "2026-12-20T08:30:00+00:00"
+   "inicio": "2026-12-20T08:30:00+00:00",
+   "resultado": "2 - 1"
   },
   {
    "liga": "Israel: Liga Alef",
