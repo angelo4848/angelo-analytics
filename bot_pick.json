@@ -1,24 +1,23 @@
 {
- "fecha": "2026-12-19",
- "cuota": 1.63,
- "avisado": true,
+ "fecha": "2026-12-20",
+ "cuota": 1.62,
+ "avisado": false,
  "legs": [
   {
-   "Fecha": "2026-12-19",
-   "Local": "Augsburg",
-   "Visitante": "Paderborn",
-   "Liga": "Germany: Bundesliga",
-   "Pronóstico": "Augsburg o empate + más de 1,5 goles",
-   "Cuota": "1.26"
+   "Fecha": "2026-12-20",
+   "Local": "Rayo Vallecano",
+   "Visitante": "Malaga",
+   "Liga": "Spain: La Liga",
+   "Pronóstico": "Rayo Vallecano o empate + más de 1,5 goles",
+   "Cuota": "1.32"
   },
   {
-   "Fecha": "2026-12-19",
-   "Local": "Manchester City",
-   "Visitante": "Hull",
-   "Liga": "England: Premier League",
-   "Pronóstico": "Victoria Manchester City + más de 1,5 goles",
-   "Cuota": "1.29"
+   "Fecha": "2026-12-20",
+   "Local": "La Coruna",
+   "Visitante": "Real Madrid",
+   "Liga": "Spain: La Liga",
+   "Pronóstico": "Victoria Real Madrid + más de 1,5 goles",
+   "Cuota": "1.23"
   }
- ],
- "estado": "ganada"
+ ]
 }

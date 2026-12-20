@@ -1183,6 +1183,40 @@
      "resultado": "2 - 1"
     }
    ]
+  },
+  {
+   "fecha": "2026-12-20",
+   "titulo": "Combinada del día",
+   "estado": "pendiente",
+   "cuota_total": 1.62,
+   "patas": [
+    {
+     "liga": "Spain: La Liga",
+     "hora": "13:00",
+     "partido": "Rayo Vallecano vs Malaga",
+     "mercado": "Rayo Vallecano o empate + más de 1,5 goles",
+     "cuota": 1.32,
+     "estado": "pendiente",
+     "analisis": [
+      "Favorito claro de liga grande · probabilidad estimada 68%",
+      "Cuota aproximada 1,32 · revisa la cuota en tu casa",
+      "Elegido por el pick automático: la combinación más segura del día"
+     ]
+    },
+    {
+     "liga": "Spain: La Liga",
+     "hora": "20:00",
+     "partido": "La Coruna vs Real Madrid",
+     "mercado": "Victoria Real Madrid + más de 1,5 goles",
+     "cuota": 1.23,
+     "estado": "pendiente",
+     "analisis": [
+      "Favorito claro de liga grande · probabilidad estimada 73%",
+      "Cuota aproximada 1,23 · revisa la cuota en tu casa",
+      "Elegido por el pick automático: la combinación más segura del día"
+     ]
+    }
+   ]
   }
  ],
  "partidos": [
@@ -6411,6 +6445,58 @@
    ],
    "tipo": "HOME DC",
    "inicio": "2026-12-21T12:15:00+00:00"
+  },
+  {
+   "liga": "Italy: Serie D - Girone D",
+   "local": "Cittadella Vis Modena",
+   "visitante": "Pro Sesto",
+   "tendencia": "★★★ Cittadella Vis Modena o empate · cuota ~1,26",
+   "cuotas": [
+    2.22,
+    2.94,
+    3.25
+   ],
+   "tipo": "HOME DC",
+   "inicio": "2026-12-20T13:30:00+00:00"
+  },
+  {
+   "liga": "Italy: Serie D - Girone H",
+   "local": "Bisceglie",
+   "visitante": "Virtus Francavilla",
+   "tendencia": "★★★ Bisceglie o empate · cuota ~1,32",
+   "cuotas": [
+    2.31,
+    3.06,
+    2.87
+   ],
+   "tipo": "HOME DC",
+   "inicio": "2026-12-20T15:30:00+00:00"
+  },
+  {
+   "liga": "Vietnam: V.League 1",
+   "local": "Bình Phước",
+   "visitante": "Song Lam Nghe An",
+   "tendencia": "★★★ Song Lam Nghe An o empate · cuota ~1,32",
+   "cuotas": [
+    2.83,
+    3.02,
+    2.36
+   ],
+   "tipo": "AWAY DC",
+   "inicio": "2026-12-20T11:00:00+00:00"
+  },
+  {
+   "liga": "Zambia: Super League",
+   "local": "Mutondo Stars",
+   "visitante": "Chirundu Utd",
+   "tendencia": "★★★ Chirundu Utd o empate · cuota ~1,25",
+   "cuotas": [
+    3.26,
+    2.8,
+    2.25
+   ],
+   "tipo": "AWAY DC",
+   "inicio": "2026-12-20T13:00:00+00:00"
   }
  ],
  "historial_pronosticos": [
