@@ -1,24 +1,5 @@
 {
- "fecha": "2026-12-20",
- "cuota": 1.62,
- "avisado": true,
- "legs": [
-  {
-   "Fecha": "2026-12-20",
-   "Local": "Rayo Vallecano",
-   "Visitante": "Malaga",
-   "Liga": "Spain: La Liga",
-   "Pronóstico": "Rayo Vallecano o empate + más de 1,5 goles",
-   "Cuota": "1.32"
-  },
-  {
-   "Fecha": "2026-12-20",
-   "Local": "La Coruna",
-   "Visitante": "Real Madrid",
-   "Liga": "Spain: La Liga",
-   "Pronóstico": "Victoria Real Madrid + más de 1,5 goles",
-   "Cuota": "1.23"
-  }
- ],
- "estado": "ganada"
+ "fecha": "2026-12-21",
+ "legs": [],
+ "avisado": true
 }
