@@ -1239,27 +1239,29 @@
    "liga": "Egypt: Premier League",
    "local": "Abu Qair Semad",
    "visitante": "Wadi Degla",
-   "tendencia": "★★★ Wadi Degla o empate · cuota ~1,22",
+   "tendencia": "★★★ Wadi Degla o empate · cuota ~1,22 · ✓ acertado",
    "cuotas": [
     3.8,
     2.82,
     2.14
    ],
    "tipo": "AWAY DC",
-   "inicio": "2026-12-22T15:00:00+00:00"
+   "inicio": "2026-12-22T15:00:00+00:00",
+   "resultado": "0 - 0"
   },
   {
    "liga": "Egypt: Premier League",
    "local": "Asyut Petrol",
    "visitante": "Enppi",
-   "tendencia": "★★★ Enppi o empate · cuota ~1,19",
+   "tendencia": "★★★ Enppi o empate · cuota ~1,19 · ✓ acertado",
    "cuotas": [
     4.1,
     3.05,
     1.95
    ],
    "tipo": "AWAY DC",
-   "inicio": "2026-12-22T15:00:00+00:00"
+   "inicio": "2026-12-22T15:00:00+00:00",
+   "resultado": "1 - 2"
   },
   {
    "liga": "Egypt: Premier League",
@@ -1304,14 +1306,15 @@
    "liga": "India: Indian Super League",
    "local": "Goa",
    "visitante": "ATK Mohun Bagan",
-   "tendencia": "★★★ ATK Mohun Bagan o empate · cuota ~1,31",
+   "tendencia": "★★★ ATK Mohun Bagan o empate · cuota ~1,31 · ✗ fallado",
    "cuotas": [
     3.15,
     3.45,
     2.1
    ],
    "tipo": "AWAY DC",
-   "inicio": "2026-12-22T14:00:00+00:00"
+   "inicio": "2026-12-22T14:00:00+00:00",
+   "resultado": "2 - 1"
   },
   {
    "liga": "Indonesia: Liga 1",
@@ -1359,27 +1362,29 @@
    "liga": "Indonesia: Liga 1",
    "local": "Persijap",
    "visitante": "Persija",
-   "tendencia": "★★★ Gana Persija · cuota 1,18",
+   "tendencia": "★★★ Gana Persija · cuota 1,18 · ✓ acertado",
    "cuotas": [
     12.0,
     6.4,
     1.18
    ],
    "tipo": "AWAY WIN",
-   "inicio": "2026-12-22T12:00:00+00:00"
+   "inicio": "2026-12-22T12:00:00+00:00",
+   "resultado": "1 - 4"
   },
   {
    "liga": "Indonesia: Liga 1",
    "local": "Persebaya Surabaya",
    "visitante": "Persik Kediri",
-   "tendencia": "★★★ Persebaya Surabaya o empate · cuota ~1,26",
+   "tendencia": "★★★ Persebaya Surabaya o empate · cuota ~1,26 · ✗ fallado",
    "cuotas": [
     2.04,
     3.3,
     3.4
    ],
    "tipo": "HOME DC",
-   "inicio": "2026-12-22T12:00:00+00:00"
+   "inicio": "2026-12-22T12:00:00+00:00",
+   "resultado": "0 - 2"
   },
   {
    "liga": "Portugal: Primeira Liga",
@@ -1489,14 +1494,15 @@
    "liga": "Vietnam: V.League 1",
    "local": "Phu Dong",
    "visitante": "Viettel",
-   "tendencia": "★★★ Phu Dong o empate · cuota ~1,19",
+   "tendencia": "★★★ Phu Dong o empate · cuota ~1,19 · ✓ acertado",
    "cuotas": [
     1.87,
     3.25,
     4.1
    ],
    "tipo": "HOME DC",
-   "inicio": "2026-12-22T11:00:00+00:00"
+   "inicio": "2026-12-22T11:00:00+00:00",
+   "resultado": "1 - 0"
   },
   {
    "liga": "Azerbaijan: Premyer Liqa",
@@ -1515,53 +1521,57 @@
    "liga": "India: Indian Super League",
    "local": "Bengaluru",
    "visitante": "Minerva Punjab",
-   "tendencia": "★★★ Bengaluru o empate · cuota ~1,16",
+   "tendencia": "★★★ Bengaluru o empate · cuota ~1,16 · ✓ acertado",
    "cuotas": [
     1.8,
     3.25,
     3.9
    ],
    "tipo": "HOME DC",
-   "inicio": "2026-12-22T11:30:00+00:00"
+   "inicio": "2026-12-22T11:30:00+00:00",
+   "resultado": "0 - 0"
   },
   {
    "liga": "Thailand: Thai League 1",
    "local": "Rayong FC",
    "visitante": "Sisaket United",
-   "tendencia": "★★★ Rayong FC o empate · cuota ~1,29",
+   "tendencia": "★★★ Rayong FC o empate · cuota ~1,29 · ✓ acertado",
    "cuotas": [
     1.99,
     3.65,
     3.25
    ],
    "tipo": "HOME DC",
-   "inicio": "2026-12-22T11:00:00+00:00"
+   "inicio": "2026-12-22T11:00:00+00:00",
+   "resultado": "4 - 1"
   },
   {
    "liga": "Thailand: Thai League 1",
    "local": "Bangkok United",
    "visitante": "Chiangrai United",
-   "tendencia": "★★★ Gana Bangkok United · cuota 1,47",
+   "tendencia": "★★★ Gana Bangkok United · cuota 1,47 · ✗ fallado",
    "cuotas": [
     1.47,
     3.82,
     5.99
    ],
    "tipo": "HOME WIN",
-   "inicio": "2026-12-22T12:00:00+00:00"
+   "inicio": "2026-12-22T12:00:00+00:00",
+   "resultado": "0 - 1"
   },
   {
    "liga": "Tunisia: Ligue 1",
    "local": "ES Tunis",
    "visitante": "ES Zarzis",
-   "tendencia": "★★★ Gana ES Tunis · cuota 1,21",
+   "tendencia": "★★★ Gana ES Tunis · cuota 1,21 · ✓ acertado",
    "cuotas": [
     1.21,
     5.0,
     13.0
    ],
    "tipo": "HOME WIN",
-   "inicio": "2026-12-22T13:00:00+00:00"
+   "inicio": "2026-12-22T13:00:00+00:00",
+   "resultado": "3 - 0"
   },
   {
    "liga": "Algeria: Ligue 1",
@@ -1608,183 +1618,197 @@
    "liga": "Iran: Azadegan League",
    "local": "Saipa",
    "visitante": "Fard Alborz",
-   "tendencia": "★★★ Fard Alborz o empate · cuota ~1,27",
+   "tendencia": "★★★ Fard Alborz o empate · cuota ~1,27 · ✗ fallado",
    "cuotas": [
     3.11,
     2.82,
     2.31
    ],
    "tipo": "AWAY DC",
-   "inicio": "2026-12-22T10:30:00+00:00"
+   "inicio": "2026-12-22T10:30:00+00:00",
+   "resultado": "4 - 0"
   },
   {
    "liga": "Mauritania: Premier League",
    "local": "Armée",
    "visitante": "AC Douane",
-   "tendencia": "★★★ AC Douane o empate · cuota ~1,16",
+   "tendencia": "★★★ AC Douane o empate · cuota ~1,16 · ✓ acertado",
    "cuotas": [
     4.11,
     3.48,
     1.73
    ],
    "tipo": "AWAY DC",
-   "inicio": "2026-12-22T16:00:00+00:00"
+   "inicio": "2026-12-22T16:00:00+00:00",
+   "resultado": "2 - 3"
   },
   {
    "liga": "Oman: Professional League",
    "local": "Smail",
    "visitante": "Oman Club",
-   "tendencia": "★★★ Gana Oman Club · cuota 1,58",
+   "tendencia": "★★★ Gana Oman Club · cuota 1,58 · ✗ fallado",
    "cuotas": [
     4.6,
     3.88,
     1.58
    ],
    "tipo": "AWAY WIN",
-   "inicio": "2026-12-22T12:45:00+00:00"
+   "inicio": "2026-12-22T12:45:00+00:00",
+   "resultado": "1 - 0"
   },
   {
    "liga": "Oman: Professional League",
    "local": "Al Musannah",
    "visitante": "Al Seeb",
-   "tendencia": "★★★ Gana Al Seeb · cuota 1,51",
+   "tendencia": "★★★ Gana Al Seeb · cuota 1,51 · ✓ acertado",
    "cuotas": [
     6.2,
     3.7,
     1.51
    ],
    "tipo": "AWAY WIN",
-   "inicio": "2026-12-22T15:30:00+00:00"
+   "inicio": "2026-12-22T15:30:00+00:00",
+   "resultado": "0 - 2"
   },
   {
    "liga": "Saudi-Arabia: Division 1",
    "local": "Al-Raed",
    "visitante": "Al Jandal",
-   "tendencia": "★★★ Al-Raed o empate · cuota ~1,11",
+   "tendencia": "★★★ Al-Raed o empate · cuota ~1,11 · ✓ acertado",
    "cuotas": [
     1.62,
     3.55,
     5.0
    ],
    "tipo": "HOME DC",
-   "inicio": "2026-12-22T12:15:00+00:00"
+   "inicio": "2026-12-22T12:15:00+00:00",
+   "resultado": "2 - 1"
   },
   {
    "liga": "Saudi-Arabia: Division 1",
    "local": "Al Zulfi",
    "visitante": "Al Okhdood",
-   "tendencia": "★★★ Gana Al Zulfi · cuota 1,48",
+   "tendencia": "★★★ Gana Al Zulfi · cuota 1,48 · ✓ acertado",
    "cuotas": [
     1.48,
     3.8,
     5.75
    ],
    "tipo": "HOME WIN",
-   "inicio": "2026-12-22T12:15:00+00:00"
+   "inicio": "2026-12-22T12:15:00+00:00",
+   "resultado": "3 - 2"
   },
   {
    "liga": "Saudi-Arabia: Division 1",
    "local": "Jeddah Club",
    "visitante": "Al Anwar",
-   "tendencia": "★★★ Al Anwar o empate · cuota ~1,14",
+   "tendencia": "★★★ Al Anwar o empate · cuota ~1,14 · ✗ fallado",
    "cuotas": [
     4.5,
     3.35,
     1.73
    ],
    "tipo": "AWAY DC",
-   "inicio": "2026-12-22T15:25:00+00:00"
+   "inicio": "2026-12-22T15:25:00+00:00",
+   "resultado": "2 - 1"
   },
   {
    "liga": "Tunisia: Ligue 2",
    "local": "Kalaâ Sport",
    "visitante": "Olympique du Kef",
-   "tendencia": "★★★ Kalaâ Sport o empate · cuota ~1,14",
+   "tendencia": "★★★ Kalaâ Sport o empate · cuota ~1,14 · ✗ fallado",
    "cuotas": [
     1.75,
     3.3,
     4.33
    ],
    "tipo": "HOME DC",
-   "inicio": "2026-12-22T13:00:00+00:00"
+   "inicio": "2026-12-22T13:00:00+00:00",
+   "resultado": "1 - 2"
   },
   {
    "liga": "Turkey: Türkiye Kupası",
    "local": "Konyaspor",
    "visitante": "Ümraniyespor",
-   "tendencia": "★★★ Gana Konyaspor · cuota 1,40",
+   "tendencia": "★★★ Gana Konyaspor · cuota 1,40 · ✓ acertado",
    "cuotas": [
     1.4,
     4.2,
     6.5
    ],
    "tipo": "HOME WIN",
-   "inicio": "2026-12-22T11:30:00+00:00"
+   "inicio": "2026-12-22T11:30:00+00:00",
+   "resultado": "2 - 1"
   },
   {
    "liga": "Turkey: Türkiye Kupası",
    "local": "Kasımpaşa",
    "visitante": "Yeşilyurt Belediyespor",
-   "tendencia": "★★★ Gana Kasımpaşa · cuota 1,20",
+   "tendencia": "★★★ Gana Kasımpaşa · cuota 1,20 · ✓ acertado",
    "cuotas": [
     1.2,
     5.95,
     12.4
    ],
    "tipo": "HOME WIN",
-   "inicio": "2026-12-22T13:30:00+00:00"
+   "inicio": "2026-12-22T13:30:00+00:00",
+   "resultado": "5 - 3"
   },
   {
    "liga": "Turkey: Türkiye Kupası",
    "local": "Adana 01 FK",
    "visitante": "Amed",
-   "tendencia": "★★★ Gana Amed · cuota 1,25",
+   "tendencia": "★★★ Gana Amed · cuota 1,25 · ✓ acertado",
    "cuotas": [
     8.8,
     5.8,
     1.25
    ],
    "tipo": "AWAY WIN",
-   "inicio": "2026-12-22T15:00:00+00:00"
+   "inicio": "2026-12-22T15:00:00+00:00",
+   "resultado": "1 - 3"
   },
   {
    "liga": "Turkey: Türkiye Kupası",
    "local": "Başakşehir",
    "visitante": "Bursaspor",
-   "tendencia": "★★★ Gana Başakşehir · cuota 1,65",
+   "tendencia": "★★★ Gana Başakşehir · cuota 1,65 · ✓ acertado",
    "cuotas": [
     1.65,
     3.8,
     4.0
    ],
    "tipo": "HOME WIN",
-   "inicio": "2026-12-22T15:30:00+00:00"
+   "inicio": "2026-12-22T15:30:00+00:00",
+   "resultado": "2 - 0"
   },
   {
    "liga": "Turkey: Türkiye Kupası",
    "local": "Fenerbahçe",
    "visitante": "24 Erzincanspor",
-   "tendencia": "★★★ Gana Fenerbahçe · cuota 1,05",
+   "tendencia": "★★★ Gana Fenerbahçe · cuota 1,05 · ✓ acertado",
    "cuotas": [
     1.05,
     9.4,
     35.0
    ],
    "tipo": "HOME WIN",
-   "inicio": "2026-12-22T17:30:00+00:00"
+   "inicio": "2026-12-22T17:30:00+00:00",
+   "resultado": "6 - 1"
   },
   {
    "liga": "Uganda: Premier League",
    "local": "Mbarara City",
    "visitante": "BUL",
-   "tendencia": "★★★ BUL o empate · cuota ~1,14",
+   "tendencia": "★★★ BUL o empate · cuota ~1,14 · ✗ fallado",
    "cuotas": [
     4.0,
     3.0,
     1.85
    ],
    "tipo": "AWAY DC",
-   "inicio": "2026-12-22T13:00:00+00:00"
+   "inicio": "2026-12-22T13:00:00+00:00",
+   "resultado": "1 - 0"
   },
   {
    "liga": "Uganda: Premier League",
