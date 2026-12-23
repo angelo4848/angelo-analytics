@@ -1,14 +1,14 @@
 Hora,Liga,Local,Visitante,"Prob −3,5 goles","Cuota justa −3,5","Prob −2,5 goles","Cuota justa −2,5","Prob −4,5 goles","Cuota justa −4,5",Goles esperados,Muestra liga,Datos de equipos,Fuente,Resultado,"Acierto −3,5"
 13:00,Ethiopia: Premier League,Sidama Bunna,Ethiopian Medhin,79%,1.26,58%,1.71,90%,1.12,1.85,20,No,Registro ESPN/SofaScore,,
 13:00,Tunisia: Ligue 1,AS Marsa,Club Africain,79%,1.27,55%,1.81,89%,1.12,2.04,28,No,Registro ESPN/SofaScore,,
-10:30,Iran: Azadegan League,Mes Soongoun,Novin Ahvaz,78%,1.28,57%,1.74,89%,1.12,1.76,25,No,Registro ESPN/SofaScore,,
-11:30,Iran: Azadegan League,Naft Masjed Soleyman,Havadar,78%,1.28,57%,1.74,89%,1.12,1.76,25,No,Registro ESPN/SofaScore,,
-11:45,Iran: Azadegan League,Shenavarsazi Qeshm,Ario Eslamshahr,78%,1.28,57%,1.74,89%,1.12,1.76,25,No,Registro ESPN/SofaScore,,
-12:00,Iran: Azadegan League,Shahin Bandar Ameri,Be'sat Kermanshah,78%,1.28,57%,1.74,89%,1.12,1.76,25,No,Registro ESPN/SofaScore,,
 13:00,Greece: Cup,Aris Thessalonikis,Niki Volos,78%,1.28,57%,1.77,89%,1.12,1.83,6,No,Registro ESPN/SofaScore (muestra baja),,
 15:00,Greece: Cup,OFI,Asteras Tripolis,78%,1.28,57%,1.77,89%,1.12,1.83,6,No,Registro ESPN/SofaScore (muestra baja),,
 15:00,Greece: Cup,Kifisia,Kalamata,78%,1.28,57%,1.77,89%,1.12,1.83,6,No,Registro ESPN/SofaScore (muestra baja),,
 17:00,Greece: Cup,PAOK,Larisa,78%,1.28,57%,1.77,89%,1.12,1.83,6,No,Registro ESPN/SofaScore (muestra baja),,
+10:30,Iran: Azadegan League,Mes Soongoun,Novin Ahvaz,78%,1.29,57%,1.75,89%,1.12,1.82,28,No,Registro ESPN/SofaScore,1 - 0,Acertado
+11:30,Iran: Azadegan League,Naft Masjed Soleyman,Havadar,78%,1.29,57%,1.75,89%,1.12,1.82,28,No,Registro ESPN/SofaScore,3 - 2,Fallado
+11:45,Iran: Azadegan League,Shenavarsazi Qeshm,Ario Eslamshahr,78%,1.29,57%,1.75,89%,1.12,1.82,28,No,Registro ESPN/SofaScore,,
+12:00,Iran: Azadegan League,Shahin Bandar Ameri,Be'sat Kermanshah,78%,1.29,57%,1.75,89%,1.12,1.82,28,No,Registro ESPN/SofaScore,1 - 0,Acertado
 17:30,South-Africa: Premier Soccer League,Durban City,Chippa United,78%,1.29,57%,1.76,89%,1.12,1.90,29,No,Registro ESPN/SofaScore,,
 13:00,Zambia: Super League,Red Arrows,Kabwe Warriors,77%,1.30,57%,1.76,89%,1.12,1.85,33,No,Registro ESPN/SofaScore,,
 13:00,Zambia: Super League,Red Arrows,Roan United,77%,1.30,57%,1.76,89%,1.12,1.85,33,No,Registro ESPN/SofaScore,,
@@ -37,9 +37,9 @@ Hora,Liga,Local,Visitante,"Prob −3,5 goles","Cuota justa −3,5","Prob −2,5 
 13:00,Jordan: League,Al Salt,Doqarah,74%,1.35,50%,1.99,89%,1.12,2.25,12,No,Registro ESPN/SofaScore,,
 16:00,Jordan: League,Al Hussein,Shabab Al Ordon,74%,1.35,50%,1.99,89%,1.12,2.25,12,No,Registro ESPN/SofaScore,,
 19:45,Scotland: League Two,Stranraer,Annan Athletic,73%,1.37,51%,1.98,88%,1.13,2.25,984,Sí,Histórico 5 años,,
-11:30,Iran: Persian Gulf Pro League,Mes Shahr-e Babak,Esteghlal Khuzestan,73%,1.38,51%,1.96,89%,1.13,2.39,33,No,Registro ESPN/SofaScore,,
-11:30,Iran: Persian Gulf Pro League,Aluminium Arak,Tractor Sazi,73%,1.38,51%,1.96,89%,1.13,2.39,33,No,Registro ESPN/SofaScore,,
-11:45,Iran: Persian Gulf Pro League,Malavan,Esteghlal FC,73%,1.38,51%,1.96,89%,1.13,2.39,33,No,Registro ESPN/SofaScore,,
+11:30,Iran: Persian Gulf Pro League,Mes Shahr-e Babak,Esteghlal Khuzestan,72%,1.38,51%,1.96,89%,1.13,2.37,35,No,Registro ESPN/SofaScore,0 - 0,Acertado
+11:30,Iran: Persian Gulf Pro League,Aluminium Arak,Tractor Sazi,72%,1.38,51%,1.96,89%,1.13,2.37,35,No,Registro ESPN/SofaScore,,
+11:45,Iran: Persian Gulf Pro League,Malavan,Esteghlal FC,72%,1.38,51%,1.96,89%,1.13,2.37,35,No,Registro ESPN/SofaScore,1 - 3,Fallado
 19:45,Scotland: Championship,Ayr Utd,Morton,72%,1.38,49%,2.05,88%,1.14,2.56,989,Sí,Histórico 5 años,,
 19:45,Scotland: League One,Alloa Athletic,East Fife,72%,1.40,48%,2.08,88%,1.14,2.46,990,Sí,Histórico 5 años,,
 12:50,United-Arab-Emirates: Pro League,Hatta SC,Dubai United,71%,1.41,46%,2.17,86%,1.16,2.88,24,No,Registro ESPN/SofaScore,,
@@ -47,27 +47,27 @@ Hora,Liga,Local,Visitante,"Prob −3,5 goles","Cuota justa −3,5","Prob −2,5 
 15:35,United-Arab-Emirates: Pro League,Ajman,Al-Wasl FC,71%,1.41,46%,2.17,86%,1.16,2.88,24,No,Registro ESPN/SofaScore,,
 18:00,Portugal: Segunda Liga,Portimonense,Lusitânia Lourosa,70%,1.42,49%,2.06,82%,1.21,2.69,39,No,Registro ESPN/SofaScore,,
 20:15,Portugal: Segunda Liga,Tondela,Benfica B,70%,1.42,49%,2.06,82%,1.21,2.69,39,No,Registro ESPN/SofaScore,,
-12:15,Lebanon: Premier League,Reyady Abaseya,Al Ansar,69%,1.46,47%,2.11,82%,1.23,2.90,21,No,Registro ESPN/SofaScore,,
-12:20,Saudi-Arabia: Division 1,Al Najma,Al Saqer,68%,1.46,40%,2.53,83%,1.21,2.96,48,No,Registro ESPN/SofaScore,,
-12:25,Saudi-Arabia: Division 1,Al Jabalain,Al-Adalah,68%,1.46,40%,2.53,83%,1.21,2.96,48,No,Registro ESPN/SofaScore,,
-14:35,Saudi-Arabia: Division 1,Hajer,Damac,68%,1.46,40%,2.53,83%,1.21,2.96,48,No,Registro ESPN/SofaScore,,
+12:15,Lebanon: Premier League,Reyady Abaseya,Al Ansar,69%,1.45,47%,2.13,82%,1.22,2.91,22,No,Registro ESPN/SofaScore,1 - 2,Acertado
+08:30,Indonesia: Liga 1,Persepam Madura Utd,Persita,68%,1.48,45%,2.23,82%,1.21,2.92,73,No,Registro ESPN/SofaScore,1 - 1,Acertado
+12:00,Indonesia: Liga 1,Persib Bandung,Bhayangkara FC,68%,1.48,45%,2.23,82%,1.21,2.92,73,No,Registro ESPN/SofaScore,0 - 0,Acertado
+12:20,Saudi-Arabia: Division 1,Al Najma,Al Saqer,67%,1.48,39%,2.57,83%,1.21,2.98,49,No,Registro ESPN/SofaScore,0 - 4,Fallado
+12:25,Saudi-Arabia: Division 1,Al Jabalain,Al-Adalah,67%,1.48,39%,2.57,83%,1.21,2.98,49,No,Registro ESPN/SofaScore,,
+14:35,Saudi-Arabia: Division 1,Hajer,Damac,67%,1.48,39%,2.57,83%,1.21,2.98,49,No,Registro ESPN/SofaScore,,
 19:30,Scotland: Championship,Arbroath,Inverness CT,67%,1.49,45%,2.22,83%,1.21,3.10,989,Sí,Histórico 5 años,,
-12:15,Malaysia: Super League,Johor Darul Takzim FC,Selangor,67%,1.50,40%,2.48,83%,1.21,3.16,25,No,Registro ESPN/SofaScore,,
-13:00,Malaysia: Super League,Terengganu,Kuching FA,67%,1.50,40%,2.48,83%,1.21,3.16,25,No,Registro ESPN/SofaScore,,
-08:30,Indonesia: Liga 1,Persepam Madura Utd,Persita,67%,1.50,43%,2.30,82%,1.22,2.97,71,No,Registro ESPN/SofaScore,,
-12:00,Indonesia: Liga 1,Persib Bandung,Bhayangkara FC,67%,1.50,43%,2.30,82%,1.22,2.97,71,No,Registro ESPN/SofaScore,,
+11:00,Thailand: Thai League 1,Rasi Salai United,Prachuap,66%,1.51,44%,2.27,83%,1.21,2.98,49,No,Registro ESPN/SofaScore,2 - 0,Acertado
+11:30,Thailand: Thai League 1,Sukhothai FC,BG Pathum United,66%,1.51,44%,2.27,83%,1.21,2.98,49,No,Registro ESPN/SofaScore,0 - 1,Acertado
+12:00,Thailand: Thai League 1,Uthai Thani,Buriram United,66%,1.51,44%,2.27,83%,1.21,2.98,49,No,Registro ESPN/SofaScore,1 - 1,Acertado
+12:15,Malaysia: Super League,Johor Darul Takzim FC,Selangor,65%,1.53,39%,2.54,83%,1.21,3.19,26,No,Registro ESPN/SofaScore,4 - 0,Fallado
+13:00,Malaysia: Super League,Terengganu,Kuching FA,65%,1.53,39%,2.54,83%,1.21,3.19,26,No,Registro ESPN/SofaScore,,
 19:45,Scotland: League Two,Elgin City,Forfar Athletic,65%,1.55,43%,2.33,82%,1.22,3.15,984,Sí,Histórico 5 años,,
-11:00,Thailand: Thai League 1,Rasi Salai United,Prachuap,65%,1.55,42%,2.41,81%,1.23,3.07,46,No,Registro ESPN/SofaScore,,
-11:30,Thailand: Thai League 1,Sukhothai FC,BG Pathum United,65%,1.55,42%,2.41,81%,1.23,3.07,46,No,Registro ESPN/SofaScore,,
-12:00,Thailand: Thai League 1,Uthai Thani,Buriram United,65%,1.55,42%,2.41,81%,1.23,3.07,46,No,Registro ESPN/SofaScore,,
 20:00,Jamaica: Premier League,Portmore United,Cavalier,64%,1.56,46%,2.19,81%,1.24,3.09,11,No,Registro ESPN/SofaScore (muestra baja),,
 19:45,Scotland: League One,Ross County,Montrose,57%,1.76,35%,2.85,75%,1.33,3.71,990,Sí,Histórico 5 años,,
+10:00,Turkey: Türkiye Kupası,Bandırmaspor,Gençlerbirliği S.K.,57%,1.76,39%,2.55,75%,1.34,3.80,10,No,Registro ESPN/SofaScore (muestra baja),0 - 2,Acertado
+12:00,Turkey: Türkiye Kupası,Sivasspor,Samsunspor,57%,1.76,39%,2.55,75%,1.34,3.80,10,No,Registro ESPN/SofaScore (muestra baja),0 - 2,Acertado
+13:00,Turkey: Türkiye Kupası,Erzurumspor FK,Antalyaspor,57%,1.76,39%,2.55,75%,1.34,3.80,10,No,Registro ESPN/SofaScore (muestra baja),,
+14:00,Turkey: Türkiye Kupası,Fatih Karagümrük,Rizespor,57%,1.76,39%,2.55,75%,1.34,3.80,10,No,Registro ESPN/SofaScore (muestra baja),,
+16:00,Turkey: Türkiye Kupası,Alanyaspor,1461 Trabzon FK,57%,1.76,39%,2.55,75%,1.34,3.80,10,No,Registro ESPN/SofaScore (muestra baja),,
+17:30,Turkey: Türkiye Kupası,Galatasaray,Muş Sport Klübü,57%,1.76,39%,2.55,75%,1.34,3.80,10,No,Registro ESPN/SofaScore (muestra baja),,
 13:00,Cameroon: Elite One,Colombe,Canon,55%,1.82,31%,3.22,81%,1.23,3.57,14,No,Registro ESPN/SofaScore,,
-10:00,Turkey: Türkiye Kupası,Bandırmaspor,Gençlerbirliği S.K.,51%,1.97,33%,3.02,70%,1.43,4.25,8,No,Registro ESPN/SofaScore (muestra baja),,
-12:00,Turkey: Türkiye Kupası,Sivasspor,Samsunspor,51%,1.97,33%,3.02,70%,1.43,4.25,8,No,Registro ESPN/SofaScore (muestra baja),,
-13:00,Turkey: Türkiye Kupası,Erzurumspor FK,Antalyaspor,51%,1.97,33%,3.02,70%,1.43,4.25,8,No,Registro ESPN/SofaScore (muestra baja),,
-14:00,Turkey: Türkiye Kupası,Fatih Karagümrük,Rizespor,51%,1.97,33%,3.02,70%,1.43,4.25,8,No,Registro ESPN/SofaScore (muestra baja),,
-16:00,Turkey: Türkiye Kupası,Alanyaspor,1461 Trabzon FK,51%,1.97,33%,3.02,70%,1.43,4.25,8,No,Registro ESPN/SofaScore (muestra baja),,
-17:30,Turkey: Türkiye Kupası,Galatasaray,Muş Sport Klübü,51%,1.97,33%,3.02,70%,1.43,4.25,8,No,Registro ESPN/SofaScore (muestra baja),,
 18:30,Friendlies Clubs,Botafogo PB,QFC,50%,2.00,32%,3.10,72%,1.39,3.69,29,No,Registro ESPN/SofaScore,,
 21:00,Friendlies Clubs,Atletico San Luis,CDS Tampico Madero,50%,2.00,32%,3.10,72%,1.39,3.69,29,No,Registro ESPN/SofaScore,,

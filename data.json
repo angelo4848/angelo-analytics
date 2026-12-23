@@ -1317,27 +1317,29 @@
    "liga": "Indonesia: Liga 1",
    "local": "Persepam Madura Utd",
    "visitante": "Persita",
-   "tendencia": "★★★ Persita o empate · cuota ~1,40",
+   "tendencia": "★★★ Persita o empate · cuota ~1,40 · ✓ acertado",
    "cuotas": [
     2.68,
     3.3,
     2.44
    ],
    "tipo": "AWAY DC",
-   "inicio": "2026-12-23T08:30:00+00:00"
+   "inicio": "2026-12-23T08:30:00+00:00",
+   "resultado": "1 - 1"
   },
   {
    "liga": "Indonesia: Liga 1",
    "local": "Persib Bandung",
    "visitante": "Bhayangkara FC",
-   "tendencia": "★★★ Gana Persib Bandung · cuota 1,42",
+   "tendencia": "★★★ Gana Persib Bandung · cuota 1,42 · ✗ fallado",
    "cuotas": [
     1.42,
     4.5,
     6.2
    ],
    "tipo": "HOME WIN",
-   "inicio": "2026-12-23T12:00:00+00:00"
+   "inicio": "2026-12-23T12:00:00+00:00",
+   "resultado": "0 - 0"
   },
   {
    "liga": "Iran: Persian Gulf Pro League",
@@ -1356,40 +1358,43 @@
    "liga": "Iran: Persian Gulf Pro League",
    "local": "Mes Shahr-e Babak",
    "visitante": "Esteghlal Khuzestan",
-   "tendencia": "★★★ Esteghlal Khuzestan o empate · cuota ~1,29",
+   "tendencia": "★★★ Esteghlal Khuzestan o empate · cuota ~1,29 · ✓ acertado",
    "cuotas": [
     2.96,
     3.12,
     2.21
    ],
    "tipo": "AWAY DC",
-   "inicio": "2026-12-23T11:30:00+00:00"
+   "inicio": "2026-12-23T11:30:00+00:00",
+   "resultado": "0 - 0"
   },
   {
    "liga": "Iran: Persian Gulf Pro League",
    "local": "Malavan",
    "visitante": "Esteghlal FC",
-   "tendencia": "★★★ Gana Esteghlal FC · cuota 1,51",
+   "tendencia": "★★★ Gana Esteghlal FC · cuota 1,51 · ✓ acertado",
    "cuotas": [
     5.93,
     3.56,
     1.51
    ],
    "tipo": "AWAY WIN",
-   "inicio": "2026-12-23T11:45:00+00:00"
+   "inicio": "2026-12-23T11:45:00+00:00",
+   "resultado": "1 - 3"
   },
   {
    "liga": "Malaysia: Super League",
    "local": "Johor Darul Takzim FC",
    "visitante": "Selangor",
-   "tendencia": "★★★ Gana Johor Darul Takzim FC · cuota 1,23",
+   "tendencia": "★★★ Gana Johor Darul Takzim FC · cuota 1,23 · ✓ acertado",
    "cuotas": [
     1.23,
     5.4,
     9.8
    ],
    "tipo": "HOME WIN",
-   "inicio": "2026-12-23T12:15:00+00:00"
+   "inicio": "2026-12-23T12:15:00+00:00",
+   "resultado": "4 - 0"
   },
   {
    "liga": "Malaysia: Super League",
@@ -1512,40 +1517,43 @@
    "liga": "Thailand: Thai League 1",
    "local": "Rasi Salai United",
    "visitante": "Prachuap",
-   "tendencia": "★★★ Gana Prachuap · cuota 1,43",
+   "tendencia": "★★★ Gana Prachuap · cuota 1,43 · ✗ fallado",
    "cuotas": [
     6.2,
     4.5,
     1.43
    ],
    "tipo": "AWAY WIN",
-   "inicio": "2026-12-23T11:00:00+00:00"
+   "inicio": "2026-12-23T11:00:00+00:00",
+   "resultado": "2 - 0"
   },
   {
    "liga": "Thailand: Thai League 1",
    "local": "Sukhothai FC",
    "visitante": "BG Pathum United",
-   "tendencia": "★★★ BG Pathum United o empate · cuota ~1,31",
+   "tendencia": "★★★ BG Pathum United o empate · cuota ~1,31 · ✓ acertado",
    "cuotas": [
     3.1,
     3.55,
     2.08
    ],
    "tipo": "AWAY DC",
-   "inicio": "2026-12-23T11:30:00+00:00"
+   "inicio": "2026-12-23T11:30:00+00:00",
+   "resultado": "0 - 1"
   },
   {
    "liga": "Thailand: Thai League 1",
    "local": "Uthai Thani",
    "visitante": "Buriram United",
-   "tendencia": "★★★ Gana Buriram United · cuota 1,46",
+   "tendencia": "★★★ Gana Buriram United · cuota 1,46 · ✗ fallado",
    "cuotas": [
     6.0,
     4.3,
     1.46
    ],
    "tipo": "AWAY WIN",
-   "inicio": "2026-12-23T12:00:00+00:00"
+   "inicio": "2026-12-23T12:00:00+00:00",
+   "resultado": "1 - 1"
   },
   {
    "liga": "Albania: 1st Division",
@@ -1629,27 +1637,29 @@
    "liga": "Iran: Azadegan League",
    "local": "Mes Soongoun",
    "visitante": "Novin Ahvaz",
-   "tendencia": "★★★ Mes Soongoun o empate · cuota ~1,19",
+   "tendencia": "★★★ Mes Soongoun o empate · cuota ~1,19 · ✓ acertado",
    "cuotas": [
     2.16,
     2.64,
     3.73
    ],
    "tipo": "HOME DC",
-   "inicio": "2026-12-23T10:30:00+00:00"
+   "inicio": "2026-12-23T10:30:00+00:00",
+   "resultado": "1 - 0"
   },
   {
    "liga": "Iran: Azadegan League",
    "local": "Naft Masjed Soleyman",
    "visitante": "Havadar",
-   "tendencia": "★★★ Gana Naft Masjed Soleyman · cuota 1,59",
+   "tendencia": "★★★ Gana Naft Masjed Soleyman · cuota 1,59 · ✓ acertado",
    "cuotas": [
     1.59,
     3.2,
     5.93
    ],
    "tipo": "HOME WIN",
-   "inicio": "2026-12-23T11:30:00+00:00"
+   "inicio": "2026-12-23T11:30:00+00:00",
+   "resultado": "3 - 2"
   },
   {
    "liga": "Iran: Azadegan League",
@@ -1668,14 +1678,15 @@
    "liga": "Iran: Azadegan League",
    "local": "Shahin Bandar Ameri",
    "visitante": "Be'sat Kermanshah",
-   "tendencia": "★★★ Shahin Bandar Ameri o empate · cuota ~1,28",
+   "tendencia": "★★★ Shahin Bandar Ameri o empate · cuota ~1,28 · ✓ acertado",
    "cuotas": [
     2.32,
     2.88,
     3.02
    ],
    "tipo": "HOME DC",
-   "inicio": "2026-12-23T12:00:00+00:00"
+   "inicio": "2026-12-23T12:00:00+00:00",
+   "resultado": "1 - 0"
   },
   {
    "liga": "Jordan: League",
@@ -1733,14 +1744,15 @@
    "liga": "Saudi-Arabia: Division 1",
    "local": "Al Najma",
    "visitante": "Al Saqer",
-   "tendencia": "★★★ Gana Al Najma · cuota 1,56",
+   "tendencia": "★★★ Gana Al Najma · cuota 1,56 · ✗ fallado",
    "cuotas": [
     1.56,
     3.75,
     5.2
    ],
    "tipo": "HOME WIN",
-   "inicio": "2026-12-23T12:20:00+00:00"
+   "inicio": "2026-12-23T12:20:00+00:00",
+   "resultado": "0 - 4"
   },
   {
    "liga": "Saudi-Arabia: Division 1",
@@ -1941,66 +1953,71 @@
    "liga": "Japan: Emperor Cup",
    "local": "Machida Zelvia",
    "visitante": "Kashiwa Reysol",
-   "tendencia": "★★★ Machida Zelvia o empate · cuota ~1,42",
+   "tendencia": "★★★ Machida Zelvia o empate · cuota ~1,42 · ✗ fallado",
    "cuotas": [
     2.5,
     3.3,
     2.76
    ],
    "tipo": "HOME DC",
-   "inicio": "2026-12-23T09:30:00+00:00"
+   "inicio": "2026-12-23T09:30:00+00:00",
+   "resultado": "1 - 4"
   },
   {
    "liga": "Japan: Emperor Cup",
    "local": "Sanfrecce Hiroshima",
    "visitante": "Gamba Osaka",
-   "tendencia": "★★★ Gana Sanfrecce Hiroshima · cuota 1,67",
+   "tendencia": "★★★ Gana Sanfrecce Hiroshima · cuota 1,67 · ✗ fallado",
    "cuotas": [
     1.67,
     3.75,
     4.2
    ],
    "tipo": "HOME WIN",
-   "inicio": "2026-12-23T09:30:00+00:00"
+   "inicio": "2026-12-23T09:30:00+00:00",
+   "resultado": "0 - 1"
   },
   {
    "liga": "Japan: Emperor Cup",
    "local": "Shimizu S-pulse",
    "visitante": "Kashima",
-   "tendencia": "★★★ Gana Kashima · cuota 1,70",
+   "tendencia": "★★★ Gana Kashima · cuota 1,70 · ✓ acertado",
    "cuotas": [
     4.7,
     3.75,
     1.7
    ],
    "tipo": "AWAY WIN",
-   "inicio": "2026-12-23T10:00:00+00:00"
+   "inicio": "2026-12-23T10:00:00+00:00",
+   "resultado": "0 - 2"
   },
   {
    "liga": "Japan: Emperor Cup",
    "local": "Yokohama FC",
    "visitante": "Yokohama F. Marinos",
-   "tendencia": "★★★ Yokohama F. Marinos o empate · cuota ~1,35",
+   "tendencia": "★★★ Yokohama F. Marinos o empate · cuota ~1,35 · ✗ fallado",
    "cuotas": [
     3.05,
     3.45,
     2.22
    ],
    "tipo": "AWAY DC",
-   "inicio": "2026-12-23T10:00:00+00:00"
+   "inicio": "2026-12-23T10:00:00+00:00",
+   "resultado": "2 - 1"
   },
   {
    "liga": "Lebanon: Premier League",
    "local": "Reyady Abaseya",
    "visitante": "Al Ansar",
-   "tendencia": "★★★ Gana Al Ansar · cuota 1,28",
+   "tendencia": "★★★ Gana Al Ansar · cuota 1,28 · ✓ acertado",
    "cuotas": [
     8.75,
     4.65,
     1.28
    ],
    "tipo": "AWAY WIN",
-   "inicio": "2026-12-23T12:15:00+00:00"
+   "inicio": "2026-12-23T12:15:00+00:00",
+   "resultado": "1 - 2"
   },
   {
    "liga": "Mali: Première Division",
@@ -2071,27 +2088,29 @@
    "liga": "Turkey: Türkiye Kupası",
    "local": "Bandırmaspor",
    "visitante": "Gençlerbirliği S.K.",
-   "tendencia": "★★★ Gana Gençlerbirliği S.K. · cuota 1,25",
+   "tendencia": "★★★ Gana Gençlerbirliği S.K. · cuota 1,25 · ✓ acertado",
    "cuotas": [
     9.4,
     5.6,
     1.25
    ],
    "tipo": "AWAY WIN",
-   "inicio": "2026-12-23T10:00:00+00:00"
+   "inicio": "2026-12-23T10:00:00+00:00",
+   "resultado": "0 - 2"
   },
   {
    "liga": "Turkey: Türkiye Kupası",
    "local": "Sivasspor",
    "visitante": "Samsunspor",
-   "tendencia": "★★★ Gana Samsunspor · cuota 1,07",
+   "tendencia": "★★★ Gana Samsunspor · cuota 1,07 · ✓ acertado",
    "cuotas": [
     24.0,
     8.9,
     1.07
    ],
    "tipo": "AWAY WIN",
-   "inicio": "2026-12-23T12:00:00+00:00"
+   "inicio": "2026-12-23T12:00:00+00:00",
+   "resultado": "0 - 2"
   },
   {
    "liga": "Turkey: Türkiye Kupası",
