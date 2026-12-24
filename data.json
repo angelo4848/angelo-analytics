@@ -1265,53 +1265,57 @@
    "liga": "Indonesia: Liga 1",
    "local": "Pusamania Borneo",
    "visitante": "Arema FC",
-   "tendencia": "★★★ Gana Pusamania Borneo · cuota 1,48",
+   "tendencia": "★★★ Gana Pusamania Borneo · cuota 1,48 · ✓ acertado",
    "cuotas": [
     1.48,
     4.2,
     5.6
    ],
    "tipo": "HOME WIN",
-   "inicio": "2026-12-24T08:30:00+00:00"
+   "inicio": "2026-12-24T08:30:00+00:00",
+   "resultado": "4 - 0"
   },
   {
    "liga": "Iran: Persian Gulf Pro League",
    "local": "Fajr Sepasi",
    "visitante": "Shams Azar Qazvin",
-   "tendencia": "★★★ Gana Fajr Sepasi · cuota 1,39",
+   "tendencia": "★★★ Gana Fajr Sepasi · cuota 1,39 · ✗ fallado",
    "cuotas": [
     1.39,
     3.74,
     8.15
    ],
    "tipo": "HOME WIN",
-   "inicio": "2026-12-24T11:30:00+00:00"
+   "inicio": "2026-12-24T11:30:00+00:00",
+   "resultado": "1 - 1"
   },
   {
    "liga": "Iran: Persian Gulf Pro League",
    "local": "ZOB Ahan",
    "visitante": "Kheybar Khorramabad",
-   "tendencia": "★★★ ZOB Ahan o empate · cuota ~1,25",
+   "tendencia": "★★★ ZOB Ahan o empate · cuota ~1,25 · ✗ fallado",
    "cuotas": [
     2.1,
     3.07,
     3.25
    ],
    "tipo": "HOME DC",
-   "inicio": "2026-12-24T11:30:00+00:00"
+   "inicio": "2026-12-24T11:30:00+00:00",
+   "resultado": "1 - 2"
   },
   {
    "liga": "Iran: Persian Gulf Pro League",
    "local": "Paykan",
    "visitante": "Sepahan FC",
-   "tendencia": "★★★ Gana Sepahan FC · cuota 1,53",
+   "tendencia": "★★★ Gana Sepahan FC · cuota 1,53 · ✗ fallado",
    "cuotas": [
     5.27,
     3.72,
     1.53
    ],
    "tipo": "AWAY WIN",
-   "inicio": "2026-12-24T13:00:00+00:00"
+   "inicio": "2026-12-24T13:00:00+00:00",
+   "resultado": "0 - 0"
   },
   {
    "liga": "Morocco: Botola Pro",
@@ -1330,79 +1334,85 @@
    "liga": "Thailand: Thai League 1",
    "local": "Pattani",
    "visitante": "Chonburi FC",
-   "tendencia": "★★★ Chonburi FC o empate · cuota ~1,28",
+   "tendencia": "★★★ Chonburi FC o empate · cuota ~1,28 · ✓ acertado",
    "cuotas": [
     3.3,
     3.6,
     1.98
    ],
    "tipo": "AWAY DC",
-   "inicio": "2026-12-24T11:00:00+00:00"
+   "inicio": "2026-12-24T11:00:00+00:00",
+   "resultado": "1 - 1"
   },
   {
    "liga": "Thailand: Thai League 1",
    "local": "Lamphun Warrior",
    "visitante": "Ratchaburi",
-   "tendencia": "★★★ Ratchaburi o empate · cuota ~1,23",
+   "tendencia": "★★★ Ratchaburi o empate · cuota ~1,23 · ✓ acertado",
    "cuotas": [
     3.7,
     3.65,
     1.85
    ],
    "tipo": "AWAY DC",
-   "inicio": "2026-12-24T12:00:00+00:00"
+   "inicio": "2026-12-24T12:00:00+00:00",
+   "resultado": "2 - 3"
   },
   {
    "liga": "Tunisia: Ligue 1",
    "local": "Olympique Béja",
    "visitante": "CS Sfaxien",
-   "tendencia": "★★★ CS Sfaxien o empate · cuota ~1,13",
+   "tendencia": "★★★ CS Sfaxien o empate · cuota ~1,13 · ✓ acertado",
    "cuotas": [
     4.6,
     3.1,
     1.78
    ],
    "tipo": "AWAY DC",
-   "inicio": "2026-12-24T13:00:00+00:00"
+   "inicio": "2026-12-24T13:00:00+00:00",
+   "resultado": "2 - 3"
   },
   {
    "liga": "Azerbaijan: Birinci Dasta",
    "local": "Baku Sportinq",
    "visitante": "Cəbrayıl",
-   "tendencia": "★★★ Gana Cəbrayıl · cuota 1,36",
+   "tendencia": "★★★ Gana Cəbrayıl · cuota 1,36 · ✓ acertado",
    "cuotas": [
     7.1,
     4.3,
     1.36
    ],
    "tipo": "AWAY WIN",
-   "inicio": "2026-12-24T10:00:00+00:00"
+   "inicio": "2026-12-24T10:00:00+00:00",
+   "resultado": "1 - 2"
   },
   {
    "liga": "Azerbaijan: Birinci Dasta",
    "local": "Karvan",
    "visitante": "Səbail",
-   "tendencia": "★★★ Karvan o empate · cuota ~1,35",
+   "tendencia": "★★★ Karvan o empate · cuota ~1,35 · ✓ acertado",
    "cuotas": [
     2.3,
     3.25,
     2.7
    ],
    "tipo": "HOME DC",
-   "inicio": "2026-12-24T10:00:00+00:00"
+   "inicio": "2026-12-24T10:00:00+00:00",
+   "resultado": "4 - 0"
   },
   {
    "liga": "Jordan: League",
    "local": "Al Jazeera",
    "visitante": "Al Arabi",
-   "tendencia": "★★★ Al Jazeera o empate · cuota ~1,21",
+   "tendencia": "★★★ Al Jazeera o empate · cuota ~1,21 · ✗ fallado",
    "cuotas": [
     1.93,
     3.26,
     3.53
    ],
    "tipo": "HOME DC",
-   "inicio": "2026-12-24T12:00:00+00:00"
+   "inicio": "2026-12-24T12:00:00+00:00",
+   "resultado": "0 - 1"
   },
   {
    "liga": "Saudi-Arabia: Division 2",
@@ -1421,14 +1431,15 @@
    "liga": "United-Arab-Emirates: Pro League",
    "local": "Al Nasr",
    "visitante": "Khorfakkan",
-   "tendencia": "★★★ Gana Al Nasr · cuota 1,52",
+   "tendencia": "★★★ Gana Al Nasr · cuota 1,52 · ✓ acertado",
    "cuotas": [
     1.52,
     4.4,
     5.0
    ],
    "tipo": "HOME WIN",
-   "inicio": "2026-12-24T12:50:00+00:00"
+   "inicio": "2026-12-24T12:50:00+00:00",
+   "resultado": "3 - 1"
   },
   {
    "liga": "United-Arab-Emirates: Pro League",
@@ -1512,79 +1523,85 @@
    "liga": "Egypt: Second League",
    "local": "Haras El Hodood",
    "visitante": "Maleyet Kafr El Zayiat",
-   "tendencia": "★★★ Haras El Hodood o empate · cuota ~1,15",
+   "tendencia": "★★★ Haras El Hodood o empate · cuota ~1,15 · ✗ fallado",
    "cuotas": [
     2.05,
     2.6,
     3.9
    ],
    "tipo": "HOME DC",
-   "inicio": "2026-12-24T12:30:00+00:00"
+   "inicio": "2026-12-24T12:30:00+00:00",
+   "resultado": "0 - 1"
   },
   {
    "liga": "Egypt: Second League",
    "local": "El Entag EL Harby",
    "visitante": "Masar",
-   "tendencia": "★★★ Masar o empate · cuota ~1,17",
+   "tendencia": "★★★ Masar o empate · cuota ~1,17 · ✗ fallado",
    "cuotas": [
     3.94,
     2.88,
     1.97
    ],
    "tipo": "AWAY DC",
-   "inicio": "2026-12-24T12:30:00+00:00"
+   "inicio": "2026-12-24T12:30:00+00:00",
+   "resultado": "1 - 0"
   },
   {
    "liga": "Egypt: Second League",
    "local": "Ismaily SC",
    "visitante": "Team",
-   "tendencia": "★★★ Ismaily SC o empate · cuota ~1,26",
+   "tendencia": "★★★ Ismaily SC o empate · cuota ~1,26 · ✓ acertado",
    "cuotas": [
     2.3,
     2.77,
     3.15
    ],
    "tipo": "HOME DC",
-   "inicio": "2026-12-24T12:30:00+00:00"
+   "inicio": "2026-12-24T12:30:00+00:00",
+   "resultado": "1 - 1"
   },
   {
    "liga": "Egypt: Second League",
    "local": "Tanta SC",
    "visitante": "Kahraba Ismailia",
-   "tendencia": "★★★ Kahraba Ismailia o empate · cuota ~1,16",
+   "tendencia": "★★★ Kahraba Ismailia o empate · cuota ~1,16 · ✓ acertado",
    "cuotas": [
     4.0,
     2.75,
     2.02
    ],
    "tipo": "AWAY DC",
-   "inicio": "2026-12-24T12:30:00+00:00"
+   "inicio": "2026-12-24T12:30:00+00:00",
+   "resultado": "1 - 2"
   },
   {
    "liga": "Iran: Azadegan League",
    "local": "Shenavarsazi Qeshm",
    "visitante": "Ario Eslamshahr",
-   "tendencia": "★★★ Shenavarsazi Qeshm o empate · cuota ~1,14",
+   "tendencia": "★★★ Shenavarsazi Qeshm o empate · cuota ~1,14 · ✓ acertado",
    "cuotas": [
     2.01,
     2.66,
     4.22
    ],
    "tipo": "HOME DC",
-   "inicio": "2026-12-24T12:45:00+00:00"
+   "inicio": "2026-12-24T12:45:00+00:00",
+   "resultado": "1 - 0"
   },
   {
    "liga": "Iraq: Iraqi League",
    "local": "Al Kahrabaa",
    "visitante": "Mosul",
-   "tendencia": "★★★ Al Kahrabaa o empate · cuota ~1,21",
+   "tendencia": "★★★ Al Kahrabaa o empate · cuota ~1,21 · ✓ acertado",
    "cuotas": [
     1.98,
     3.1,
     3.55
    ],
    "tipo": "HOME DC",
-   "inicio": "2026-12-24T13:00:00+00:00"
+   "inicio": "2026-12-24T13:00:00+00:00",
+   "resultado": "1 - 0"
   },
   {
    "liga": "Iraq: Iraqi League",
@@ -1863,27 +1880,29 @@
    "liga": "Turkey: Türkiye Kupası",
    "local": "Gaziantep FK",
    "visitante": "Balıkesirspor",
-   "tendencia": "★★★ Gana Gaziantep FK · cuota 1,12",
+   "tendencia": "★★★ Gana Gaziantep FK · cuota 1,12 · ✓ acertado",
    "cuotas": [
     1.12,
     7.5,
     15.5
    ],
    "tipo": "HOME WIN",
-   "inicio": "2026-12-24T10:00:00+00:00"
+   "inicio": "2026-12-24T10:00:00+00:00",
+   "resultado": "5 - 0"
   },
   {
    "liga": "Turkey: Türkiye Kupası",
    "local": "Keçiörengücü",
    "visitante": "Kocaelispor",
-   "tendencia": "★★★ Kocaelispor o empate · cuota ~1,17",
+   "tendencia": "★★★ Kocaelispor o empate · cuota ~1,17 · ✓ acertado",
    "cuotas": [
     4.3,
     3.95,
     1.67
    ],
    "tipo": "AWAY DC",
-   "inicio": "2026-12-24T12:00:00+00:00"
+   "inicio": "2026-12-24T12:00:00+00:00",
+   "resultado": "2 - 4"
   },
   {
    "liga": "Turkey: Türkiye Kupası",
