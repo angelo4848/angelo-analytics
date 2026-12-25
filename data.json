@@ -1489,27 +1489,29 @@
    "liga": "Bahrain: Premier League",
    "local": "Al Ittifaq Maqaba",
    "visitante": "A'Ali",
-   "tendencia": "★★★ Al Ittifaq Maqaba o empate · cuota ~1,15",
+   "tendencia": "★★★ Al Ittifaq Maqaba o empate · cuota ~1,15 · ✗ fallado",
    "cuotas": [
     1.73,
     3.4,
     4.1
    ],
    "tipo": "HOME DC",
-   "inicio": "2026-12-25T15:00:00+00:00"
+   "inicio": "2026-12-25T15:00:00+00:00",
+   "resultado": "0 - 1"
   },
   {
    "liga": "Bahrain: Premier League",
    "local": "Manama",
    "visitante": "Al Najma",
-   "tendencia": "★★★ Al Najma o empate · cuota ~1,33",
+   "tendencia": "★★★ Al Najma o empate · cuota ~1,33 · ✓ acertado",
    "cuotas": [
     2.79,
     3.45,
     2.17
    ],
    "tipo": "AWAY DC",
-   "inicio": "2026-12-25T15:00:00+00:00"
+   "inicio": "2026-12-25T15:00:00+00:00",
+   "resultado": "6 - 2"
   },
   {
    "liga": "Egypt: Second League",
@@ -1683,7 +1685,7 @@
    "liga": "Israel: Liga Alef",
    "local": "Hapoel Bnei Musmus",
    "visitante": "Tzeirey Tamra",
-   "tendencia": "★★★ Hapoel Bnei Musmus o empate · cuota ~1,24 · ✓ acertado",
+   "tendencia": "★★★ Hapoel Bnei Musmus o empate · cuota ~1,24 · ✗ fallado",
    "cuotas": [
     1.95,
     3.4,
@@ -1691,13 +1693,13 @@
    ],
    "tipo": "HOME DC",
    "inicio": "2026-12-25T12:00:00+00:00",
-   "resultado": "0 - 0"
+   "resultado": "0 - 1"
   },
   {
    "liga": "Israel: State Cup",
    "local": "Hapoel Katamon",
    "visitante": "Hapoel Haifa",
-   "tendencia": "★★★ Hapoel Haifa o empate · cuota ~1,30 · ✓ acertado",
+   "tendencia": "★★★ Hapoel Haifa o empate · cuota ~1,30 · ✗ fallado",
    "cuotas": [
     2.94,
     3.2,
@@ -1705,7 +1707,7 @@
    ],
    "tipo": "AWAY DC",
    "inicio": "2026-12-25T12:00:00+00:00",
-   "resultado": "1 - 1"
+   "resultado": "2 - 1"
   },
   {
    "liga": "Israel: State Cup",
@@ -1809,66 +1811,71 @@
    "liga": "Saudi-Arabia: Division 2",
    "local": "Al Sahel",
    "visitante": "Al Qalah",
-   "tendencia": "★★★ Al Sahel o empate · cuota ~1,22",
+   "tendencia": "★★★ Al Sahel o empate · cuota ~1,22 · ✓ acertado",
    "cuotas": [
     1.95,
     3.25,
     3.4
    ],
    "tipo": "HOME DC",
-   "inicio": "2026-12-25T11:55:00+00:00"
+   "inicio": "2026-12-25T11:55:00+00:00",
+   "resultado": "1 - 0"
   },
   {
    "liga": "Saudi-Arabia: Division 2",
    "local": "Mudhar Club",
    "visitante": "Afif",
-   "tendencia": "★★★ Mudhar Club o empate · cuota ~1,19",
+   "tendencia": "★★★ Mudhar Club o empate · cuota ~1,19 · ✓ acertado",
    "cuotas": [
     1.87,
     3.25,
     3.9
    ],
    "tipo": "HOME DC",
-   "inicio": "2026-12-25T11:55:00+00:00"
+   "inicio": "2026-12-25T11:55:00+00:00",
+   "resultado": "1 - 1"
   },
   {
    "liga": "Saudi-Arabia: Division 2",
    "local": "Al Nairyah",
    "visitante": "Arar",
-   "tendencia": "★★★ Al Nairyah o empate · cuota ~1,22",
+   "tendencia": "★★★ Al Nairyah o empate · cuota ~1,22 · ✓ acertado",
    "cuotas": [
     1.87,
     3.5,
     3.45
    ],
    "tipo": "HOME DC",
-   "inicio": "2026-12-25T12:00:00+00:00"
+   "inicio": "2026-12-25T12:00:00+00:00",
+   "resultado": "1 - 1"
   },
   {
    "liga": "Saudi-Arabia: Division 2",
    "local": "Hetten FC",
    "visitante": "Al Qwarah",
-   "tendencia": "★★★ Al Qwarah o empate · cuota ~1,19",
+   "tendencia": "★★★ Al Qwarah o empate · cuota ~1,19 · ✗ fallado",
    "cuotas": [
     3.6,
     3.5,
     1.8
    ],
    "tipo": "AWAY DC",
-   "inicio": "2026-12-25T12:35:00+00:00"
+   "inicio": "2026-12-25T12:35:00+00:00",
+   "resultado": "2 - 1"
   },
   {
    "liga": "Saudi-Arabia: Division 2",
    "local": "Baish",
    "visitante": "Al Safa",
-   "tendencia": "★★★ Baish o empate · cuota ~1,23",
+   "tendencia": "★★★ Baish o empate · cuota ~1,23 · ✓ acertado",
    "cuotas": [
     1.95,
     3.3,
     3.45
    ],
    "tipo": "HOME DC",
-   "inicio": "2026-12-25T16:20:00+00:00"
+   "inicio": "2026-12-25T16:20:00+00:00",
+   "resultado": "3 - 3"
   },
   {
    "liga": "Thailand: Thai League 2",
@@ -1930,14 +1937,15 @@
    "liga": "United-Arab-Emirates: Pro League",
    "local": "Shabab Al Ahli Dubai",
    "visitante": "Al Wahda FC",
-   "tendencia": "★★★ Shabab Al Ahli Dubai o empate · cuota ~1,31",
+   "tendencia": "★★★ Shabab Al Ahli Dubai o empate · cuota ~1,31 · ✗ fallado",
    "cuotas": [
     2.02,
     3.75,
     3.1
    ],
    "tipo": "HOME DC",
-   "inicio": "2026-12-25T15:35:00+00:00"
+   "inicio": "2026-12-25T15:35:00+00:00",
+   "resultado": "1 - 2"
   },
   {
    "liga": "Vietnam: V.League 1",
@@ -1957,14 +1965,15 @@
    "liga": "Ghana: Premier League",
    "local": "Port City",
    "visitante": "Swedru All Blacks",
-   "tendencia": "★★★ Gana Port City · cuota 1,62",
+   "tendencia": "★★★ Gana Port City · cuota 1,62 · ✓ acertado",
    "cuotas": [
     1.62,
     3.1,
     5.5
    ],
    "tipo": "HOME WIN",
-   "inicio": "2026-12-25T15:00:00+00:00"
+   "inicio": "2026-12-25T15:00:00+00:00",
+   "resultado": "1 - 0"
   },
   {
    "liga": "Algeria: Ligue 2",
@@ -2039,53 +2048,57 @@
    "liga": "Iraq: Iraqi League",
    "local": "Al Minaa Basra",
    "visitante": "Al-Jolan SC",
-   "tendencia": "★★★ Al Minaa Basra o empate · cuota ~1,23",
+   "tendencia": "★★★ Al Minaa Basra o empate · cuota ~1,23 · ✓ acertado",
    "cuotas": [
     2.04,
     3.1,
     3.45
    ],
    "tipo": "HOME DC",
-   "inicio": "2026-12-25T15:00:00+00:00"
+   "inicio": "2026-12-25T15:00:00+00:00",
+   "resultado": "1 - 0"
   },
   {
    "liga": "Libya: Premier League",
    "local": "Al Watan",
    "visitante": "Al-Magd",
-   "tendencia": "★★★ Al Watan o empate · cuota ~1,24",
+   "tendencia": "★★★ Al Watan o empate · cuota ~1,24 · ✓ acertado",
    "cuotas": [
     2.01,
     3.21,
     3.31
    ],
    "tipo": "HOME DC",
-   "inicio": "2026-12-25T13:30:00+00:00"
+   "inicio": "2026-12-25T13:30:00+00:00",
+   "resultado": "1 - 0"
   },
   {
    "liga": "Libya: Premier League",
    "local": "Al-Sharara",
    "visitante": "Al-Nasr",
-   "tendencia": "★★★ Gana Al-Nasr · cuota 1,25",
+   "tendencia": "★★★ Gana Al-Nasr · cuota 1,25 · ✗ fallado",
    "cuotas": [
     13.1,
     4.29,
     1.25
    ],
    "tipo": "AWAY WIN",
-   "inicio": "2026-12-25T13:30:00+00:00"
+   "inicio": "2026-12-25T13:30:00+00:00",
+   "resultado": "2 - 2"
   },
   {
    "liga": "Libya: Premier League",
    "local": "Assabah SC",
    "visitante": "Al-Ittihad",
-   "tendencia": "★★★ Gana Al-Ittihad · cuota 1,37",
+   "tendencia": "★★★ Gana Al-Ittihad · cuota 1,37 · ✓ acertado",
    "cuotas": [
     6.93,
     4.25,
     1.37
    ],
    "tipo": "AWAY WIN",
-   "inicio": "2026-12-25T15:00:00+00:00"
+   "inicio": "2026-12-25T15:00:00+00:00",
+   "resultado": "0 - 2"
   },
   {
    "liga": "Libya: Premier League",
@@ -2104,14 +2117,15 @@
    "liga": "Mauritania: Premier League",
    "local": "Gendrim",
    "visitante": "Nouakchott King's",
-   "tendencia": "★★★ Gendrim o empate · cuota ~1,27",
+   "tendencia": "★★★ Gendrim o empate · cuota ~1,27 · ✓ acertado",
    "cuotas": [
     2.2,
     3.0,
     3.1
    ],
    "tipo": "HOME DC",
-   "inicio": "2026-12-25T19:50:00+00:00"
+   "inicio": "2026-12-25T19:50:00+00:00",
+   "resultado": "2 - 1"
   },
   {
    "liga": "Oman: Sultan Cup",
@@ -2131,14 +2145,15 @@
    "liga": "Oman: Sultan Cup",
    "local": "Al Nasr",
    "visitante": "Fanja",
-   "tendencia": "★★★ Al Nasr o empate · cuota ~1,31",
+   "tendencia": "★★★ Al Nasr o empate · cuota ~1,31 · ✓ acertado",
    "cuotas": [
     2.32,
     3.0,
     2.98
    ],
    "tipo": "HOME DC",
-   "inicio": "2026-12-25T15:45:00+00:00"
+   "inicio": "2026-12-25T15:45:00+00:00",
+   "resultado": "0 - 0"
   },
   {
    "liga": "England: Premier League",
@@ -4419,27 +4434,29 @@
    "liga": "Algeria: Ligue 2",
    "local": "Khroub",
    "visitante": "Nrb Beni Oulbene",
-   "tendencia": "★★★ Gana Khroub · cuota 1,57",
+   "tendencia": "★★★ Gana Khroub · cuota 1,57 · ✓ acertado",
    "cuotas": [
     1.57,
     3.15,
     6.4
    ],
    "tipo": "HOME WIN",
-   "inicio": "2026-12-25T14:00:00+00:00"
+   "inicio": "2026-12-25T14:00:00+00:00",
+   "resultado": "3 - 1"
   },
   {
    "liga": "Saudi-Arabia: Division 2",
    "local": "Al-Ain",
    "visitante": "Al-Wajj",
-   "tendencia": "★★★ Gana Al-Ain · cuota 1,61",
+   "tendencia": "★★★ Gana Al-Ain · cuota 1,61 · ✓ acertado",
    "cuotas": [
     1.61,
     3.83,
     4.41
    ],
    "tipo": "HOME WIN",
-   "inicio": "2026-12-25T12:40:00+00:00"
+   "inicio": "2026-12-25T12:40:00+00:00",
+   "resultado": "4 - 0"
   }
  ],
  "historial_pronosticos": [
