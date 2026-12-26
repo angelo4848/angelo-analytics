@@ -5,6 +5,8 @@ Hora,Liga,Local,Visitante,"Prob −3,5 goles","Cuota justa −3,5","Prob −2,5 
 14:30,Morocco: Botola 2,KAC Kenitra,Riadi Salmi,80%,1.25,53%,1.88,89%,1.12,1.91,34,No,Registro ESPN/SofaScore,,
 17:00,Morocco: Botola 2,Yacoub El Mansour,Olympique Safi,80%,1.25,53%,1.88,89%,1.12,1.91,34,No,Registro ESPN/SofaScore,,
 15:00,Ghana: Premier League,Vision,Asante Kotoko,80%,1.25,60%,1.67,90%,1.11,1.57,28,No,Registro ESPN/SofaScore,,
+16:30,Senegal: Ligue 1,Wally Daan,Teungueth,80%,1.25,59%,1.68,90%,1.12,1.43,23,No,Registro ESPN/SofaScore,,
+17:00,Senegal: Ligue 1,Gorée,Guédiawaye,80%,1.25,59%,1.68,90%,1.12,1.43,23,No,Registro ESPN/SofaScore,,
 12:00,Ethiopia: Premier League,Sheger Ketema,Welwalo Adigrat Uni,80%,1.26,59%,1.70,90%,1.11,1.81,21,No,Registro ESPN/SofaScore,,
 12:30,Ethiopia: Premier League,Mekelakeya,Hadiya Hosaena,80%,1.26,59%,1.70,90%,1.11,1.81,21,No,Registro ESPN/SofaScore,,
 13:00,Ethiopia: Premier League,Awassa Kenema,Ethiopia Bunna,80%,1.26,59%,1.70,90%,1.11,1.81,21,No,Registro ESPN/SofaScore,,
@@ -38,6 +40,7 @@ Hora,Liga,Local,Visitante,"Prob −3,5 goles","Cuota justa −3,5","Prob −2,5 
 13:30,Libya: Premier League,Al Bashaer Club,Al Shomooa SC,74%,1.35,51%,1.96,89%,1.13,2.35,23,No,Registro ESPN/SofaScore,,
 13:30,Libya: Premier League,Al Afriqi Derna SC,Al Hilal,74%,1.35,51%,1.96,89%,1.13,2.35,23,No,Registro ESPN/SofaScore,,
 16:00,Libya: Premier League,Al Jadida,Khaleej Sart,74%,1.35,51%,1.96,89%,1.13,2.35,23,No,Registro ESPN/SofaScore,,
+15:30,Ivory-Coast: Ligue 1,SOL,Stella,74%,1.35,49%,2.06,88%,1.14,2.62,8,No,Registro ESPN/SofaScore (muestra baja),,
 15:00,England: League Two,Exeter City,Newport County,74%,1.35,51%,1.96,88%,1.13,2.29,2998,Sí,Histórico 5 años,,
 15:00,England: Championship,Stoke City,Wrexham,74%,1.36,50%,1.98,88%,1.13,2.33,3024,Sí,Histórico 5 años,,
 15:00,England: League Two,Shrewsbury,Swindon Town,74%,1.36,51%,1.97,88%,1.13,2.31,2998,Sí,Histórico 5 años,,
@@ -69,10 +72,11 @@ Hora,Liga,Local,Visitante,"Prob −3,5 goles","Cuota justa −3,5","Prob −2,5 
 15:00,England: League Two,Crawley Town,Gillingham,72%,1.39,48%,2.07,88%,1.14,2.62,2998,Sí,Histórico 5 años,,
 15:00,England: League One,Huddersfield,Blackpool,72%,1.40,48%,2.09,87%,1.15,2.65,2992,Sí,Histórico 5 años,,
 15:00,Scotland: Championship,Livingston,Stenhousemuir,71%,1.40,48%,2.09,87%,1.16,2.70,996,Sí,Histórico 5 años,,
-08:40,Australia: A-League,Western Sydney Wanderers,Newcastle Jets,71%,1.40,47%,2.14,84%,1.19,2.73,26,No,Registro ESPN/SofaScore,,
 15:00,England: Championship,Charlton,Southampton,71%,1.40,47%,2.11,87%,1.15,2.72,3024,Sí,Histórico 5 años,,
 15:00,England: Premier League,Fulham,Brighton,71%,1.40,48%,2.09,87%,1.15,2.45,2060,Sí,Histórico 5 años,,
 12:00,Saudi-Arabia: Division 2,Al Jubail,Al Shoalah,71%,1.41,46%,2.16,88%,1.13,2.70,47,No,Registro ESPN/SofaScore,,
+12:25,Saudi-Arabia: Division 2,Al Arabi SC,Al Rawdhah,71%,1.41,46%,2.16,88%,1.13,2.70,47,No,Registro ESPN/SofaScore,,
+12:40,Saudi-Arabia: Division 2,Jerash,Al Sharq,71%,1.41,46%,2.16,88%,1.13,2.70,47,No,Registro ESPN/SofaScore,,
 15:00,England: League Two,Fleetwood Town,Crewe,71%,1.41,48%,2.10,87%,1.15,2.71,2998,Sí,Histórico 5 años,,
 15:00,England: National League,Kidderminster Harriers,Forest Green,71%,1.41,48%,2.10,86%,1.16,2.57,2981,Sí,Histórico 5 años,,
 15:00,England: League Two,Barnet,Colchester,71%,1.41,48%,2.11,87%,1.16,2.74,2998,Sí,Histórico 5 años,,
@@ -82,7 +86,8 @@ Hora,Liga,Local,Visitante,"Prob −3,5 goles","Cuota justa −3,5","Prob −2,5 
 15:00,England: League One,Mansfield Town,Barnsley,71%,1.41,47%,2.13,86%,1.16,2.77,2992,Sí,Histórico 5 años,,
 19:45,Belgium: Jupiler Pro League,RAAL La Louvière,SK Beveren,71%,1.42,47%,2.12,86%,1.16,2.60,1682,Sí,Histórico 5 años,,
 13:00,Azerbaijan: Birinci Dasta,Xankəndi FK,Şimal,70%,1.42,47%,2.14,83%,1.20,2.85,13,No,Registro ESPN/SofaScore,,
-12:30,England: Premier League,Aston Villa,Leeds,70%,1.43,47%,2.14,86%,1.17,2.62,2060,Sí,Histórico 5 años,,
+08:40,Australia: A-League,Western Sydney Wanderers,Newcastle Jets,70%,1.43,46%,2.18,82%,1.22,2.85,27,No,Registro ESPN/SofaScore,4 - 2,Fallado
+12:30,England: Premier League,Aston Villa,Leeds,70%,1.43,47%,2.14,86%,1.17,2.62,2060,Sí,Histórico 5 años,2 - 0,Acertado
 16:15,Italy: Serie B,Avellino,Juve Stabia,70%,1.43,47%,2.14,86%,1.17,2.92,2080,Sí,Histórico 5 años,,
 15:00,England: Championship,Wolves,Swansea,70%,1.43,46%,2.17,85%,1.17,2.92,3024,Sí,Histórico 5 años,,
 15:00,England: League Two,Cheltenham,Port Vale,70%,1.43,46%,2.15,85%,1.17,2.90,2998,Sí,Histórico 5 años,,
@@ -128,8 +133,8 @@ Hora,Liga,Local,Visitante,"Prob −3,5 goles","Cuota justa −3,5","Prob −2,5 
 12:30,Thailand: Thai League 1,Chiangrai United,Rayong FC,66%,1.52,44%,2.27,82%,1.22,3.00,51,No,Registro ESPN/SofaScore,,
 15:00,England: League One,Luton,Bromley,66%,1.52,43%,2.32,82%,1.22,3.19,2992,Sí,Histórico 5 años,,
 15:00,Scotland: Premiership,Celtic,Motherwell,66%,1.52,43%,2.32,83%,1.21,3.04,1251,Sí,Histórico 5 años,,
-12:30,Belgium: Jupiler Pro League,Club Brugge KV,Charleroi,65%,1.53,43%,2.31,82%,1.22,3.02,1682,Sí,Histórico 5 años,,
-12:30,England: National League,Aldershot Town,Woking,65%,1.54,43%,2.34,81%,1.23,3.09,2981,Sí,Histórico 5 años,,
+12:30,Belgium: Jupiler Pro League,Club Brugge KV,Charleroi,65%,1.53,43%,2.31,82%,1.22,3.02,1682,Sí,Histórico 5 años,2 - 2,Fallado
+12:30,England: National League,Aldershot Town,Woking,65%,1.54,43%,2.34,81%,1.23,3.09,2981,Sí,Histórico 5 años,1 - 2,Acertado
 15:00,England: League One,Milton Keynes Dons,Leyton Orient,64%,1.55,42%,2.40,81%,1.24,3.30,2992,Sí,Histórico 5 años,,
 15:00,England: Championship,West Ham,Norwich,64%,1.56,42%,2.40,81%,1.24,3.35,3024,Sí,Histórico 5 años,,
 15:00,Bahrain: Premier League,Malkiya,East Riffa,64%,1.56,47%,2.13,83%,1.20,3.09,11,No,Registro ESPN/SofaScore (muestra baja),,
@@ -149,7 +154,7 @@ Hora,Liga,Local,Visitante,"Prob −3,5 goles","Cuota justa −3,5","Prob −2,5 
 14:30,Wales: Premier League,Cambrian & Clydach,Cardiff MET,63%,1.59,40%,2.51,77%,1.29,3.18,33,No,Registro ESPN/SofaScore,,
 14:30,Wales: Premier League,Caernarfon Town,Airbus UK,63%,1.59,40%,2.51,77%,1.29,3.18,33,No,Registro ESPN/SofaScore,,
 15:00,England: National League,Barrow,AFC Fylde,62%,1.61,40%,2.49,79%,1.26,3.30,2981,Sí,Histórico 5 años,,
-12:30,England: Championship,Bolton,Burnley,62%,1.62,39%,2.53,79%,1.27,3.54,3024,Sí,Histórico 5 años,,
+12:30,England: Championship,Bolton,Burnley,62%,1.62,39%,2.53,79%,1.27,3.54,3024,Sí,Histórico 5 años,2 - 1,Acertado
 15:00,England: National League,Southend,AFC Hornchurch,62%,1.62,40%,2.53,79%,1.27,3.35,2981,Sí,Histórico 5 años,,
 15:00,Scotland: League One,East Kilbride,Queen of the South,61%,1.63,39%,2.56,79%,1.27,3.34,997,Sí,Histórico 5 años,,
 15:00,England: Championship,Cardiff,Millwall,61%,1.63,39%,2.54,79%,1.27,3.56,3024,Sí,Histórico 5 años,,
@@ -195,7 +200,7 @@ Hora,Liga,Local,Visitante,"Prob −3,5 goles","Cuota justa −3,5","Prob −2,5 
 14:00,Wales: FAW Championship,Afan Lido,Baglan Dragons,57%,1.76,35%,2.82,76%,1.32,3.39,71,No,Registro ESPN/SofaScore,,
 14:30,Wales: FAW Championship,Porthmadog,Holyhead Hotspur,57%,1.76,35%,2.82,76%,1.32,3.39,71,No,Registro ESPN/SofaScore,,
 14:30,Wales: FAW Championship,Newtown AFC,Caersws,57%,1.76,35%,2.82,76%,1.32,3.39,71,No,Registro ESPN/SofaScore,,
-12:30,England: National League,Eastleigh,Worthing,55%,1.82,34%,2.94,73%,1.38,3.87,2981,Sí,Histórico 5 años,,
+12:30,England: National League,Eastleigh,Worthing,55%,1.82,34%,2.94,73%,1.38,3.87,2981,Sí,Histórico 5 años,1 - 0,Acertado
 15:00,England: National League,Solihull Moors,Tamworth,54%,1.84,34%,2.98,72%,1.39,3.92,2981,Sí,Histórico 5 años,,
 13:00,Israel: State Cup,Bnei Sakhnin,Hapoel Beer Sheva,51%,1.97,31%,3.19,71%,1.42,3.88,17,No,Registro ESPN/SofaScore,,
 15:30,Israel: State Cup,Maccabi Haifa,Hapoel Ra'anana,51%,1.97,31%,3.19,71%,1.42,3.88,17,No,Registro ESPN/SofaScore,,
