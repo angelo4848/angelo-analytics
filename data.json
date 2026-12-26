@@ -2890,14 +2890,15 @@
    "liga": "Hong-Kong: Senior Shield",
    "local": "Warriors",
    "visitante": "Kowloon City",
-   "tendencia": "★★★ Gana Warriors · cuota 1,25",
+   "tendencia": "★★★ Gana Warriors · cuota 1,25 · ✗ fallado",
    "cuotas": [
     1.25,
     6.0,
     7.0
    ],
    "tipo": "HOME WIN",
-   "inicio": "2026-12-26T07:00:00+00:00"
+   "inicio": "2026-12-26T07:00:00+00:00",
+   "resultado": "0 - 1"
   },
   {
    "liga": "Israel: Liga Alef",
