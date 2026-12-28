@@ -1252,14 +1252,15 @@
    "liga": "Australia: A-League",
    "local": "Sydney",
    "visitante": "Macarthur",
-   "tendencia": "★★★ Sydney o empate · cuota ~1,23",
+   "tendencia": "★★★ Sydney o empate · cuota ~1,23 · ✓ acertado",
    "cuotas": [
     1.85,
     3.65,
     3.8
    ],
    "tipo": "HOME DC",
-   "inicio": "2026-12-28T08:00:00+00:00"
+   "inicio": "2026-12-28T08:00:00+00:00",
+   "resultado": "1 - 1"
   },
   {
    "liga": "Egypt: Premier League",
@@ -1291,14 +1292,15 @@
    "liga": "Indonesia: Liga 1",
    "local": "Arema FC",
    "visitante": "Persita",
-   "tendencia": "★★★ Persita o empate · cuota ~1,29",
+   "tendencia": "★★★ Persita o empate · cuota ~1,29 · ✗ fallado",
    "cuotas": [
     3.15,
     3.6,
     2.02
    ],
    "tipo": "AWAY DC",
-   "inicio": "2026-12-28T08:30:00+00:00"
+   "inicio": "2026-12-28T08:30:00+00:00",
+   "resultado": "1 - 0"
   },
   {
    "liga": "Indonesia: Liga 1",
