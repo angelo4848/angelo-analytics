@@ -1252,14 +1252,15 @@
    "liga": "Australia: A-League",
    "local": "Melbourne Victory",
    "visitante": "Wellington Phoenix",
-   "tendencia": "★★★ Melbourne Victory o empate · cuota ~1,37",
+   "tendencia": "★★★ Melbourne Victory o empate · cuota ~1,37 · ✗ fallado",
    "cuotas": [
     2.24,
     3.5,
     2.94
    ],
    "tipo": "HOME DC",
-   "inicio": "2026-12-29T08:45:00+00:00"
+   "inicio": "2026-12-29T08:45:00+00:00",
+   "resultado": "1 - 2"
   },
   {
    "liga": "Egypt: Premier League",
@@ -2227,14 +2228,15 @@
    "liga": "Bangladesh: Federation Cup",
    "local": "Bashundhara Kings",
    "visitante": "PWD Sports Club",
-   "tendencia": "★★★ Gana Bashundhara Kings · cuota 1,12",
+   "tendencia": "★★★ Gana Bashundhara Kings · cuota 1,12 · ✓ acertado",
    "cuotas": [
     1.12,
     7.5,
     15.0
    ],
    "tipo": "HOME WIN",
-   "inicio": "2026-12-29T08:30:00+00:00"
+   "inicio": "2026-12-29T08:30:00+00:00",
+   "resultado": "4 - 0"
   },
   {
    "liga": "Gambia: GFA League",
