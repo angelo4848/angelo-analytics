@@ -1,6 +1,6 @@
 {
  "futbol": {
-  "partidos": 36290,
+  "partidos": 36420,
   "temporadas": [
    "2122",
    "2223",
@@ -11,38 +11,38 @@
   ],
   "F1_favorito": {
    "1,21-1,35": {
-    "n": 1752,
-    "acierto": 77.7,
+    "n": 1758,
+    "acierto": 77.6,
     "cuota_media": 1.28,
-    "roi": -0.38,
-    "beneficio_u": -6.7,
+    "roi": -0.43,
+    "beneficio_u": -7.5,
     "max_caida_u": 22.8,
-    "peor_racha": 6
+    "peor_racha": 8
    },
    "todos": {
-    "n": 5752,
-    "acierto": 74.9,
+    "n": 5771,
+    "acierto": 74.8,
     "cuota_media": 1.34,
-    "roi": -0.83,
-    "beneficio_u": -47.6,
-    "max_caida_u": 93.4,
+    "roi": -0.85,
+    "beneficio_u": -48.9,
+    "max_caida_u": 93.8,
     "peor_racha": 5
    },
    "1,36-1,50": {
-    "n": 2952,
+    "n": 2962,
     "acierto": 69.1,
     "cuota_media": 1.43,
-    "roi": -1.14,
-    "beneficio_u": -33.6,
-    "max_caida_u": 74.1,
-    "peor_racha": 7
+    "roi": -1.12,
+    "beneficio_u": -33.3,
+    "max_caida_u": 74.3,
+    "peor_racha": 6
    },
    "≤1,20": {
-    "n": 1048,
-    "acierto": 86.5,
+    "n": 1051,
+    "acierto": 86.4,
     "cuota_media": 1.15,
-    "roi": -0.69,
-    "beneficio_u": -7.3,
+    "roi": -0.77,
+    "beneficio_u": -8.1,
     "max_caida_u": 14.3,
     "peor_racha": 3
    }
@@ -54,8 +54,8 @@
     "cuota_media": 4.56,
     "roi": -0.59,
     "beneficio_u": -23.4,
-    "max_caida_u": 101.0,
-    "peor_racha": 18
+    "max_caida_u": 103.4,
+    "peor_racha": 20
    },
    "margen 2%": {
     "n": 1608,
@@ -63,8 +63,8 @@
     "cuota_media": 5.41,
     "roi": -1.39,
     "beneficio_u": -22.4,
-    "max_caida_u": 66.8,
-    "peor_racha": 21
+    "max_caida_u": 65.6,
+    "peor_racha": 22
    },
    "margen 5%": {
     "n": 520,
@@ -72,8 +72,8 @@
     "cuota_media": 7.1,
     "roi": 5.5,
     "beneficio_u": 28.6,
-    "max_caida_u": 37.7,
-    "peor_racha": 21
+    "max_caida_u": 36.7,
+    "peor_racha": 22
    },
    "margen 8%": {
     "n": 220,
@@ -92,8 +92,8 @@
     "cuota_media": 5.68,
     "roi": -1.07,
     "beneficio_u": -15.7,
-    "max_caida_u": 62.4,
-    "peor_racha": 19
+    "max_caida_u": 60.5,
+    "peor_racha": 20
    },
    "<1,80": {
     "n": 11,
@@ -149,7 +149,7 @@
     "roi": -16.79,
     "beneficio_u": -10.2,
     "max_caida_u": 25.1,
-    "peor_racha": 16
+    "peor_racha": 18
    },
    "España 1": {
     "n": 46,
@@ -166,8 +166,8 @@
     "cuota_media": 3.65,
     "roi": 12.76,
     "beneficio_u": 15.6,
-    "max_caida_u": 10.6,
-    "peor_racha": 8
+    "max_caida_u": 10.0,
+    "peor_racha": 6
    },
    "Francia 1": {
     "n": 58,
@@ -193,8 +193,8 @@
     "cuota_media": 6.61,
     "roi": 7.55,
     "beneficio_u": 13.2,
-    "max_caida_u": 14.7,
-    "peor_racha": 11
+    "max_caida_u": 15.7,
+    "peor_racha": 10
    },
    "Holanda 1": {
     "n": 132,
@@ -203,7 +203,7 @@
     "roi": 24.25,
     "beneficio_u": 32.0,
     "max_caida_u": 18.6,
-    "peor_racha": 10
+    "peor_racha": 11
    },
    "Inglaterra 1": {
     "n": 57,
@@ -230,7 +230,7 @@
     "roi": -10.36,
     "beneficio_u": -14.3,
     "max_caida_u": 31.2,
-    "peor_racha": 12
+    "peor_racha": 13
    },
    "Inglaterra 4": {
     "n": 109,
@@ -285,7 +285,7 @@
     "cuota_media": 2.61,
     "roi": -2.73,
     "beneficio_u": -23.7,
-    "max_caida_u": 55.9,
+    "max_caida_u": 56.0,
     "peor_racha": 14
    },
    "margen 2%": {
@@ -295,7 +295,7 @@
     "roi": -5.22,
     "beneficio_u": -21.7,
     "max_caida_u": 44.0,
-    "peor_racha": 16
+    "peor_racha": 17
    },
    "margen 5%": {
     "n": 160,
@@ -304,7 +304,7 @@
     "roi": -6.06,
     "beneficio_u": -9.7,
     "max_caida_u": 13.8,
-    "peor_racha": 9
+    "peor_racha": 10
    },
    "margen 8%": {
     "n": 86,
@@ -330,16 +330,16 @@
     "n": 2072
    },
    "Inglaterra 4": {
-    "pct": 31.4,
-    "n": 2998
+    "pct": 31.3,
+    "n": 3022
    },
    "Inglaterra 2": {
     "pct": 31.2,
-    "n": 3024
+    "n": 3048
    },
    "Portugal 1": {
     "pct": 30.8,
-    "n": 1664
+    "n": 1671
    },
    "Grecia 1": {
     "pct": 30.3,
@@ -347,7 +347,7 @@
    },
    "Italia 2": {
     "pct": 30.2,
-    "n": 2080
+    "n": 2090
    },
    "Italia 1": {
     "pct": 29.9,
@@ -355,7 +355,7 @@
    },
    "Inglaterra 3": {
     "pct": 29.7,
-    "n": 2992
+    "n": 3016
    },
    "Francia 1": {
     "pct": 27.9,
@@ -369,17 +369,17 @@
     "pct": 26.6,
     "n": 1674
    },
-   "Inglaterra 1": {
-    "pct": 26.5,
-    "n": 2060
-   },
    "Bélgica 1": {
-    "pct": 26.3,
-    "n": 1677
+    "pct": 26.5,
+    "n": 1686
+   },
+   "Inglaterra 1": {
+    "pct": 26.4,
+    "n": 2080
    },
    "Escocia 1": {
     "pct": 25.5,
-    "n": 1251
+    "n": 1263
    },
    "Holanda 1": {
     "pct": 24.6,
