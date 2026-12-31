@@ -1318,14 +1318,15 @@
    "liga": "Wales: Premier League",
    "local": "Ammanford AFC",
    "visitante": "Trefelin",
-   "tendencia": "★★★ Trefelin o empate · cuota ~1,34",
+   "tendencia": "★★★ Trefelin o empate · cuota ~1,34 · ✓ acertado",
    "cuotas": [
     2.9,
     3.45,
     2.2
    ],
    "tipo": "AWAY DC",
-   "inicio": "2026-12-31T14:30:00+00:00"
+   "inicio": "2026-12-31T14:30:00+00:00",
+   "resultado": "1 - 3"
   },
   {
    "liga": "Egypt: Cup",
@@ -1359,14 +1360,15 @@
    "liga": "Northern-Ireland: Championship",
    "local": "Strabane Athletic",
    "visitante": "Warrenpoint Town",
-   "tendencia": "★★★ Warrenpoint Town o empate · cuota ~1,27",
+   "tendencia": "★★★ Warrenpoint Town o empate · cuota ~1,27 · ✓ acertado",
    "cuotas": [
     3.24,
     3.45,
     2.02
    ],
    "tipo": "AWAY DC",
-   "inicio": "2026-12-31T15:00:00+00:00"
+   "inicio": "2026-12-31T15:00:00+00:00",
+   "resultado": "0 - 2"
   },
   {
    "liga": "Rwanda: National Soccer League",
@@ -1400,27 +1402,29 @@
    "liga": "Saudi-Arabia: Pro League",
    "local": "Al Kholood",
    "visitante": "Al-Hazm",
-   "tendencia": "★★★ Al Kholood o empate · cuota ~1,31",
+   "tendencia": "★★★ Al Kholood o empate · cuota ~1,31 · ✗ fallado",
    "cuotas": [
     1.99,
     3.8,
     3.3
    ],
    "tipo": "HOME DC",
-   "inicio": "2026-12-31T15:10:00+00:00"
+   "inicio": "2026-12-31T15:10:00+00:00",
+   "resultado": "1 - 3"
   },
   {
    "liga": "Saudi-Arabia: Pro League",
    "local": "Al-Ittihad FC",
    "visitante": "Al Taawon",
-   "tendencia": "★★★ Gana Al-Ittihad FC · cuota 1,49",
+   "tendencia": "★★★ Gana Al-Ittihad FC · cuota 1,49 · ✗ fallado",
    "cuotas": [
     1.49,
     4.5,
     5.8
    ],
    "tipo": "HOME WIN",
-   "inicio": "2026-12-31T17:00:00+00:00"
+   "inicio": "2026-12-31T17:00:00+00:00",
+   "resultado": "2 - 2"
   },
   {
    "liga": "Costa-Rica: Primera División",
@@ -1495,92 +1499,99 @@
    "liga": "Iraq: Iraqi League",
    "local": "Naft Maysan",
    "visitante": "Karbala",
-   "tendencia": "★★★ Naft Maysan o empate · cuota ~1,06",
+   "tendencia": "★★★ Naft Maysan o empate · cuota ~1,06 · ✓ acertado",
    "cuotas": [
     1.74,
     2.74,
     6.2
    ],
    "tipo": "HOME DC",
-   "inicio": "2026-12-31T16:00:00+00:00"
+   "inicio": "2026-12-31T16:00:00+00:00",
+   "resultado": "2 - 2"
   },
   {
    "liga": "Israel: Liga Alef",
    "local": "FC Jerusalem",
    "visitante": "Shimshon Tel Aviv",
-   "tendencia": "★★★ FC Jerusalem o empate · cuota ~1,20",
+   "tendencia": "★★★ FC Jerusalem o empate · cuota ~1,20 · ✓ acertado",
    "cuotas": [
     1.87,
     3.35,
     3.6
    ],
    "tipo": "HOME DC",
-   "inicio": "2026-12-31T14:30:00+00:00"
+   "inicio": "2026-12-31T14:30:00+00:00",
+   "resultado": "2 - 0"
   },
   {
    "liga": "Israel: Liga Alef",
    "local": "Hapoel Tirat HaCarmel",
    "visitante": "Hapoel Migdal HaEmek",
-   "tendencia": "★★★ Hapoel Migdal HaEmek o empate · cuota ~1,35",
+   "tendencia": "★★★ Hapoel Migdal HaEmek o empate · cuota ~1,35 · ✓ acertado",
    "cuotas": [
     2.72,
     3.45,
     2.22
    ],
    "tipo": "AWAY DC",
-   "inicio": "2026-12-31T16:00:00+00:00"
+   "inicio": "2026-12-31T16:00:00+00:00",
+   "resultado": "1 - 4"
   },
   {
    "liga": "Israel: Liga Alef",
    "local": "Dimona",
    "visitante": "Maccabi Ashdod",
-   "tendencia": "★★★ Dimona o empate · cuota ~1,19",
+   "tendencia": "★★★ Dimona o empate · cuota ~1,19 · ✓ acertado",
    "cuotas": [
     1.8,
     3.5,
     3.7
    ],
    "tipo": "HOME DC",
-   "inicio": "2026-12-31T16:00:00+00:00"
+   "inicio": "2026-12-31T16:00:00+00:00",
+   "resultado": "6 - 1"
   },
   {
    "liga": "Israel: Liga Alef",
    "local": "Hapoel Herzliya",
    "visitante": "Kfar Saba 1928",
-   "tendencia": "★★★ Hapoel Herzliya o empate · cuota ~1,18",
+   "tendencia": "★★★ Hapoel Herzliya o empate · cuota ~1,18 · ✓ acertado",
    "cuotas": [
     1.83,
     3.3,
     3.7
    ],
    "tipo": "HOME DC",
-   "inicio": "2026-12-31T16:00:00+00:00"
+   "inicio": "2026-12-31T16:00:00+00:00",
+   "resultado": "4 - 0"
   },
   {
    "liga": "Israel: Liga Alef",
    "local": "Ironi Beit Shemesh",
    "visitante": "Hapoel Marmorek",
-   "tendencia": "★★★ Ironi Beit Shemesh o empate · cuota ~1,27",
+   "tendencia": "★★★ Ironi Beit Shemesh o empate · cuota ~1,27 · ✓ acertado",
    "cuotas": [
     2.01,
     3.44,
     3.12
    ],
    "tipo": "HOME DC",
-   "inicio": "2026-12-31T16:15:00+00:00"
+   "inicio": "2026-12-31T16:15:00+00:00",
+   "resultado": "1 - 0"
   },
   {
    "liga": "Israel: Liga Alef",
    "local": "Beitar Nahariya",
    "visitante": "Maccabi Nujeidat Ahmed",
-   "tendencia": "★★★ Gana Beitar Nahariya · cuota 1,55",
+   "tendencia": "★★★ Gana Beitar Nahariya · cuota 1,55 · ✓ acertado",
    "cuotas": [
     1.55,
     3.85,
     4.85
    ],
    "tipo": "HOME WIN",
-   "inicio": "2026-12-31T17:00:00+00:00"
+   "inicio": "2026-12-31T17:00:00+00:00",
+   "resultado": "2 - 0"
   },
   {
    "liga": "Jamaica: Premier League",
@@ -1652,40 +1663,43 @@
    "liga": "Libya: Premier League",
    "local": "Khaleej Sart",
    "visitante": "Al-Tahaddi",
-   "tendencia": "★★★ Gana Al-Tahaddi · cuota 1,24",
+   "tendencia": "★★★ Gana Al-Tahaddi · cuota 1,24 · ✓ acertado",
    "cuotas": [
     11.6,
     4.57,
     1.24
    ],
    "tipo": "AWAY WIN",
-   "inicio": "2026-12-31T13:30:00+00:00"
+   "inicio": "2026-12-31T13:30:00+00:00",
+   "resultado": "1 - 3"
   },
   {
    "liga": "Libya: Premier League",
    "local": "Al Shomooa SC",
    "visitante": "Assabah SC",
-   "tendencia": "★★★ Al Shomooa SC o empate · cuota ~1,28",
+   "tendencia": "★★★ Al Shomooa SC o empate · cuota ~1,28 · ✓ acertado",
    "cuotas": [
     2.12,
     3.26,
     3.02
    ],
    "tipo": "HOME DC",
-   "inicio": "2026-12-31T15:30:00+00:00"
+   "inicio": "2026-12-31T15:30:00+00:00",
+   "resultado": "1 - 1"
   },
   {
    "liga": "Libya: Premier League",
    "local": "Al Hilal",
    "visitante": "Al Ahli Benghazi",
-   "tendencia": "★★★ Al Ahli Benghazi o empate · cuota ~1,14",
+   "tendencia": "★★★ Al Ahli Benghazi o empate · cuota ~1,14 · ✓ acertado",
    "cuotas": [
     4.27,
     3.22,
     1.77
    ],
    "tipo": "AWAY DC",
-   "inicio": "2026-12-31T16:00:00+00:00"
+   "inicio": "2026-12-31T16:00:00+00:00",
+   "resultado": "0 - 1"
   },
   {
    "liga": "Mauritania: Premier League",
@@ -1717,14 +1731,15 @@
    "liga": "Northern-Ireland: Championship",
    "local": "Ards",
    "visitante": "Ballinamallard United",
-   "tendencia": "★★★ Ards o empate · cuota ~1,28",
+   "tendencia": "★★★ Ards o empate · cuota ~1,28 · ✗ fallado",
    "cuotas": [
     2.08,
     3.35,
     3.15
    ],
    "tipo": "HOME DC",
-   "inicio": "2026-12-31T15:00:00+00:00"
+   "inicio": "2026-12-31T15:00:00+00:00",
+   "resultado": "0 - 1"
   },
   {
    "liga": "Oman: Professional League",
@@ -1744,14 +1759,15 @@
    "liga": "Oman: Professional League",
    "local": "Sohar",
    "visitante": "Saham",
-   "tendencia": "★★★ Saham o empate · cuota ~1,34",
+   "tendencia": "★★★ Saham o empate · cuota ~1,34 · ✓ acertado",
    "cuotas": [
     2.82,
     3.2,
     2.32
    ],
    "tipo": "AWAY DC",
-   "inicio": "2026-12-31T15:20:00+00:00"
+   "inicio": "2026-12-31T15:20:00+00:00",
+   "resultado": "1 - 1"
   },
   {
    "liga": "Portugal: Taça de Portugal",
