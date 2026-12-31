@@ -1,24 +1,5 @@
 {
- "fecha": "2026-12-30",
- "cuota": 1.61,
- "avisado": true,
- "legs": [
-  {
-   "Fecha": "2026-12-30",
-   "Local": "Coventry",
-   "Visitante": "Brentford",
-   "Liga": "England: Premier League",
-   "Pronóstico": "Brentford o empate",
-   "Cuota": "1.21"
-  },
-  {
-   "Fecha": "2026-12-30",
-   "Local": "Manchester United",
-   "Visitante": "Sunderland",
-   "Liga": "England: Premier League",
-   "Pronóstico": "Manchester United o empate + más de 1,5 goles",
-   "Cuota": "1.33"
-  }
- ],
- "estado": "ganada"
+ "fecha": "2026-12-31",
+ "legs": [],
+ "avisado": true
 }
