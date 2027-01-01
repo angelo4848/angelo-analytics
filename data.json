@@ -1315,144 +1315,155 @@
    "liga": "England: Championship",
    "local": "Millwall",
    "visitante": "Wolves",
-   "tendencia": "★★★ Wolves o empate · cuota ~1,28",
+   "tendencia": "★★★ Wolves o empate · cuota ~1,28 · ✗ fallado",
    "cuotas": [
     3.35,
     3.55,
     2.0
    ],
    "tipo": "AWAY DC",
-   "inicio": "2027-01-01T12:30:00+00:00"
+   "inicio": "2027-01-01T12:30:00+00:00",
+   "resultado": "2 - 0"
   },
   {
    "liga": "England: Championship",
    "local": "Birmingham",
    "visitante": "Portsmouth",
-   "tendencia": "★★★ Birmingham o empate · cuota ~1,18",
+   "tendencia": "★★★ Birmingham o empate · cuota ~1,18 · ✓ acertado",
    "cuotas": [
     1.76,
     3.6,
     4.47
    ],
    "tipo": "HOME DC",
-   "inicio": "2027-01-01T15:00:00+00:00"
+   "inicio": "2027-01-01T15:00:00+00:00",
+   "resultado": "2 - 1"
   },
   {
    "liga": "England: Championship",
    "local": "Middlesbrough",
    "visitante": "Preston",
-   "tendencia": "★★★ Gana Middlesbrough · cuota 1,26",
+   "tendencia": "★★★ Gana Middlesbrough · cuota 1,26 · ✓ acertado",
    "cuotas": [
     1.26,
     5.6,
     9.2
    ],
    "tipo": "HOME WIN",
-   "inicio": "2027-01-01T15:00:00+00:00"
+   "inicio": "2027-01-01T15:00:00+00:00",
+   "resultado": "7 - 1"
   },
   {
    "liga": "England: Championship",
    "local": "Swansea",
    "visitante": "Charlton",
-   "tendencia": "★★★ Gana Swansea · cuota 1,51",
+   "tendencia": "★★★ Gana Swansea · cuota 1,51 · ✓ acertado",
    "cuotas": [
     1.51,
     4.2,
     5.6
    ],
    "tipo": "HOME WIN",
-   "inicio": "2027-01-01T15:00:00+00:00"
+   "inicio": "2027-01-01T15:00:00+00:00",
+   "resultado": "3 - 1"
   },
   {
    "liga": "England: Championship",
    "local": "Wrexham",
    "visitante": "Bolton",
-   "tendencia": "★★★ Wrexham o empate · cuota ~1,26",
+   "tendencia": "★★★ Wrexham o empate · cuota ~1,26 · ✗ fallado",
    "cuotas": [
     1.95,
     3.6,
     3.7
    ],
    "tipo": "HOME DC",
-   "inicio": "2027-01-01T15:00:00+00:00"
+   "inicio": "2027-01-01T15:00:00+00:00",
+   "resultado": "1 - 2"
   },
   {
    "liga": "England: Championship",
    "local": "Bristol City",
    "visitante": "West Ham",
-   "tendencia": "★★★ Gana West Ham · cuota 1,61",
+   "tendencia": "★★★ Gana West Ham · cuota 1,61 · ✓ acertado",
    "cuotas": [
     4.9,
     3.95,
     1.61
    ],
    "tipo": "AWAY WIN",
-   "inicio": "2027-01-01T15:00:00+00:00"
+   "inicio": "2027-01-01T15:00:00+00:00",
+   "resultado": "1 - 2"
   },
   {
    "liga": "England: Championship",
    "local": "Norwich",
    "visitante": "Lincoln",
-   "tendencia": "★★★ Gana Norwich · cuota 1,64",
+   "tendencia": "★★★ Gana Norwich · cuota 1,64 · ✓ acertado",
    "cuotas": [
     1.64,
     4.1,
     4.6
    ],
    "tipo": "HOME WIN",
-   "inicio": "2027-01-01T15:00:00+00:00"
+   "inicio": "2027-01-01T15:00:00+00:00",
+   "resultado": "3 - 0"
   },
   {
    "liga": "England: Championship",
    "local": "Watford",
    "visitante": "QPR",
-   "tendencia": "★★★ QPR o empate · cuota ~1,38",
+   "tendencia": "★★★ QPR o empate · cuota ~1,38 · ✓ acertado",
    "cuotas": [
     2.91,
     3.4,
     2.31
    ],
    "tipo": "AWAY DC",
-   "inicio": "2027-01-01T15:00:00+00:00"
+   "inicio": "2027-01-01T15:00:00+00:00",
+   "resultado": "0 - 1"
   },
   {
    "liga": "England: Championship",
    "local": "Derby",
    "visitante": "Blackburn",
-   "tendencia": "★★★ Derby o empate · cuota ~1,36",
+   "tendencia": "★★★ Derby o empate · cuota ~1,36 · ✓ acertado",
    "cuotas": [
     2.24,
     3.45,
     2.94
    ],
    "tipo": "HOME DC",
-   "inicio": "2027-01-01T15:00:00+00:00"
+   "inicio": "2027-01-01T15:00:00+00:00",
+   "resultado": "1 - 1"
   },
   {
    "liga": "England: Championship",
    "local": "Southampton",
    "visitante": "Cardiff",
-   "tendencia": "★★★ Southampton o empate · cuota ~1,30",
+   "tendencia": "★★★ Southampton o empate · cuota ~1,30 · ✓ acertado",
    "cuotas": [
     1.89,
     4.2,
     3.25
    ],
    "tipo": "HOME DC",
-   "inicio": "2027-01-01T15:00:00+00:00"
+   "inicio": "2027-01-01T15:00:00+00:00",
+   "resultado": "2 - 1"
   },
   {
    "liga": "England: Championship",
    "local": "West Brom",
    "visitante": "Stoke City",
-   "tendencia": "★★★ West Brom o empate · cuota ~1,31",
+   "tendencia": "★★★ West Brom o empate · cuota ~1,31 · ✓ acertado",
    "cuotas": [
     2.16,
     3.35,
     3.2
    ],
    "tipo": "HOME DC",
-   "inicio": "2027-01-01T15:00:00+00:00"
+   "inicio": "2027-01-01T15:00:00+00:00",
+   "resultado": "1 - 0"
   },
   {
    "liga": "England: Championship",
@@ -1471,14 +1482,15 @@
    "liga": "England: League One",
    "local": "Sheffield Wednesday",
    "visitante": "Huddersfield",
-   "tendencia": "★★★ Huddersfield o empate · cuota ~1,27",
+   "tendencia": "★★★ Huddersfield o empate · cuota ~1,27 · ✓ acertado",
    "cuotas": [
     3.3,
     3.55,
     1.98
    ],
    "tipo": "AWAY DC",
-   "inicio": "2027-01-01T15:00:00+00:00"
+   "inicio": "2027-01-01T15:00:00+00:00",
+   "resultado": "1 - 1"
   },
   {
    "liga": "England: League One",
@@ -1497,40 +1509,43 @@
    "liga": "England: League One",
    "local": "Wigan",
    "visitante": "Bradford",
-   "tendencia": "★★★ Bradford o empate · cuota ~1,29",
+   "tendencia": "★★★ Bradford o empate · cuota ~1,29 · ✓ acertado",
    "cuotas": [
     3.15,
     3.15,
     2.18
    ],
    "tipo": "AWAY DC",
-   "inicio": "2027-01-01T15:00:00+00:00"
+   "inicio": "2027-01-01T15:00:00+00:00",
+   "resultado": "1 - 1"
   },
   {
    "liga": "England: League One",
    "local": "Blackpool",
    "visitante": "Doncaster",
-   "tendencia": "★★★ Doncaster o empate · cuota ~1,35",
+   "tendencia": "★★★ Doncaster o empate · cuota ~1,35 · ✓ acertado",
    "cuotas": [
     2.88,
     3.45,
     2.22
    ],
    "tipo": "AWAY DC",
-   "inicio": "2027-01-01T15:00:00+00:00"
+   "inicio": "2027-01-01T15:00:00+00:00",
+   "resultado": "2 - 2"
   },
   {
    "liga": "England: League One",
    "local": "Reading",
    "visitante": "Milton Keynes Dons",
-   "tendencia": "★★★ Reading o empate · cuota ~1,24",
+   "tendencia": "★★★ Reading o empate · cuota ~1,24 · ✗ fallado",
    "cuotas": [
     1.87,
     3.65,
     3.85
    ],
    "tipo": "HOME DC",
-   "inicio": "2027-01-01T15:00:00+00:00"
+   "inicio": "2027-01-01T15:00:00+00:00",
+   "resultado": "0 - 1"
   },
   {
    "liga": "England: League One",
@@ -1549,105 +1564,113 @@
    "liga": "England: League One",
    "local": "AFC Wimbledon",
    "visitante": "Peterborough",
-   "tendencia": "★★★ Peterborough o empate · cuota ~1,36",
+   "tendencia": "★★★ Peterborough o empate · cuota ~1,36 · ✓ acertado",
    "cuotas": [
     2.86,
     3.55,
     2.2
    ],
    "tipo": "AWAY DC",
-   "inicio": "2027-01-01T15:00:00+00:00"
+   "inicio": "2027-01-01T15:00:00+00:00",
+   "resultado": "0 - 3"
   },
   {
    "liga": "England: League One",
    "local": "Bromley",
    "visitante": "Stevenage",
-   "tendencia": "★★★ Stevenage o empate · cuota ~1,34",
+   "tendencia": "★★★ Stevenage o empate · cuota ~1,34 · ✓ acertado",
    "cuotas": [
     3.09,
     3.24,
     2.28
    ],
    "tipo": "AWAY DC",
-   "inicio": "2027-01-01T15:00:00+00:00"
+   "inicio": "2027-01-01T15:00:00+00:00",
+   "resultado": "1 - 2"
   },
   {
    "liga": "England: League Two",
    "local": "Port Vale",
    "visitante": "Fleetwood Town",
-   "tendencia": "★★★ Port Vale o empate · cuota ~1,24",
+   "tendencia": "★★★ Port Vale o empate · cuota ~1,24 · ✗ fallado",
    "cuotas": [
     1.99,
     3.3,
     3.6
    ],
    "tipo": "HOME DC",
-   "inicio": "2027-01-01T15:00:00+00:00"
+   "inicio": "2027-01-01T15:00:00+00:00",
+   "resultado": "0 - 1"
   },
   {
    "liga": "England: League Two",
    "local": "Walsall",
    "visitante": "Cheltenham",
-   "tendencia": "★★★ Gana Walsall · cuota 1,49",
+   "tendencia": "★★★ Gana Walsall · cuota 1,49 · ✓ acertado",
    "cuotas": [
     1.49,
     4.4,
     5.2
    ],
    "tipo": "HOME WIN",
-   "inicio": "2027-01-01T15:00:00+00:00"
+   "inicio": "2027-01-01T15:00:00+00:00",
+   "resultado": "3 - 2"
   },
   {
    "liga": "England: League Two",
    "local": "Accrington ST",
    "visitante": "Shrewsbury",
-   "tendencia": "★★★ Accrington ST o empate · cuota ~1,24",
+   "tendencia": "★★★ Accrington ST o empate · cuota ~1,24 · ✓ acertado",
    "cuotas": [
     1.96,
     3.38,
     3.66
    ],
    "tipo": "HOME DC",
-   "inicio": "2027-01-01T15:00:00+00:00"
+   "inicio": "2027-01-01T15:00:00+00:00",
+   "resultado": "1 - 0"
   },
   {
    "liga": "England: League Two",
    "local": "Grimsby",
    "visitante": "Tranmere",
-   "tendencia": "★★★ Grimsby o empate · cuota ~1,18",
+   "tendencia": "★★★ Grimsby o empate · cuota ~1,18 · ✓ acertado",
    "cuotas": [
     1.69,
     3.95,
     4.1
    ],
    "tipo": "HOME DC",
-   "inicio": "2027-01-01T15:00:00+00:00"
+   "inicio": "2027-01-01T15:00:00+00:00",
+   "resultado": "3 - 2"
   },
   {
    "liga": "England: League Two",
    "local": "Rochdale",
    "visitante": "Chesterfield",
-   "tendencia": "★★★ Gana Chesterfield · cuota 1,55",
+   "tendencia": "★★★ Gana Chesterfield · cuota 1,55 · ✓ acertado",
    "cuotas": [
     5.0,
     4.2,
     1.55
    ],
    "tipo": "AWAY WIN",
-   "inicio": "2027-01-01T15:00:00+00:00"
+   "inicio": "2027-01-01T15:00:00+00:00",
+   "resultado": "0 - 2"
   },
   {
    "liga": "England: League Two",
    "local": "York",
    "visitante": "Salford City",
-   "tendencia": "★★★ York o empate · cuota ~1,33",
+   "tendencia": "★★★ York o empate · cuota ~1,33 · ✗ fallado",
    "cuotas": [
     2.1,
     3.6,
     3.1
    ],
    "tipo": "HOME DC",
-   "inicio": "2027-01-01T15:00:00+00:00"
+   "inicio": "2027-01-01T15:00:00+00:00",
+   "resultado": "1 - 2"
   },
   {
    "liga": "England: League Two",
@@ -1666,14 +1689,15 @@
    "liga": "England: League Two",
    "local": "Newport County",
    "visitante": "Barnet",
-   "tendencia": "★★★ Barnet o empate · cuota ~1,37",
+   "tendencia": "★★★ Barnet o empate · cuota ~1,37 · ✗ fallado",
    "cuotas": [
     2.82,
     3.5,
     2.24
    ],
    "tipo": "AWAY DC",
-   "inicio": "2027-01-01T15:00:00+00:00"
+   "inicio": "2027-01-01T15:00:00+00:00",
+   "resultado": "2 - 0"
   },
   {
    "liga": "England: League Two",
@@ -1706,40 +1730,43 @@
    "liga": "Wales: Premier League",
    "local": "Briton Ferry",
    "visitante": "Haverfordwest County AFC",
-   "tendencia": "★★★ Briton Ferry o empate · cuota ~1,37",
+   "tendencia": "★★★ Briton Ferry o empate · cuota ~1,37 · ✓ acertado",
    "cuotas": [
     2.36,
     3.25,
     2.8
    ],
    "tipo": "HOME DC",
-   "inicio": "2027-01-01T14:30:00+00:00"
+   "inicio": "2027-01-01T14:30:00+00:00",
+   "resultado": "2 - 1"
   },
   {
    "liga": "Wales: Premier League",
    "local": "Flint Town United",
    "visitante": "Llandudno",
-   "tendencia": "★★★ Flint Town United o empate · cuota ~1,21",
+   "tendencia": "★★★ Flint Town United o empate · cuota ~1,21 · ✓ acertado",
    "cuotas": [
     1.81,
     3.65,
     3.8
    ],
    "tipo": "HOME DC",
-   "inicio": "2027-01-01T14:30:00+00:00"
+   "inicio": "2027-01-01T14:30:00+00:00",
+   "resultado": "3 - 2"
   },
   {
    "liga": "Wales: Premier League",
    "local": "Penybont",
    "visitante": "Cambrian & Clydach",
-   "tendencia": "★★★ Gana Penybont · cuota 1,29",
+   "tendencia": "★★★ Gana Penybont · cuota 1,29 · ✓ acertado",
    "cuotas": [
     1.29,
     4.9,
     7.85
    ],
    "tipo": "HOME WIN",
-   "inicio": "2027-01-01T14:30:00+00:00"
+   "inicio": "2027-01-01T14:30:00+00:00",
+   "resultado": "4 - 0"
   },
   {
    "liga": "Wales: Premier League",
@@ -1758,27 +1785,29 @@
    "liga": "Egypt: Cup",
    "local": "Al Ahly",
    "visitante": "Petrojet",
-   "tendencia": "★★★ Gana Al Ahly · cuota 1,35",
+   "tendencia": "★★★ Gana Al Ahly · cuota 1,35 · ✓ acertado",
    "cuotas": [
     1.35,
     4.4,
     7.4
    ],
    "tipo": "HOME WIN",
-   "inicio": "2027-01-01T15:00:00+00:00"
+   "inicio": "2027-01-01T15:00:00+00:00",
+   "resultado": "2 - 0"
   },
   {
    "liga": "Israel: Liga Leumit",
    "local": "Bnei Yehuda",
    "visitante": "Hapoel Acre",
-   "tendencia": "★★★ Gana Bnei Yehuda · cuota 1,13",
+   "tendencia": "★★★ Gana Bnei Yehuda · cuota 1,13 · ✓ acertado",
    "cuotas": [
     1.13,
     6.2,
     20.0
    ],
    "tipo": "HOME WIN",
-   "inicio": "2027-01-01T13:00:00+00:00"
+   "inicio": "2027-01-01T13:00:00+00:00",
+   "resultado": "3 - 2"
   },
   {
    "liga": "Japan: Emperor Cup",
@@ -1797,40 +1826,43 @@
    "liga": "Northern-Ireland: Championship",
    "local": "H&W Welders",
    "visitante": "Glenavon FC",
-   "tendencia": "★★★ Glenavon FC o empate · cuota ~1,16",
+   "tendencia": "★★★ Glenavon FC o empate · cuota ~1,16 · ✓ acertado",
    "cuotas": [
     4.0,
     3.7,
     1.7
    ],
    "tipo": "AWAY DC",
-   "inicio": "2027-01-01T13:30:00+00:00"
+   "inicio": "2027-01-01T13:30:00+00:00",
+   "resultado": "0 - 2"
   },
   {
    "liga": "Northern-Ireland: Championship",
    "local": "Newington Youth",
    "visitante": "Armagh City",
-   "tendencia": "★★★ Gana Newington Youth · cuota 1,22",
+   "tendencia": "★★★ Gana Newington Youth · cuota 1,22 · ✓ acertado",
    "cuotas": [
     1.22,
     6.0,
     8.5
    ],
    "tipo": "HOME WIN",
-   "inicio": "2027-01-01T15:00:00+00:00"
+   "inicio": "2027-01-01T15:00:00+00:00",
+   "resultado": "3 - 1"
   },
   {
    "liga": "Northern-Ireland: Championship",
    "local": "Newry City AFC",
    "visitante": "Rathfriland",
-   "tendencia": "★★★ Gana Newry City AFC · cuota 1,42",
+   "tendencia": "★★★ Gana Newry City AFC · cuota 1,42 · ✓ acertado",
    "cuotas": [
     1.42,
     4.2,
     5.98
    ],
    "tipo": "HOME WIN",
-   "inicio": "2027-01-01T16:00:00+00:00"
+   "inicio": "2027-01-01T16:00:00+00:00",
+   "resultado": "3 - 1"
   },
   {
    "liga": "Northern-Ireland: Championship",
@@ -1849,352 +1881,379 @@
    "liga": "Saudi-Arabia: Division 2",
    "local": "Al Shoalah",
    "visitante": "Al Entesar",
-   "tendencia": "★★★ Al Shoalah o empate · cuota ~1,15",
+   "tendencia": "★★★ Al Shoalah o empate · cuota ~1,15 · ✓ acertado",
    "cuotas": [
     1.73,
     3.4,
     4.2
    ],
    "tipo": "HOME DC",
-   "inicio": "2027-01-01T12:15:00+00:00"
+   "inicio": "2027-01-01T12:15:00+00:00",
+   "resultado": "2 - 0"
   },
   {
    "liga": "Saudi-Arabia: Division 2",
    "local": "Al Qwarah",
    "visitante": "Mudhar Club",
-   "tendencia": "★★★ Al Qwarah o empate · cuota ~1,15",
+   "tendencia": "★★★ Al Qwarah o empate · cuota ~1,15 · ✗ fallado",
    "cuotas": [
     1.7,
     3.6,
     4.0
    ],
    "tipo": "HOME DC",
-   "inicio": "2027-01-01T12:25:00+00:00"
+   "inicio": "2027-01-01T12:25:00+00:00",
+   "resultado": "0 - 1"
   },
   {
    "liga": "Saudi-Arabia: Division 2",
    "local": "Al Gottah",
    "visitante": "Al Nairyah",
-   "tendencia": "★★★ Al Gottah o empate · cuota ~1,34",
+   "tendencia": "★★★ Al Gottah o empate · cuota ~1,34 · ✗ fallado",
    "cuotas": [
     2.25,
     3.3,
     2.75
    ],
    "tipo": "HOME DC",
-   "inicio": "2027-01-01T12:30:00+00:00"
+   "inicio": "2027-01-01T12:30:00+00:00",
+   "resultado": "4 - 1"
   },
   {
    "liga": "Saudi-Arabia: Division 2",
    "local": "Al Rayan",
    "visitante": "Al-Ain",
-   "tendencia": "★★★ Gana Al-Ain · cuota 1,57",
+   "tendencia": "★★★ Gana Al-Ain · cuota 1,57 · ✓ acertado",
    "cuotas": [
     4.75,
     3.75,
     1.57
    ],
    "tipo": "AWAY WIN",
-   "inicio": "2027-01-01T12:30:00+00:00"
+   "inicio": "2027-01-01T12:30:00+00:00",
+   "resultado": "1 - 1"
   },
   {
    "liga": "Saudi-Arabia: Division 2",
    "local": "Al Qalah",
    "visitante": "Baish",
-   "tendencia": "★★★ Al Qalah o empate · cuota ~1,25",
+   "tendencia": "★★★ Al Qalah o empate · cuota ~1,25 · ✗ fallado",
    "cuotas": [
     2.05,
     3.2,
     3.2
    ],
    "tipo": "HOME DC",
-   "inicio": "2027-01-01T12:35:00+00:00"
+   "inicio": "2027-01-01T12:35:00+00:00",
+   "resultado": "1 - 2"
   },
   {
    "liga": "Saudi-Arabia: Division 2",
    "local": "Al-Wajj",
    "visitante": "Hetten FC",
-   "tendencia": "★★★ Gana Al-Wajj · cuota 1,53",
+   "tendencia": "★★★ Gana Al-Wajj · cuota 1,53 · ✓ acertado",
    "cuotas": [
     1.53,
     3.7,
     5.25
    ],
    "tipo": "HOME WIN",
-   "inicio": "2027-01-01T12:50:00+00:00"
+   "inicio": "2027-01-01T12:50:00+00:00",
+   "resultado": "2 - 2"
   },
   {
    "liga": "Saudi-Arabia: Pro League",
    "local": "Abha",
    "visitante": "Al-Fateh",
-   "tendencia": "★★★ Abha o empate · cuota ~1,45",
+   "tendencia": "★★★ Abha o empate · cuota ~1,45 · ✓ acertado",
    "cuotas": [
     2.52,
     3.4,
     2.77
    ],
    "tipo": "HOME DC",
-   "inicio": "2027-01-01T12:50:00+00:00"
+   "inicio": "2027-01-01T12:50:00+00:00",
+   "resultado": "2 - 0"
   },
   {
    "liga": "Saudi-Arabia: Pro League",
    "local": "NEOM",
    "visitante": "Al-Ahli Jeddah",
-   "tendencia": "★★★ Al-Ahli Jeddah o empate · cuota ~1,33",
+   "tendencia": "★★★ Al-Ahli Jeddah o empate · cuota ~1,33 · ✓ acertado",
    "cuotas": [
     3.2,
     3.8,
     2.04
    ],
    "tipo": "AWAY DC",
-   "inicio": "2027-01-01T14:00:00+00:00"
+   "inicio": "2027-01-01T14:00:00+00:00",
+   "resultado": "2 - 2"
   },
   {
    "liga": "Saudi-Arabia: Pro League",
    "local": "Al-Nassr",
    "visitante": "Al-Hilal Saudi FC",
-   "tendencia": "★★★ Al-Hilal Saudi FC o empate · cuota ~1,25",
+   "tendencia": "★★★ Al-Hilal Saudi FC o empate · cuota ~1,25 · ✓ acertado",
    "cuotas": [
     3.7,
     3.75,
     1.88
    ],
    "tipo": "AWAY DC",
-   "inicio": "2027-01-01T16:30:00+00:00"
+   "inicio": "2027-01-01T16:30:00+00:00",
+   "resultado": "0 - 1"
   },
   {
    "liga": "England: League Two",
    "local": "Crewe",
    "visitante": "Oldham",
-   "tendencia": "★★★ Crewe o empate · cuota ~1,35",
+   "tendencia": "★★★ Crewe o empate · cuota ~1,35 · ✗ fallado",
    "cuotas": [
     2.28,
     3.3,
     2.88
    ],
    "tipo": "HOME DC",
-   "inicio": "2027-01-01T15:00:00+00:00"
+   "inicio": "2027-01-01T15:00:00+00:00",
+   "resultado": "1 - 2"
   },
   {
    "liga": "Bangladesh: Premier League",
    "local": "Bangladesh Police",
    "visitante": "Bashundhara Kings",
-   "tendencia": "★★★ Bashundhara Kings o empate · cuota ~1,28",
+   "tendencia": "★★★ Bashundhara Kings o empate · cuota ~1,28 · ✗ fallado",
    "cuotas": [
     3.04,
     3.1,
     2.19
    ],
    "tipo": "AWAY DC",
-   "inicio": "2027-01-01T08:30:00+00:00"
+   "inicio": "2027-01-01T08:30:00+00:00",
+   "resultado": "1 - 0"
   },
   {
    "liga": "Ethiopia: Premier League",
    "local": "Mekelakeya",
    "visitante": "Adama Kenema",
-   "tendencia": "★★★ Mekelakeya o empate · cuota ~1,26",
+   "tendencia": "★★★ Mekelakeya o empate · cuota ~1,26 · ✓ acertado",
    "cuotas": [
     2.3,
     2.8,
     3.15
    ],
    "tipo": "HOME DC",
-   "inicio": "2027-01-01T12:30:00+00:00"
+   "inicio": "2027-01-01T12:30:00+00:00",
+   "resultado": "2 - 0"
   },
   {
    "liga": "Iraq: Iraqi League",
    "local": "Ghaz Al Shamal",
    "visitante": "Diyala",
-   "tendencia": "★★★ Ghaz Al Shamal o empate · cuota ~1,17",
+   "tendencia": "★★★ Ghaz Al Shamal o empate · cuota ~1,17 · ✗ fallado",
    "cuotas": [
     2.16,
     2.54,
     3.96
    ],
    "tipo": "HOME DC",
-   "inicio": "2027-01-01T13:30:00+00:00"
+   "inicio": "2027-01-01T13:30:00+00:00",
+   "resultado": "1 - 3"
   },
   {
    "liga": "Israel: Liga Alef",
    "local": "Hapoel Azor",
    "visitante": "Nordia Jerusalem",
-   "tendencia": "★★★ Gana Hapoel Azor · cuota 1,25",
+   "tendencia": "★★★ Gana Hapoel Azor · cuota 1,25 · ✗ fallado",
    "cuotas": [
     1.25,
     5.0,
     8.5
    ],
    "tipo": "HOME WIN",
-   "inicio": "2027-01-01T10:00:00+00:00"
+   "inicio": "2027-01-01T10:00:00+00:00",
+   "resultado": "1 - 1"
   },
   {
    "liga": "Israel: Liga Alef",
    "local": "Hapoel Hadera",
    "visitante": "Holon Yermiyahu",
-   "tendencia": "★★★ Hapoel Hadera o empate · cuota ~1,23",
+   "tendencia": "★★★ Hapoel Hadera o empate · cuota ~1,23 · ✓ acertado",
    "cuotas": [
     1.95,
     3.35,
     3.35
    ],
    "tipo": "HOME DC",
-   "inicio": "2027-01-01T10:20:00+00:00"
+   "inicio": "2027-01-01T10:20:00+00:00",
+   "resultado": "1 - 1"
   },
   {
    "liga": "Israel: Liga Alef",
    "local": "Tira",
    "visitante": "Maccabi K. Ata Bialik",
-   "tendencia": "★★★ Gana Tira · cuota 1,50",
+   "tendencia": "★★★ Gana Tira · cuota 1,50 · ✗ fallado",
    "cuotas": [
     1.5,
     3.84,
     5.5
    ],
    "tipo": "HOME WIN",
-   "inicio": "2027-01-01T10:25:00+00:00"
+   "inicio": "2027-01-01T10:25:00+00:00",
+   "resultado": "1 - 2"
   },
   {
    "liga": "Israel: Liga Alef",
    "local": "Hapoel Nazareth Illit",
    "visitante": "Ironi Nesher",
-   "tendencia": "★★★ Hapoel Nazareth Illit o empate · cuota ~1,26",
+   "tendencia": "★★★ Hapoel Nazareth Illit o empate · cuota ~1,26 · ✓ acertado",
    "cuotas": [
     1.95,
     3.6,
     3.1
    ],
    "tipo": "HOME DC",
-   "inicio": "2027-01-01T10:30:00+00:00"
+   "inicio": "2027-01-01T10:30:00+00:00",
+   "resultado": "0 - 0"
   },
   {
    "liga": "Israel: Liga Alef",
    "local": "Hapoel Ironi Karmiel",
    "visitante": "Hapoel Ironi Arraba",
-   "tendencia": "★★★ Gana Hapoel Ironi Karmiel · cuota 1,07",
+   "tendencia": "★★★ Gana Hapoel Ironi Karmiel · cuota 1,07 · ✓ acertado",
    "cuotas": [
     1.07,
     8.1,
     14.7
    ],
    "tipo": "HOME WIN",
-   "inicio": "2027-01-01T11:00:00+00:00"
+   "inicio": "2027-01-01T11:00:00+00:00",
+   "resultado": "5 - 0"
   },
   {
    "liga": "Israel: Liga Alef",
    "local": "Tzeirey Tamra",
    "visitante": "Maccabi Neve Sha'anan",
-   "tendencia": "★★★ Maccabi Neve Sha'anan o empate · cuota ~1,32",
+   "tendencia": "★★★ Maccabi Neve Sha'anan o empate · cuota ~1,32 · ✗ fallado",
    "cuotas": [
     2.87,
     3.5,
     2.11
    ],
    "tipo": "AWAY DC",
-   "inicio": "2027-01-01T11:00:00+00:00"
+   "inicio": "2027-01-01T11:00:00+00:00",
+   "resultado": "1 - 0"
   },
   {
    "liga": "Israel: Liga Leumit",
    "local": "Hapoel Kfar Saba",
    "visitante": "Maccabi Herzliya",
-   "tendencia": "★★★ Hapoel Kfar Saba o empate · cuota ~1,34",
+   "tendencia": "★★★ Hapoel Kfar Saba o empate · cuota ~1,34 · ✓ acertado",
    "cuotas": [
     2.34,
     3.15,
     2.84
    ],
    "tipo": "HOME DC",
-   "inicio": "2027-01-01T13:00:00+00:00"
+   "inicio": "2027-01-01T13:00:00+00:00",
+   "resultado": "1 - 1"
   },
   {
    "liga": "Israel: Liga Leumit",
    "local": "Maccabi Ahi Nazareth",
    "visitante": "Maccabi Kabilio Jaffa",
-   "tendencia": "★★★ Maccabi Ahi Nazareth o empate · cuota ~1,34",
+   "tendencia": "★★★ Maccabi Ahi Nazareth o empate · cuota ~1,34 · ✓ acertado",
    "cuotas": [
     2.18,
     3.5,
     2.9
    ],
    "tipo": "HOME DC",
-   "inicio": "2027-01-01T13:00:00+00:00"
+   "inicio": "2027-01-01T13:00:00+00:00",
+   "resultado": "1 - 1"
   },
   {
    "liga": "Israel: Liga Leumit",
    "local": "Hapoel Ra'anana",
    "visitante": "Hapoel Afula",
-   "tendencia": "★★★ Hapoel Ra'anana o empate · cuota ~1,26",
+   "tendencia": "★★★ Hapoel Ra'anana o empate · cuota ~1,26 · ✗ fallado",
    "cuotas": [
     2.04,
     3.3,
     3.25
    ],
    "tipo": "HOME DC",
-   "inicio": "2027-01-01T13:00:00+00:00"
+   "inicio": "2027-01-01T13:00:00+00:00",
+   "resultado": "0 - 1"
   },
   {
    "liga": "Israel: Liga Leumit",
    "local": "Maccabi Kiryat Gat",
    "visitante": "Ironi Modi'in",
-   "tendencia": "★★★ Maccabi Kiryat Gat o empate · cuota ~1,19",
+   "tendencia": "★★★ Maccabi Kiryat Gat o empate · cuota ~1,19 · ✗ fallado",
    "cuotas": [
     1.79,
     3.55,
     3.85
    ],
    "tipo": "HOME DC",
-   "inicio": "2027-01-01T13:00:00+00:00"
+   "inicio": "2027-01-01T13:00:00+00:00",
+   "resultado": "0 - 2"
   },
   {
    "liga": "Libya: Premier League",
    "local": "Al Batnan",
    "visitante": "Al-Sharara",
-   "tendencia": "★★★ Al Batnan o empate · cuota ~1,21",
+   "tendencia": "★★★ Al Batnan o empate · cuota ~1,21 · ✓ acertado",
    "cuotas": [
     1.83,
     3.55,
     3.54
    ],
    "tipo": "HOME DC",
-   "inicio": "2027-01-01T12:30:00+00:00"
+   "inicio": "2027-01-01T12:30:00+00:00",
+   "resultado": "2 - 1"
   },
   {
    "liga": "Libya: Premier League",
    "local": "Al-Akhdar",
    "visitante": "Al Ta'awon",
-   "tendencia": "★★★ Al-Akhdar o empate · cuota ~1,29",
+   "tendencia": "★★★ Al-Akhdar o empate · cuota ~1,29 · ✓ acertado",
    "cuotas": [
     2.23,
     3.04,
     3.0
    ],
    "tipo": "HOME DC",
-   "inicio": "2027-01-01T13:00:00+00:00"
+   "inicio": "2027-01-01T13:00:00+00:00",
+   "resultado": "1 - 0"
   },
   {
    "liga": "Libya: Premier League",
    "local": "Al-Ittihad",
    "visitante": "Al Watan",
-   "tendencia": "★★★ Gana Al-Ittihad · cuota 1,22",
+   "tendencia": "★★★ Gana Al-Ittihad · cuota 1,22 · ✓ acertado",
    "cuotas": [
     1.22,
     5.0,
     11.1
    ],
    "tipo": "HOME WIN",
-   "inicio": "2027-01-01T13:30:00+00:00"
+   "inicio": "2027-01-01T13:30:00+00:00",
+   "resultado": "3 - 0"
   },
   {
    "liga": "Libya: Premier League",
    "local": "Al-Nasr",
    "visitante": "Darnes",
-   "tendencia": "★★★ Al-Nasr o empate · cuota ~1,28",
+   "tendencia": "★★★ Al-Nasr o empate · cuota ~1,28 · ✓ acertado",
    "cuotas": [
     2.03,
     3.46,
     3.04
    ],
    "tipo": "HOME DC",
-   "inicio": "2027-01-01T16:00:00+00:00"
+   "inicio": "2027-01-01T16:00:00+00:00",
+   "resultado": "3 - 1"
   },
   {
    "liga": "Libya: Premier League",
@@ -2213,92 +2272,99 @@
    "liga": "Mauritania: Premier League",
    "local": "Pompiers",
    "visitante": "Kaédi",
-   "tendencia": "★★★ Gana Pompiers · cuota 1,52",
+   "tendencia": "★★★ Gana Pompiers · cuota 1,52 · ✓ acertado",
    "cuotas": [
     1.52,
     3.4,
     6.3
    ],
    "tipo": "HOME WIN",
-   "inicio": "2027-01-01T16:00:00+00:00"
+   "inicio": "2027-01-01T16:00:00+00:00",
+   "resultado": "4 - 0"
   },
   {
    "liga": "Qatar: Emir Cup",
    "local": "Muaither SC",
    "visitante": "Al Mesaimeer",
-   "tendencia": "★★★ Muaither SC o empate · cuota ~1,29",
+   "tendencia": "★★★ Muaither SC o empate · cuota ~1,29 · ✗ fallado",
    "cuotas": [
     1.94,
     3.84,
     3.0
    ],
    "tipo": "HOME DC",
-   "inicio": "2027-01-01T13:15:00+00:00"
+   "inicio": "2027-01-01T13:15:00+00:00",
+   "resultado": "1 - 4"
   },
   {
    "liga": "Syria: Premier League",
    "local": "Al Nawaeir",
    "visitante": "Qamishli",
-   "tendencia": "★★★ Al Nawaeir o empate · cuota ~1,28",
+   "tendencia": "★★★ Al Nawaeir o empate · cuota ~1,28 · ✓ acertado",
    "cuotas": [
     2.05,
     3.38,
     3.06
    ],
    "tipo": "HOME DC",
-   "inicio": "2027-01-01T12:00:00+00:00"
+   "inicio": "2027-01-01T12:00:00+00:00",
+   "resultado": "3 - 2"
   },
   {
    "liga": "Syria: Premier League",
    "local": "Homs Al Fidaa",
    "visitante": "Al Karama",
-   "tendencia": "★★★ Homs Al Fidaa o empate · cuota ~1,35",
+   "tendencia": "★★★ Homs Al Fidaa o empate · cuota ~1,35 · ✓ acertado",
    "cuotas": [
     2.3,
     3.25,
     2.62
    ],
    "tipo": "HOME DC",
-   "inicio": "2027-01-01T12:00:00+00:00"
+   "inicio": "2027-01-01T12:00:00+00:00",
+   "resultado": "0 - 0"
   },
   {
    "liga": "Syria: Premier League",
    "local": "Horriya",
    "visitante": "Jaish",
-   "tendencia": "★★★ Gana Horriya · cuota 1,54",
+   "tendencia": "★★★ Gana Horriya · cuota 1,54 · ✓ acertado",
    "cuotas": [
     1.54,
     3.86,
     4.96
    ],
    "tipo": "HOME WIN",
-   "inicio": "2027-01-01T12:00:00+00:00"
+   "inicio": "2027-01-01T12:00:00+00:00",
+   "resultado": "1 - 0"
   },
   {
    "liga": "Syria: Premier League",
    "local": "Foutoua",
    "visitante": "Al Taliya",
-   "tendencia": "★★★ Gana Al Taliya · cuota 1,60",
+   "tendencia": "★★★ Gana Al Taliya · cuota 1,60 · ✗ fallado",
    "cuotas": [
     4.92,
     3.55,
     1.6
    ],
    "tipo": "AWAY WIN",
-   "inicio": "2027-01-01T12:00:00+00:00"
+   "inicio": "2027-01-01T12:00:00+00:00",
+   "resultado": "1 - 0"
   },
   {
    "liga": "Tanzania: Ligi kuu Bara",
    "local": "Coastal Union",
    "visitante": "Mbeya City",
-   "tendencia": "★★★ Coastal Union o empate · cuota ~1,26",
+   "tendencia": "★★★ Coastal Union o empate · cuota ~1,26 · ✓ acertado",
    "cuotas": [
     2.27,
     2.82,
     3.19
    ],
    "tipo": "HOME DC",
-   "inicio": "2027-01-01T13:00:00+00:00"
+   "inicio": "2027-01-01T13:00:00+00:00",
+   "resultado": "2 - 0"
   },
   {
    "liga": "England: Premier League",
