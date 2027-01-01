@@ -1301,14 +1301,15 @@
    "liga": "Australia: A-League",
    "local": "Western Sydney Wanderers",
    "visitante": "Macarthur",
-   "tendencia": "★★★ Gana Western Sydney Wanderers · cuota 1,56",
+   "tendencia": "★★★ Gana Western Sydney Wanderers · cuota 1,56 · ✓ acertado",
    "cuotas": [
     1.56,
     4.5,
     4.7
    ],
    "tipo": "HOME WIN",
-   "inicio": "2027-01-01T08:00:00+00:00"
+   "inicio": "2027-01-01T08:00:00+00:00",
+   "resultado": "3 - 1"
   },
   {
    "liga": "England: Championship",
@@ -1691,14 +1692,15 @@
    "liga": "Hong-Kong: Premier League",
    "local": "North District",
    "visitante": "Eastern",
-   "tendencia": "★★★ North District o empate · cuota ~1,19",
+   "tendencia": "★★★ North District o empate · cuota ~1,19 · ✓ acertado",
    "cuotas": [
     1.66,
     4.2,
     3.85
    ],
    "tipo": "HOME DC",
-   "inicio": "2027-01-01T07:00:00+00:00"
+   "inicio": "2027-01-01T07:00:00+00:00",
+   "resultado": "1 - 0"
   },
   {
    "liga": "Wales: Premier League",
