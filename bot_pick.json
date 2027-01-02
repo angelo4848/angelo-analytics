@@ -1,5 +1,31 @@
 {
- "fecha": "2027-01-01",
- "legs": [],
- "avisado": true
+ "fecha": "2027-01-02",
+ "cuota": 1.6,
+ "avisado": false,
+ "legs": [
+  {
+   "Fecha": "2027-01-02",
+   "Local": "Rayo Vallecano",
+   "Visitante": "Atletico Madrid",
+   "Liga": "Spain: La Liga",
+   "Pronóstico": "Atletico Madrid o empate",
+   "Cuota": "1.17"
+  },
+  {
+   "Fecha": "2027-01-02",
+   "Local": "Arsenal",
+   "Visitante": "Ipswich",
+   "Liga": "England: Premier League",
+   "Pronóstico": "Victoria Arsenal + más de 1,5 goles",
+   "Cuota": "1.18"
+  },
+  {
+   "Fecha": "2027-01-02",
+   "Local": "Real Sociedad",
+   "Visitante": "Osasuna",
+   "Liga": "Spain: La Liga",
+   "Pronóstico": "Real Sociedad o empate",
+   "Cuota": "1.16"
+  }
+ ]
 }

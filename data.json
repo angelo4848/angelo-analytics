@@ -1255,6 +1255,53 @@
      "resultado": "2 - 0"
     }
    ]
+  },
+  {
+   "fecha": "2027-01-02",
+   "titulo": "Combinada del día",
+   "estado": "pendiente",
+   "cuota_total": 1.6,
+   "patas": [
+    {
+     "liga": "Spain: La Liga",
+     "hora": "13:00",
+     "partido": "Rayo Vallecano vs Atletico Madrid",
+     "mercado": "Atletico Madrid o empate",
+     "cuota": 1.17,
+     "estado": "pendiente",
+     "analisis": [
+      "Favorito claro de liga grande · probabilidad estimada 80%",
+      "Cuota aproximada 1,17 · revisa la cuota en tu casa",
+      "Elegido por el pick automático: la combinación más segura del día"
+     ]
+    },
+    {
+     "liga": "England: Premier League",
+     "hora": "15:00",
+     "partido": "Arsenal vs Ipswich",
+     "mercado": "Victoria Arsenal + más de 1,5 goles",
+     "cuota": 1.18,
+     "estado": "pendiente",
+     "analisis": [
+      "Favorito claro de liga grande · probabilidad estimada 75%",
+      "Cuota aproximada 1,18 · revisa la cuota en tu casa",
+      "Elegido por el pick automático: la combinación más segura del día"
+     ]
+    },
+    {
+     "liga": "Spain: La Liga",
+     "hora": "17:30",
+     "partido": "Real Sociedad vs Osasuna",
+     "mercado": "Real Sociedad o empate",
+     "cuota": 1.16,
+     "estado": "pendiente",
+     "analisis": [
+      "Favorito claro de liga grande · probabilidad estimada 81%",
+      "Cuota aproximada 1,16 · revisa la cuota en tu casa",
+      "Elegido por el pick automático: la combinación más segura del día"
+     ]
+    }
+   ]
   }
  ],
  "partidos": [
