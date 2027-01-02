@@ -1268,12 +1268,13 @@
      "partido": "Rayo Vallecano vs Atletico Madrid",
      "mercado": "Atletico Madrid o empate",
      "cuota": 1.17,
-     "estado": "pendiente",
+     "estado": "ganada",
      "analisis": [
       "Favorito claro de liga grande · probabilidad estimada 80%",
       "Cuota aproximada 1,17 · revisa la cuota en tu casa",
       "Elegido por el pick automático: la combinación más segura del día"
-     ]
+     ],
+     "resultado": "1 - 2"
     },
     {
      "liga": "England: Premier League",
@@ -4966,6 +4967,175 @@
    ],
    "tipo": "AWAY DC",
    "inicio": "2027-01-03T16:00:00+00:00"
+  },
+  {
+   "liga": "France: Ligue 1",
+   "local": "Stade Brestois 29",
+   "visitante": "Marseille",
+   "tendencia": "★★★ Marseille o empate · cuota ~1,42",
+   "cuotas": [
+    2.88,
+    3.6,
+    2.35
+   ],
+   "tipo": "AWAY DC",
+   "inicio": "2027-01-02T16:00:00+00:00"
+  },
+  {
+   "liga": "Cyprus: 1. Division",
+   "local": "Pafos",
+   "visitante": "AEK Larnaca",
+   "tendencia": "★★★ Pafos o empate · cuota ~1,28",
+   "cuotas": [
+    2.1,
+    3.3,
+    3.25
+   ],
+   "tipo": "HOME DC",
+   "inicio": "2027-01-02T16:00:00+00:00"
+  },
+  {
+   "liga": "Cameroon: Elite One",
+   "local": "Unisport Bafang",
+   "visitante": "Stade Renard",
+   "tendencia": "★★★ Gana Unisport Bafang · cuota 1,48",
+   "cuotas": [
+    1.48,
+    3.8,
+    6.0
+   ],
+   "tipo": "HOME WIN",
+   "inicio": "2027-01-02T18:00:00+00:00"
+  },
+  {
+   "liga": "France: Ligue 2",
+   "local": "Rodez",
+   "visitante": "RED Star FC 93",
+   "tendencia": "★★★ RED Star FC 93 o empate · cuota ~1,50",
+   "cuotas": [
+    2.6,
+    3.55,
+    2.6
+   ],
+   "tipo": "AWAY DC",
+   "inicio": "2027-01-02T18:00:00+00:00"
+  },
+  {
+   "liga": "Scotland: Football League - Highland League",
+   "local": "Banks O' Dee",
+   "visitante": "Brora Rangers",
+   "tendencia": "★★★ Brora Rangers o empate · cuota ~1,17",
+   "cuotas": [
+    3.8,
+    3.8,
+    1.7
+   ],
+   "tipo": "AWAY DC",
+   "inicio": "2027-01-02T15:00:00+00:00"
+  },
+  {
+   "liga": "Scotland: Football League - Highland League",
+   "local": "Formartine United",
+   "visitante": "Invergordon",
+   "tendencia": "★★★ Gana Formartine United · cuota 1,11",
+   "cuotas": [
+    1.11,
+    6.95,
+    13.2
+   ],
+   "tipo": "HOME WIN",
+   "inicio": "2027-01-02T15:00:00+00:00"
+  },
+  {
+   "liga": "Scotland: Football League - Lowland League",
+   "local": "Berwick Rangers",
+   "visitante": "Gala Fairydean Rovers",
+   "tendencia": "★★★ Berwick Rangers o empate · cuota ~1,26",
+   "cuotas": [
+    1.92,
+    3.7,
+    3.25
+   ],
+   "tipo": "HOME DC",
+   "inicio": "2027-01-02T15:00:00+00:00"
+  },
+  {
+   "liga": "Scotland: Football League - Lowland League",
+   "local": "Broxburn Athletic",
+   "visitante": "East Stirlingshire",
+   "tendencia": "★★★ Broxburn Athletic o empate · cuota ~1,24",
+   "cuotas": [
+    1.85,
+    3.8,
+    3.28
+   ],
+   "tipo": "HOME DC",
+   "inicio": "2027-01-02T15:00:00+00:00"
+  },
+  {
+   "liga": "Scotland: Football League - Lowland League",
+   "local": "Bo'ness United",
+   "visitante": "Linlithgow Rose",
+   "tendencia": "★★★ Gana Linlithgow Rose · cuota 1,25",
+   "cuotas": [
+    7.75,
+    5.55,
+    1.25
+   ],
+   "tipo": "AWAY WIN",
+   "inicio": "2027-01-02T15:00:00+00:00"
+  },
+  {
+   "liga": "Senegal: Ligue 1",
+   "local": "Génération Foot",
+   "visitante": "Gorée",
+   "tendencia": "★★★ Génération Foot o empate · cuota ~1,17",
+   "cuotas": [
+    2.05,
+    2.7,
+    4.0
+   ],
+   "tipo": "HOME DC",
+   "inicio": "2027-01-02T16:00:00+00:00"
+  },
+  {
+   "liga": "Senegal: Ligue 1",
+   "local": "DSC",
+   "visitante": "Stade de Mbour",
+   "tendencia": "★★★ DSC o empate · cuota ~1,21",
+   "cuotas": [
+    2.2,
+    2.68,
+    3.65
+   ],
+   "tipo": "HOME DC",
+   "inicio": "2027-01-02T16:30:00+00:00"
+  },
+  {
+   "liga": "Trinidad-And-Tobago: Pro League",
+   "local": "QPCC",
+   "visitante": "Morvant Caledonia United",
+   "tendencia": "★★★ QPCC o empate · cuota ~1,27",
+   "cuotas": [
+    1.93,
+    3.7,
+    3.1
+   ],
+   "tipo": "HOME DC",
+   "inicio": "2027-01-02T21:00:00+00:00"
+  },
+  {
+   "liga": "Scotland: Premiership",
+   "local": "ST Mirren",
+   "visitante": "Aberdeen",
+   "tendencia": "★★★ ST Mirren o empate · cuota ~1,39",
+   "cuotas": [
+    2.34,
+    3.45,
+    2.8
+   ],
+   "tipo": "HOME DC",
+   "inicio": "2027-01-03T14:30:00+00:00"
   }
  ],
  "historial_pronosticos": [
