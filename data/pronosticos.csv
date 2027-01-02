@@ -1,2 +1,11 @@
 Tipo,Hora,Liga,Partido,Pronóstico,Prob.,Cuota justa,Cuota aprox. 22Bet,Favorito gana,Resultado,Acierto
-Hoy no hay partidos del modelo,,,Sin favoritos claros en ligas grandes hoy,,,,,,,
+Modelo BC,13:00,Spain: La Liga,Rayo Vallecano vs Atletico Madrid,Atletico Madrid ou empate,80%,1.25,1.17,57%,,
+Modelo BC,15:00,England: Premier League,Brentford vs Crystal Palace,Brentford ou empate,81%,1.23,1.16,60%,,
+Modelo BC,15:00,England: Premier League,Arsenal vs Ipswich,"Arsenal vence e +1,5 golos",75%,1.33,1.18,84%,,
+Modelo BC,15:00,England: Premier League,Liverpool vs Coventry,"Liverpool vence e +1,5 golos",72%,1.39,1.24,79%,,
+Modelo BC,17:00,Italy: Serie A,AS Roma vs Frosinone,"AS Roma/empate e +1,5 golos",78%,1.28,1.14,67%,,
+Modelo BC,17:30,Spain: La Liga,Real Sociedad vs Osasuna,Real Sociedad ou empate,81%,1.23,1.16,60%,,
+Modelo BC,20:00,France: Ligue 1,Lorient vs Auxerre,Lorient ou empate,82%,1.22,1.15,57%,,
+Modelo BC,20:00,Spain: La Liga,Espanyol vs Barcelona,"Barcelona vence e +1,5 golos",78%,1.28,1.14,84%,,
+Modelo BC,20:00,France: Ligue 1,Toulouse vs Angers,"Toulouse/empate e +1,5 golos",70%,1.43,1.27,65%,,
+Modelo BC,20:30,Portugal: Primeira Liga,Sporting CP vs Santa Clara,"Sporting CP/empate e +1,5 golos",72%,1.38,1.23,72%,,
