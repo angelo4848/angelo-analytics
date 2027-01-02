@@ -1335,14 +1335,15 @@
    "liga": "England: Premier League",
    "local": "Brighton",
    "visitante": "Manchester United",
-   "tendencia": "★★★ Brighton o empate · cuota ~1,24",
+   "tendencia": "★★★ Brighton o empate · cuota ~1,24 · ✓ acertado",
    "cuotas": [
     1.79,
     4.0,
     3.95
    ],
    "tipo": "HOME DC",
-   "inicio": "2027-01-02T12:30:00+00:00"
+   "inicio": "2027-01-02T12:30:00+00:00",
+   "resultado": "4 - 2"
   },
   {
    "liga": "England: Premier League",
@@ -1582,14 +1583,15 @@
    "liga": "Australia: A-League",
    "local": "Sydney",
    "visitante": "Brisbane Roar",
-   "tendencia": "★★★ Sydney o empate · cuota ~1,17",
+   "tendencia": "★★★ Sydney o empate · cuota ~1,17 · ✓ acertado",
    "cuotas": [
     1.69,
     3.85,
     4.5
    ],
    "tipo": "HOME DC",
-   "inicio": "2027-01-02T08:40:00+00:00"
+   "inicio": "2027-01-02T08:40:00+00:00",
+   "resultado": "1 - 1"
   },
   {
    "liga": "Cyprus: 1. Division",
@@ -1673,27 +1675,29 @@
    "liga": "Hong-Kong: Premier League",
    "local": "Eastern District",
    "visitante": "Warriors",
-   "tendencia": "★★★ Warriors o empate · cuota ~1,22",
+   "tendencia": "★★★ Warriors o empate · cuota ~1,22 · ✓ acertado",
    "cuotas": [
     3.4,
     4.0,
     1.75
    ],
    "tipo": "AWAY DC",
-   "inicio": "2027-01-02T07:00:00+00:00"
+   "inicio": "2027-01-02T07:00:00+00:00",
+   "resultado": "0 - 1"
   },
   {
    "liga": "Hong-Kong: Premier League",
    "local": "Kowloon City",
    "visitante": "Shatin",
-   "tendencia": "★★★ Kowloon City o empate · cuota ~1,34",
+   "tendencia": "★★★ Kowloon City o empate · cuota ~1,34 · ✓ acertado",
    "cuotas": [
     2.02,
     3.95,
     2.88
    ],
    "tipo": "HOME DC",
-   "inicio": "2027-01-02T10:00:00+00:00"
+   "inicio": "2027-01-02T10:00:00+00:00",
+   "resultado": "2 - 1"
   },
   {
    "liga": "Israel: Ligat Ha'al",
@@ -1751,14 +1755,15 @@
    "liga": "Malaysia: Super League",
    "local": "Melaka",
    "visitante": "Terengganu",
-   "tendencia": "★★★ Terengganu o empate · cuota ~1,24",
+   "tendencia": "★★★ Terengganu o empate · cuota ~1,24 · ✓ acertado",
    "cuotas": [
     3.45,
     4.0,
     1.79
    ],
    "tipo": "AWAY DC",
-   "inicio": "2027-01-02T12:15:00+00:00"
+   "inicio": "2027-01-02T12:15:00+00:00",
+   "resultado": "2 - 2"
   },
   {
    "liga": "Malaysia: Super League",
@@ -2037,14 +2042,15 @@
    "liga": "Scotland: Premiership",
    "local": "Dundee",
    "visitante": "Dundee Utd",
-   "tendencia": "★★★ Dundee Utd o empate · cuota ~1,37",
+   "tendencia": "★★★ Dundee Utd o empate · cuota ~1,37 · ✓ acertado",
    "cuotas": [
     2.92,
     3.5,
     2.24
    ],
    "tipo": "AWAY DC",
-   "inicio": "2027-01-02T12:30:00+00:00"
+   "inicio": "2027-01-02T12:30:00+00:00",
+   "resultado": "2 - 2"
   },
   {
    "liga": "Scotland: Premiership",
@@ -2154,14 +2160,15 @@
    "liga": "Cyprus: 2. Division",
    "local": "Halkanoras",
    "visitante": "Akritas",
-   "tendencia": "★★★ Akritas o empate · cuota ~1,29",
+   "tendencia": "★★★ Akritas o empate · cuota ~1,29 · ✓ acertado",
    "cuotas": [
     3.0,
     3.25,
     2.15
    ],
    "tipo": "AWAY DC",
-   "inicio": "2027-01-02T12:30:00+00:00"
+   "inicio": "2027-01-02T12:30:00+00:00",
+   "resultado": "1 - 2"
   },
   {
    "liga": "Cyprus: 2. Division",
@@ -2180,27 +2187,29 @@
    "liga": "Cyprus: 2. Division",
    "local": "ASIL Lysi",
    "visitante": "APEA",
-   "tendencia": "★★★ ASIL Lysi o empate · cuota ~1,25",
+   "tendencia": "★★★ ASIL Lysi o empate · cuota ~1,25 · ✓ acertado",
    "cuotas": [
     2.02,
     3.25,
     3.45
    ],
    "tipo": "HOME DC",
-   "inicio": "2027-01-02T12:30:00+00:00"
+   "inicio": "2027-01-02T12:30:00+00:00",
+   "resultado": "2 - 0"
   },
   {
    "liga": "Cyprus: 2. Division",
    "local": "Spartakos Kitiou",
    "visitante": "Ethnikos Achna",
-   "tendencia": "★★★ Ethnikos Achna o empate · cuota ~1,21",
+   "tendencia": "★★★ Ethnikos Achna o empate · cuota ~1,21 · ✗ fallado",
    "cuotas": [
     3.8,
     3.5,
     1.85
    ],
    "tipo": "AWAY DC",
-   "inicio": "2027-01-02T12:30:00+00:00"
+   "inicio": "2027-01-02T12:30:00+00:00",
+   "resultado": "1 - 0"
   },
   {
    "liga": "England: National League",
@@ -3090,14 +3099,15 @@
    "liga": "Spain: Primera División RFEF - Group 1",
    "local": "Mirandes",
    "visitante": "Cultural Leonesa",
-   "tendencia": "★★★ Mirandes o empate · cuota ~1,27",
+   "tendencia": "★★★ Mirandes o empate · cuota ~1,27 · ✓ acertado",
    "cuotas": [
     2.06,
     3.3,
     3.25
    ],
    "tipo": "HOME DC",
-   "inicio": "2027-01-02T12:00:00+00:00"
+   "inicio": "2027-01-02T12:00:00+00:00",
+   "resultado": "3 - 1"
   },
   {
    "liga": "Spain: Primera División RFEF - Group 1",
@@ -3285,53 +3295,57 @@
    "liga": "Vietnam: Cup",
    "local": "Song Lam Nghe An",
    "visitante": "Pho Hien",
-   "tendencia": "★★★ Song Lam Nghe An o empate · cuota ~1,32",
+   "tendencia": "★★★ Song Lam Nghe An o empate · cuota ~1,32 · ✓ acertado",
    "cuotas": [
     2.15,
     3.4,
     2.8
    ],
    "tipo": "HOME DC",
-   "inicio": "2027-01-02T11:00:00+00:00"
+   "inicio": "2027-01-02T11:00:00+00:00",
+   "resultado": "1 - 3"
   },
   {
    "liga": "Vietnam: Cup",
    "local": "Bắc Ninh",
    "visitante": "Văn Hiến",
-   "tendencia": "★★★ Gana Bắc Ninh · cuota 1,33",
+   "tendencia": "★★★ Gana Bắc Ninh · cuota 1,33 · ✓ acertado",
    "cuotas": [
     1.33,
     4.75,
     7.0
    ],
    "tipo": "HOME WIN",
-   "inicio": "2027-01-02T11:00:00+00:00"
+   "inicio": "2027-01-02T11:00:00+00:00",
+   "resultado": "7 - 0"
   },
   {
    "liga": "Vietnam: Cup",
    "local": "Nam Dinh",
    "visitante": "Xuan Thien Phu Tho",
-   "tendencia": "★★★ Gana Nam Dinh · cuota 1,20",
+   "tendencia": "★★★ Gana Nam Dinh · cuota 1,20 · ✓ acertado",
    "cuotas": [
     1.2,
     5.75,
     11.0
    ],
    "tipo": "HOME WIN",
-   "inicio": "2027-01-02T11:00:00+00:00"
+   "inicio": "2027-01-02T11:00:00+00:00",
+   "resultado": "3 - 0"
   },
   {
    "liga": "Wales: FAW Championship",
    "local": "Guilsfield",
    "visitante": "Newtown AFC",
-   "tendencia": "★★★ Newtown AFC o empate · cuota ~1,30",
+   "tendencia": "★★★ Newtown AFC o empate · cuota ~1,30 · ✓ acertado",
    "cuotas": [
     3.05,
     3.65,
     2.02
    ],
    "tipo": "AWAY DC",
-   "inicio": "2027-01-02T12:00:00+00:00"
+   "inicio": "2027-01-02T12:00:00+00:00",
+   "resultado": "0 - 0"
   },
   {
    "liga": "Wales: FAW Championship",
@@ -3545,27 +3559,29 @@
    "liga": "Bangladesh: Premier League",
    "local": "Dhaka Wanderers",
    "visitante": "Rahmatgonj MFS",
-   "tendencia": "★★★ Gana Rahmatgonj MFS · cuota 1,17",
+   "tendencia": "★★★ Gana Rahmatgonj MFS · cuota 1,17 · ✓ acertado",
    "cuotas": [
     9.1,
     6.84,
     1.17
    ],
    "tipo": "AWAY WIN",
-   "inicio": "2027-01-02T08:30:00+00:00"
+   "inicio": "2027-01-02T08:30:00+00:00",
+   "resultado": "0 - 1"
   },
   {
    "liga": "Bangladesh: Premier League",
    "local": "Abahani",
    "visitante": "Fortis",
-   "tendencia": "★★★ Fortis o empate · cuota ~1,34",
+   "tendencia": "★★★ Fortis o empate · cuota ~1,34 · ✗ fallado",
    "cuotas": [
     2.75,
     3.26,
     2.28
    ],
    "tipo": "AWAY DC",
-   "inicio": "2027-01-02T08:30:00+00:00"
+   "inicio": "2027-01-02T08:30:00+00:00",
+   "resultado": "2 - 0"
   },
   {
    "liga": "Brazil: Pernambucano - 1",
@@ -3584,40 +3600,43 @@
    "liga": "Cambodia: C-League",
    "local": "Life Sihanoukville",
    "visitante": "Kompong Dewa",
-   "tendencia": "★★★ Kompong Dewa o empate · cuota ~1,35",
+   "tendencia": "★★★ Kompong Dewa o empate · cuota ~1,35 · ✓ acertado",
    "cuotas": [
     2.61,
     3.38,
     2.26
    ],
    "tipo": "AWAY DC",
-   "inicio": "2027-01-02T11:00:00+00:00"
+   "inicio": "2027-01-02T11:00:00+00:00",
+   "resultado": "0 - 3"
   },
   {
    "liga": "Cambodia: C-League",
    "local": "NagaWorld",
    "visitante": "National Defense",
-   "tendencia": "★★★ Gana NagaWorld · cuota 1,09",
+   "tendencia": "★★★ Gana NagaWorld · cuota 1,09 · ✓ acertado",
    "cuotas": [
     1.09,
     7.8,
     17.0
    ],
    "tipo": "HOME WIN",
-   "inicio": "2027-01-02T11:00:00+00:00"
+   "inicio": "2027-01-02T11:00:00+00:00",
+   "resultado": "6 - 1"
   },
   {
    "liga": "Ethiopia: Premier League",
    "local": "Ethiopia Nigd Bank",
    "visitante": "Sheger Ketema",
-   "tendencia": "★★★ Ethiopia Nigd Bank o empate · cuota ~1,21",
+   "tendencia": "★★★ Ethiopia Nigd Bank o empate · cuota ~1,21 · ✓ acertado",
    "cuotas": [
     2.25,
     2.62,
     3.5
    ],
    "tipo": "HOME DC",
-   "inicio": "2027-01-02T12:30:00+00:00"
+   "inicio": "2027-01-02T12:30:00+00:00",
+   "resultado": "2 - 1"
   },
   {
    "liga": "Ethiopia: Premier League",
@@ -3701,27 +3720,29 @@
    "liga": "Malawi: Super League",
    "local": "Karonga United",
    "visitante": "Silver Strikers",
-   "tendencia": "★★★ Gana Silver Strikers · cuota 1,60",
+   "tendencia": "★★★ Gana Silver Strikers · cuota 1,60 · ✗ fallado",
    "cuotas": [
     5.5,
     3.3,
     1.6
    ],
    "tipo": "AWAY WIN",
-   "inicio": "2027-01-02T12:30:00+00:00"
+   "inicio": "2027-01-02T12:30:00+00:00",
+   "resultado": "0 - 0"
   },
   {
    "liga": "Malawi: Super League",
    "local": "Blue Eagles",
    "visitante": "Kamuzu Barracks",
-   "tendencia": "★★★ Gana Blue Eagles · cuota 1,62",
+   "tendencia": "★★★ Gana Blue Eagles · cuota 1,62 · ✓ acertado",
    "cuotas": [
     1.62,
     3.5,
     4.9
    ],
    "tipo": "HOME WIN",
-   "inicio": "2027-01-02T12:30:00+00:00"
+   "inicio": "2027-01-02T12:30:00+00:00",
+   "resultado": "2 - 1"
   },
   {
    "liga": "Mali: Première Division",
@@ -3818,14 +3839,15 @@
    "liga": "Syria: Premier League",
    "local": "Shorta",
    "visitante": "Al Ittihad",
-   "tendencia": "★★★ Gana Al Ittihad · cuota 1,67",
+   "tendencia": "★★★ Gana Al Ittihad · cuota 1,67 · ✓ acertado",
    "cuotas": [
     4.35,
     3.54,
     1.67
    ],
    "tipo": "AWAY WIN",
-   "inicio": "2027-01-02T11:00:00+00:00"
+   "inicio": "2027-01-02T11:00:00+00:00",
+   "resultado": "1 - 1"
   },
   {
    "liga": "Tanzania: Ligi kuu Bara",
